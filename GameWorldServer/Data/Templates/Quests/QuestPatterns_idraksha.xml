@@ -1,0 +1,939 @@
+<?xml version="1.0" encoding="utf-8"?>
+<quest_ai_patterns xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <quest_ai_h_pattern>
+    <id>18701</id>
+    <name>q18701</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Kenros</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="20">
+          <kill_npc>idraksah_2f_drakanfightercbone_56_ae</kill_npc>
+          <kill_npc>
+idraksah_2f_drakanfightercbone_57_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_drakanfighterghost_56_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_drakanfighterghost_57_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_drakanhealercbone_56_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_drakanhealercbone_57_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_drakanhealercbone_58_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_drakanfighterghost_sn_57_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_nagamageghost_sn_57_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_drakancleric_knmd1_57_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_dragontoothfighter_56_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_dragontoothfighter_57_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_dragontoothmage_56_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_dragontoothmage_57_ae</kill_npc>
+          <kill_npc>
+idraksah_2f_drakanscoutcbone_56_ae</kill_npc>
+          <kill_npc>
+idraksah_2f_drakanscoutcbone_57_ae</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>18702</id>
+    <name>q18702</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Kenros</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="20">
+          <kill_npc>idraksah_2f_drakanfightercbone_56_ae</kill_npc>
+          <kill_npc>
+idraksah_2f_drakanfightercbone_57_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_drakanfighterghost_56_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_drakanfighterghost_57_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_drakanhealercbone_56_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_drakanhealercbone_57_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_drakanhealercbone_58_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_drakanfighterghost_sn_57_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_nagamageghost_sn_57_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_drakancleric_knmd1_57_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_dragontoothfighter_56_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_dragontoothfighter_57_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_dragontoothmage_56_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_dragontoothmage_57_ae</kill_npc>
+          <kill_npc>
+idraksah_2f_drakanscoutcbone_56_ae</kill_npc>
+          <kill_npc>
+idraksah_2f_drakanscoutcbone_57_ae</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>18704</id>
+    <name>q18704</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Lagia</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="15">
+          <kill_npc>idraksha_5f_drakanfighterghost_58_ae</kill_npc>
+          <kill_npc>idraksha_5f_nagamageghost_58_ae</kill_npc>
+          <kill_npc>idraksah_5f_drakanfightercbone_58_ae</kill_npc>
+          <kill_npc>idraksha_5f_drakanassassinbone_56_ae</kill_npc>
+          <kill_npc>idraksha_5f_drakanassassinbone_57_ae</kill_npc>
+          <kill_npc>idraksha_5f_drakanassassinbone_58_ae</kill_npc>
+          <kill_npc>idraksah_5f_drakanscoutcbone_58_ae</kill_npc>
+          <kill_npc>idraksha_5f_drakanknightbone_58_ae</kill_npc>
+          <kill_npc>idraksha_5f_drakanscout_knmd_57_ae</kill_npc>
+          <kill_npc>idraksha_5f_nagamagebone_58_ae</kill_npc>
+          <kill_npc>idraksha_5f_drakanhealercbone_56_ae</kill_npc>
+          <kill_npc>idraksha_5f_drakanhealercbone_57_ae</kill_npc>
+          <kill_npc>idraksha_5f_drakanhealercbone_58_ae</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>18705</id>
+    <name>q18705</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Lagia</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="15">
+          <kill_npc>idraksha_5f_drakanfighterghost_58_ae</kill_npc>
+          <kill_npc>idraksha_5f_nagamageghost_58_ae</kill_npc>
+          <kill_npc>idraksah_5f_drakanfightercbone_58_ae</kill_npc>
+          <kill_npc>idraksha_5f_drakanassassinbone_56_ae</kill_npc>
+          <kill_npc>idraksha_5f_drakanassassinbone_57_ae</kill_npc>
+          <kill_npc>idraksha_5f_drakanassassinbone_58_ae</kill_npc>
+          <kill_npc>idraksah_5f_drakanscoutcbone_58_ae</kill_npc>
+          <kill_npc>idraksha_5f_drakanknightbone_58_ae</kill_npc>
+          <kill_npc>idraksha_5f_drakanscout_knmd_57_ae</kill_npc>
+          <kill_npc>idraksha_5f_nagamagebone_58_ae</kill_npc>
+          <kill_npc>idraksha_5f_drakanhealercbone_56_ae</kill_npc>
+          <kill_npc>idraksha_5f_drakanhealercbone_57_ae</kill_npc>
+          <kill_npc>idraksha_5f_drakanhealercbone_58_ae</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_t_pattern>
+    <id>18706</id>
+    <name>q18706</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Horian</acquired_npc>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>18707</id>
+    <name>q18707</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Enoa</acquired_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_ui_pattern>
+    <id>18708</id>
+    <name>q18708</name>
+    <ui_event_handlers>
+      <on_hyperlink_clicked_ui>
+        <reward_npc>Ein</reward_npc>
+      </on_hyperlink_clicked_ui>
+      <on_use_item_ui>
+        <use_item>QUEST_18708A</use_item>
+      </on_use_item_ui>
+    </ui_event_handlers>
+  </quest_ai_ui_pattern>
+  <quest_ai_t_pattern>
+    <id>18709</id>
+    <name>q18709</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>NPC_Bharakha</acquired_npc>
+        <reward_npc>Mameia</reward_npc>
+        <talk_npc section_val="1">NPC_Ulaguru</talk_npc>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>18711</id>
+    <name>q18711</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Silion</acquired_npc>
+        <reward_npc>Lagia</reward_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>18712</id>
+    <name>q18712</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Lagia</acquired_npc>
+        <reward_npc>Seles</reward_npc>
+        <give_item>QUEST_18712A 1</give_item>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>18713</id>
+    <name>q18713</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Silion</acquired_npc>
+        <reward_npc>Lagia</reward_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>18714</id>
+    <name>q18714</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Lagia</acquired_npc>
+        <reward_npc>Seles</reward_npc>
+        <give_item>QUEST_18714A 1</give_item>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>18715</id>
+    <name>q18715</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Silion</acquired_npc>
+        <reward_npc>Lagia</reward_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>18716</id>
+    <name>q18716</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Lagia</acquired_npc>
+        <reward_npc>Seles</reward_npc>
+        <give_item>QUEST_18716A 1</give_item>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>18717</id>
+    <name>q18717</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Silion</acquired_npc>
+        <reward_npc>Lagia</reward_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>18718</id>
+    <name>q18718</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Lagia</acquired_npc>
+        <reward_npc>Seles</reward_npc>
+        <give_item>QUEST_18718A 1</give_item>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>18719</id>
+    <name>q18719</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Silion</acquired_npc>
+        <reward_npc>Lagia</reward_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>18720</id>
+    <name>q18720</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Lagia</acquired_npc>
+        <reward_npc>Seles</reward_npc>
+        <give_item>QUEST_18720A 1</give_item>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>18721</id>
+    <name>q18721</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Silion</acquired_npc>
+        <reward_npc>Lagia</reward_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>18722</id>
+    <name>q18722</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Lagia</acquired_npc>
+        <reward_npc>Seles</reward_npc>
+        <give_item>QUEST_18722A 1</give_item>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>18723</id>
+    <name>q18723</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Silion</acquired_npc>
+        <reward_npc>Lagia</reward_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>18724</id>
+    <name>q18724</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Lagia</acquired_npc>
+        <reward_npc>Seles</reward_npc>
+        <give_item>QUEST_18724A 1</give_item>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>18725</id>
+    <name>q18725</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Silion</acquired_npc>
+        <reward_npc>Lagia</reward_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>18726</id>
+    <name>q18726</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Lagia</acquired_npc>
+        <reward_npc>Seles</reward_npc>
+        <give_item>QUEST_18726A 1</give_item>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>18727</id>
+    <name>q18727</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Silion</acquired_npc>
+        <reward_npc>Lagia</reward_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>18728</id>
+    <name>q18728</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Lagia</acquired_npc>
+        <reward_npc>Seles</reward_npc>
+        <give_item>QUEST_18728A 1</give_item>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>18729</id>
+    <name>q18729</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Silion</acquired_npc>
+        <reward_npc>Lagia</reward_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>18730</id>
+    <name>q18730</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Lagia</acquired_npc>
+        <reward_npc>Seles</reward_npc>
+        <give_item>QUEST_18730A 1</give_item>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>18731</id>
+    <name>q18731</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Silion</acquired_npc>
+        <reward_npc>Lagia</reward_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>18732</id>
+    <name>q18732</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Lagia</acquired_npc>
+        <reward_npc>Seles</reward_npc>
+        <give_item>QUEST_18732A 1</give_item>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>18733</id>
+    <name>q18733</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Silion</acquired_npc>
+        <reward_npc>Lagia</reward_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>18734</id>
+    <name>q18734</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Lagia</acquired_npc>
+        <reward_npc>Seles</reward_npc>
+        <give_item>QUEST_18734A 1</give_item>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>18735</id>
+    <name>q18735</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Silion</acquired_npc>
+        <reward_npc>Lagia</reward_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>18736</id>
+    <name>q18736</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Lagia</acquired_npc>
+        <reward_npc>Seles</reward_npc>
+        <give_item>QUEST_18736A 1</give_item>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_h_pattern>
+    <id>28701</id>
+    <name>q28701</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Kenros</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="20">
+          <kill_npc>idraksah_2f_drakanfightercbone_56_ae</kill_npc>
+          <kill_npc>
+idraksah_2f_drakanfightercbone_57_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_drakanfighterghost_56_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_drakanfighterghost_57_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_drakanhealercbone_56_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_drakanhealercbone_57_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_drakanhealercbone_58_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_drakanfighterghost_sn_57_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_nagamageghost_sn_57_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_drakancleric_knmd1_57_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_dragontoothfighter_56_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_dragontoothfighter_57_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_dragontoothmage_56_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_dragontoothmage_57_ae</kill_npc>
+          <kill_npc>
+idraksah_2f_drakanscoutcbone_56_ae</kill_npc>
+          <kill_npc>
+idraksah_2f_drakanscoutcbone_57_ae</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>28702</id>
+    <name>q28702</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Kenros</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="20">
+          <kill_npc>idraksah_2f_drakanfightercbone_56_ae</kill_npc>
+          <kill_npc>
+idraksah_2f_drakanfightercbone_57_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_drakanfighterghost_56_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_drakanfighterghost_57_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_drakanhealercbone_56_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_drakanhealercbone_57_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_drakanhealercbone_58_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_drakanfighterghost_sn_57_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_nagamageghost_sn_57_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_drakancleric_knmd1_57_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_dragontoothfighter_56_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_dragontoothfighter_57_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_dragontoothmage_56_ae</kill_npc>
+          <kill_npc>
+idraksha_2f_dragontoothmage_57_ae</kill_npc>
+          <kill_npc>
+idraksah_2f_drakanscoutcbone_56_ae</kill_npc>
+          <kill_npc>
+idraksah_2f_drakanscoutcbone_57_ae</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>28704</id>
+    <name>q28704</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Zaellen</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="15">
+          <kill_npc>idraksha_5f_drakanfighterghost_58_ae</kill_npc>
+          <kill_npc>idraksha_5f_nagamageghost_58_ae</kill_npc>
+          <kill_npc>idraksah_5f_drakanfightercbone_58_ae</kill_npc>
+          <kill_npc>idraksha_5f_drakanassassinbone_56_ae</kill_npc>
+          <kill_npc>idraksha_5f_drakanassassinbone_57_ae</kill_npc>
+          <kill_npc>idraksha_5f_drakanassassinbone_58_ae</kill_npc>
+          <kill_npc>idraksah_5f_drakanscoutcbone_58_ae</kill_npc>
+          <kill_npc>idraksha_5f_drakanknightbone_58_ae</kill_npc>
+          <kill_npc>idraksha_5f_drakanscout_knmd_57_ae</kill_npc>
+          <kill_npc>idraksha_5f_nagamagebone_58_ae</kill_npc>
+          <kill_npc>idraksha_5f_drakanhealercbone_56_ae</kill_npc>
+          <kill_npc>idraksha_5f_drakanhealercbone_57_ae</kill_npc>
+          <kill_npc>idraksha_5f_drakanhealercbone_58_ae</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>28705</id>
+    <name>q28705</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Zaellen</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="15">
+          <kill_npc>idraksha_5f_drakanfighterghost_58_ae</kill_npc>
+          <kill_npc>idraksha_5f_nagamageghost_58_ae</kill_npc>
+          <kill_npc>idraksah_5f_drakanfightercbone_58_ae</kill_npc>
+          <kill_npc>idraksha_5f_drakanassassinbone_56_ae</kill_npc>
+          <kill_npc>idraksha_5f_drakanassassinbone_57_ae</kill_npc>
+          <kill_npc>idraksha_5f_drakanassassinbone_58_ae</kill_npc>
+          <kill_npc>idraksah_5f_drakanscoutcbone_58_ae</kill_npc>
+          <kill_npc>idraksha_5f_drakanknightbone_58_ae</kill_npc>
+          <kill_npc>idraksha_5f_drakanscout_knmd_57_ae</kill_npc>
+          <kill_npc>idraksha_5f_nagamagebone_58_ae</kill_npc>
+          <kill_npc>idraksha_5f_drakanhealercbone_56_ae</kill_npc>
+          <kill_npc>idraksha_5f_drakanhealercbone_57_ae</kill_npc>
+          <kill_npc>idraksha_5f_drakanhealercbone_58_ae</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_t_pattern>
+    <id>28706</id>
+    <name>q28706</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Horian</acquired_npc>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>28707</id>
+    <name>q28707</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Althjof</acquired_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_ui_pattern>
+    <id>28708</id>
+    <name>q28708</name>
+    <ui_event_handlers>
+      <on_hyperlink_clicked_ui>
+        <reward_npc>Ein</reward_npc>
+      </on_hyperlink_clicked_ui>
+      <on_use_item_ui>
+        <use_item>QUEST_28708A</use_item>
+      </on_use_item_ui>
+    </ui_event_handlers>
+  </quest_ai_ui_pattern>
+  <quest_ai_t_pattern>
+    <id>28709</id>
+    <name>q28709</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>NPC_Bharakha</acquired_npc>
+        <reward_npc>Shugo_DC1_23</reward_npc>
+        <talk_npc section_val="1">Shulack_DC1</talk_npc>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>28711</id>
+    <name>q28711</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Silion</acquired_npc>
+        <reward_npc>Zaellen</reward_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>28712</id>
+    <name>q28712</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Zaellen</acquired_npc>
+        <reward_npc>Seles</reward_npc>
+        <give_item>QUEST_28712A 1</give_item>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>28713</id>
+    <name>q28713</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Silion</acquired_npc>
+        <reward_npc>Zaellen</reward_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>28714</id>
+    <name>q28714</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Zaellen</acquired_npc>
+        <reward_npc>Seles</reward_npc>
+        <give_item>QUEST_28714A 1</give_item>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>28715</id>
+    <name>q28715</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Silion</acquired_npc>
+        <reward_npc>Zaellen</reward_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>28716</id>
+    <name>q28716</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Zaellen</acquired_npc>
+        <reward_npc>Seles</reward_npc>
+        <give_item>QUEST_28716A 1</give_item>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>28717</id>
+    <name>q28717</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Silion</acquired_npc>
+        <reward_npc>Zaellen</reward_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>28718</id>
+    <name>q28718</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Zaellen</acquired_npc>
+        <reward_npc>Seles</reward_npc>
+        <give_item>QUEST_28718A 1</give_item>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>28719</id>
+    <name>q28719</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Silion</acquired_npc>
+        <reward_npc>Zaellen</reward_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>28720</id>
+    <name>q28720</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Zaellen</acquired_npc>
+        <reward_npc>Seles</reward_npc>
+        <give_item>QUEST_28720A 1</give_item>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>28721</id>
+    <name>q28721</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Silion</acquired_npc>
+        <reward_npc>Zaellen</reward_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>28722</id>
+    <name>q28722</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Zaellen</acquired_npc>
+        <reward_npc>Seles</reward_npc>
+        <give_item>QUEST_28722A 1</give_item>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>28723</id>
+    <name>q28723</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Silion</acquired_npc>
+        <reward_npc>Zaellen</reward_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>28724</id>
+    <name>q28724</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Zaellen</acquired_npc>
+        <reward_npc>Seles</reward_npc>
+        <give_item>QUEST_28724A 1</give_item>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>28725</id>
+    <name>q28725</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Silion</acquired_npc>
+        <reward_npc>Zaellen</reward_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>28726</id>
+    <name>q28726</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Zaellen</acquired_npc>
+        <reward_npc>Seles</reward_npc>
+        <give_item>QUEST_28726A 1</give_item>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>28727</id>
+    <name>q28727</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Silion</acquired_npc>
+        <reward_npc>Zaellen</reward_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>28728</id>
+    <name>q28728</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Zaellen</acquired_npc>
+        <reward_npc>Seles</reward_npc>
+        <give_item>QUEST_28728A 1</give_item>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>28729</id>
+    <name>q28729</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Silion</acquired_npc>
+        <reward_npc>Zaellen</reward_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>28730</id>
+    <name>q28730</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Zaellen</acquired_npc>
+        <reward_npc>Seles</reward_npc>
+        <give_item>QUEST_28730A 1</give_item>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>28731</id>
+    <name>q28731</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Silion</acquired_npc>
+        <reward_npc>Zaellen</reward_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>28732</id>
+    <name>q28732</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Zaellen</acquired_npc>
+        <reward_npc>Seles</reward_npc>
+        <give_item>QUEST_28732A 1</give_item>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>28733</id>
+    <name>q28733</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Silion</acquired_npc>
+        <reward_npc>Zaellen</reward_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>28734</id>
+    <name>q28734</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Zaellen</acquired_npc>
+        <reward_npc>Seles</reward_npc>
+        <give_item>QUEST_28734A 1</give_item>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>28735</id>
+    <name>q28735</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Silion</acquired_npc>
+        <reward_npc>Zaellen</reward_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>28736</id>
+    <name>q28736</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Zaellen</acquired_npc>
+        <reward_npc>Seles</reward_npc>
+        <give_item>QUEST_28736A 1</give_item>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+</quest_ai_patterns>

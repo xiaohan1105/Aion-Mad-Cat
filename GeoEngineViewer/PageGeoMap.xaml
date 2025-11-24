@@ -1,0 +1,66 @@
+﻿<Page x:Class="GeoEngineViewer.PageGeoMap"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:GeoEngineViewer"
+      xmlns:HelixToolkit="http://helix-toolkit.org/wpf"
+      mc:Ignorable="d"
+      Title="Geo Map" Background="White">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="495*"/>
+            <ColumnDefinition Width="5"/>
+            <ColumnDefinition Width="253*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="301*"/>
+            <RowDefinition Height="5"/>
+            <RowDefinition Height="296*"/>
+        </Grid.RowDefinitions>
+
+        <HelixToolkit:HelixViewport3D x:Name="hVp3D" ZoomExtentsWhenLoaded="True" FixedRotationPointEnabled="True" Grid.Column="0" Grid.Row="0" Margin="5" MouseDown="hVp3DMouseDown" Grid.RowSpan="3" Grid.ColumnSpan="2">
+            <HelixToolkit:SunLight/>
+            <ModelVisual3D x:Name="MyMap"/>
+        </HelixToolkit:HelixViewport3D>
+        <StackPanel Grid.Column="0" Grid.Row="2" VerticalAlignment="Bottom" Orientation="Horizontal">
+            <Button Height="20" Width="75" Content="Place Ray" Margin="5 0 0 5" Click="PlaceRay_Click"/>
+            <Button Height="20" Width="80" Content="Get Intersects" Margin="5 0 0 5" Click="Intersects_Click"/>
+            <Button Height="20" Width="75" Content="Get Height" Margin="5 0 0 5" Click="Height_Click"/>
+            <TextBox x:Name="tbStart" Text="0,0,0" Height="20" Width="80" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" Margin="5 0 0 5"/>
+            <TextBox x:Name="tbEnd" Text="0,0,0" Height="20" Width="80" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" Margin="5 0 0 5"/>
+        </StackPanel>
+        <Grid Grid.Column="2" Grid.Row="0" Name="grNavPart">
+            <StackPanel Orientation="Horizontal">
+                <Button Height="20" Width="75" Content="Generate NavMesh" Margin="5 0 0 5" Click="GenNav_Click"/>
+            </StackPanel>
+        </Grid>
+        <!--
+        <Slider x:Name="slTableSize" Grid.Column="2" Grid.Row="0" HorizontalAlignment="Stretch" Margin="10,0,10,5" VerticalAlignment="Bottom" IsSnapToTickEnabled="True" TickPlacement="BottomRight" TickFrequency="256" Value="256" Minimum="256" Maximum="1024" Height="24"/>
+        -->
+        <TextBox x:Name="lbDPreviewDetail" Text="" VerticalAlignment="Top" HorizontalAlignment="Stretch" Grid.Column="2" Grid.Row="2" Height="25" Margin="0" IsReadOnly="True" BorderThickness="0" Background="{x:Null}" BorderBrush="{x:Null}"/>
+        <HelixToolkit:HelixViewport3D x:Name="hVp3DPreview" ZoomExtentsWhenLoaded="True" MouseDown="hVp3DPreviewMouseDown" VerticalAlignment="Stretch" HorizontalAlignment="Stretch" Grid.Column="2" Grid.Row="2" Margin="0,25">
+            <HelixToolkit:SunLight/>
+            <ModelVisual3D x:Name="MyObj"/>
+            <HelixToolkit:GridLinesVisual3D Width="128" Length="128" MinorDistance="1" MajorDistance="1" Thickness="0.04" Fill="Black"/>
+        </HelixToolkit:HelixViewport3D>
+        <StackPanel HorizontalAlignment="Left" Height="50" VerticalAlignment="Bottom" Grid.Column="2" Grid.Row="2">
+            <Label x:Name="lbPos" Grid.Column="2" Grid.Row="2" Height="25" VerticalAlignment="Bottom" HorizontalAlignment="Stretch" Background="White" />
+            <StackPanel Orientation="Horizontal" Height="25">
+                <TextBlock x:Name="tbMyObjectId" TextWrapping="Wrap" Text="Id" Margin="5,0,5,0" HorizontalAlignment="Center" VerticalAlignment="Center" ToolTip="Object Id"/>
+                <CheckBox x:Name="cbNone" Content="None" HorizontalAlignment="Left" Margin="5,0,5,0" VerticalAlignment="Center" Click="cbNone_Click"/>
+                <CheckBox x:Name="cbPhy" Content="Physical" HorizontalAlignment="Left" Margin="5,0,5,0" VerticalAlignment="Center" Click="cbNone_Click"/>
+                <CheckBox x:Name="cbMat" Content="Material" HorizontalAlignment="Left" Margin="5,0,5,0" VerticalAlignment="Center" Click="cbNone_Click"/>
+                <CheckBox x:Name="cbSkill" Content="Skill" HorizontalAlignment="Left" Margin="5,0,5,0" VerticalAlignment="Center" Click="cbNone_Click"/>
+                <CheckBox x:Name="cbWalk" Content="Walk" HorizontalAlignment="Left" Margin="5,0,5,0" VerticalAlignment="Center" Click="cbNone_Click"/>
+                <CheckBox x:Name="cbDoor" Content="Door" HorizontalAlignment="Left" Margin="5,0,5,0" VerticalAlignment="Center" Click="cbNone_Click"/>
+                <CheckBox x:Name="cbEvent" Content="Event" HorizontalAlignment="Left" Margin="5,0,5,0" VerticalAlignment="Center" Click="cbNone_Click"/>
+                <CheckBox x:Name="cbMove" Content="Moveable" HorizontalAlignment="Left" Margin="5,0,5,0" VerticalAlignment="Center" Click="cbNone_Click"/>
+                <TextBox x:Name="tbMaterialId" TextWrapping="Wrap" Text="" VerticalContentAlignment="Center" LostFocus="tbMaterialId_LostFocus" ToolTip="Material Id" BorderThickness="0" />
+            </StackPanel>
+        </StackPanel>
+        <GridSplitter Grid.Row="1" Grid.Column="2" HorizontalAlignment="Stretch" />
+        <GridSplitter Grid.RowSpan="3" Grid.Column="1" HorizontalAlignment="Stretch" />
+    </Grid>
+</Page>

@@ -1,0 +1,467 @@
+<?xml version="1.0" encoding="utf-8"?>
+<quest_ai_patterns xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <quest_ai_t_pattern>
+    <id>30251</id>
+    <name>q30251</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>ionians</acquired_npc>
+        <reward_npc>Barono</reward_npc>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>30252</id>
+    <name>q30252</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Barono</acquired_npc>
+        <reward_npc>Ab1_1011_TreasureGate_Li</reward_npc>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_h_pattern>
+    <id>30253</id>
+    <name>q30253</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Ab1_1011_TreasureGate_Li</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>idabre_core_boss_octaside_kn_55_al</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>30254</id>
+    <name>q30254</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Ab1_1011_TreasureGate_Li</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>idabre_core_boss_guardian_light_fi_55_al</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="1">
+          <kill_npc>idabre_core_boss_guardian_dark_fi_55_al</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>30256</id>
+    <name>q30256</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Laum</acquired_npc>
+        <give_item>QUEST_30256A 1</give_item>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="3">
+          <kill_npc>idabre_core_silikacannon_ra_55_ah</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="10">
+          <kill_npc>idabre_core_millipede_sc_53_an</kill_npc>
+          <kill_npc>idabre_core_millipede_sc_54_an</kill_npc>
+          <kill_npc>idabre_core_millipede_sc_55_an</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>30257</id>
+    <name>q30257</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Laum</acquired_npc>
+        <give_item>QUEST_30257A 1</give_item>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="3">
+          <kill_npc>idabre_core_silikacannon_ra_55_ah</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="10">
+          <kill_npc>idabre_core_millipede_sc_53_an</kill_npc>
+          <kill_npc>idabre_core_millipede_sc_54_an</kill_npc>
+          <kill_npc>idabre_core_millipede_sc_55_an</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>30258</id>
+    <name>q30258</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Laum</acquired_npc>
+        <give_item>QUEST_30258A 1</give_item>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="3">
+          <kill_npc>idabre_core_silikacannon_ra_55_ah</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="10">
+          <kill_npc>idabre_core_millipede_sc_53_an</kill_npc>
+          <kill_npc>idabre_core_millipede_sc_54_an</kill_npc>
+          <kill_npc>idabre_core_millipede_sc_55_an</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>30259</id>
+    <name>q30259</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Laum</acquired_npc>
+        <give_item>QUEST_30259A 1</give_item>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="3">
+          <kill_npc>idabre_core_flyingworm_el_54_ah</kill_npc>
+          <kill_npc>idabre_core_flyingworm_el_55_ah</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="2">
+          <kill_npc>idabre_core_cyclops_fi_55_ah</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>30260</id>
+    <name>q30260</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Laum</acquired_npc>
+        <give_item>QUEST_30260A 1</give_item>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="3">
+          <kill_npc>idabre_core_flyingworm_el_54_ah</kill_npc>
+          <kill_npc>idabre_core_flyingworm_el_55_ah</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="2">
+          <kill_npc>idabre_core_cyclops_fi_55_ah</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_ui_pattern>
+    <id>30261</id>
+    <name>q30261</name>
+    <ui_event_handlers>
+      <on_hyperlink_clicked_ui>
+        <reward_npc>Ab1_1011_TreasureGate_Li</reward_npc>
+        <talk_npc section_val="1">Rentia</talk_npc>
+        <talk_npc section_val="2">Ab1_NPC_LugBug</talk_npc>
+      </on_hyperlink_clicked_ui>
+      <on_use_item_ui>
+        <use_item>QUEST_30261A</use_item>
+      </on_use_item_ui>
+    </ui_event_handlers>
+  </quest_ai_ui_pattern>
+  <quest_ai_h_pattern>
+    <id>30262</id>
+    <name>q30262</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Ab1_1011_TreasureGate_Li</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="10">
+          <kill_npc>idabre_core_seed</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_ui_pattern>
+    <id>30264</id>
+    <name>q30264</name>
+    <ui_event_handlers>
+      <on_hyperlink_clicked_ui>
+        <reward_npc>Hecate</reward_npc>
+      </on_hyperlink_clicked_ui>
+      <on_use_item_ui>
+        <use_item>QUEST_30264A</use_item>
+      </on_use_item_ui>
+    </ui_event_handlers>
+  </quest_ai_ui_pattern>
+  <quest_ai_ui_pattern>
+    <id>30265</id>
+    <name>q30265</name>
+    <ui_event_handlers>
+      <on_hyperlink_clicked_ui>
+        <reward_npc>Pernos</reward_npc>
+        <talk_npc section_val="1">Vatonia</talk_npc>
+        <talk_npc section_val="2">Asteros</talk_npc>
+      </on_hyperlink_clicked_ui>
+      <on_use_item_ui>
+        <use_item>QUEST_30265A</use_item>
+      </on_use_item_ui>
+    </ui_event_handlers>
+  </quest_ai_ui_pattern>
+  <quest_ai_h_pattern>
+    <id>30266</id>
+    <name>q30266</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Ab1_1011_TreasureGate_Li</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="3">
+          <kill_npc>idabre_core_agrint_kn_55_ah</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>30267</id>
+    <name>q30267</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Ab1_1011_TreasureGate_Li</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="2">
+          <kill_npc>idabre_core_artifactcore</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_t_pattern>
+    <id>30351</id>
+    <name>q30351</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Merhen</acquired_npc>
+        <reward_npc>Vare</reward_npc>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>30352</id>
+    <name>q30352</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Vare</acquired_npc>
+        <reward_npc>Ab1_1011_TreasureGate_Da</reward_npc>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_h_pattern>
+    <id>30353</id>
+    <name>q30353</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Ab1_1011_TreasureGate_Da</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>idabre_core_boss_octaside_kn_55_al</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>30354</id>
+    <name>q30354</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Ab1_1011_TreasureGate_Da</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>idabre_core_boss_guardian_light_fi_55_al</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="1">
+          <kill_npc>idabre_core_boss_guardian_dark_fi_55_al</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>30356</id>
+    <name>q30356</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Darkhum</acquired_npc>
+        <give_item>QUEST_30356A 1</give_item>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="3">
+          <kill_npc>idabre_core_silikacannon_ra_55_ah</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="10">
+          <kill_npc>idabre_core_millipede_sc_53_an</kill_npc>
+          <kill_npc>idabre_core_millipede_sc_54_an</kill_npc>
+          <kill_npc>idabre_core_millipede_sc_55_an</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>30357</id>
+    <name>q30357</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Darkhum</acquired_npc>
+        <give_item>QUEST_30357A 1</give_item>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="3">
+          <kill_npc>idabre_core_silikacannon_ra_55_ah</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="10">
+          <kill_npc>idabre_core_millipede_sc_53_an</kill_npc>
+          <kill_npc>idabre_core_millipede_sc_54_an</kill_npc>
+          <kill_npc>idabre_core_millipede_sc_55_an</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>30358</id>
+    <name>q30358</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Darkhum</acquired_npc>
+        <give_item>QUEST_30358A 1</give_item>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="3">
+          <kill_npc>idabre_core_silikacannon_ra_55_ah</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="10">
+          <kill_npc>idabre_core_millipede_sc_53_an</kill_npc>
+          <kill_npc>idabre_core_millipede_sc_54_an</kill_npc>
+          <kill_npc>idabre_core_millipede_sc_55_an</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>30359</id>
+    <name>q30359</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Darkhum</acquired_npc>
+        <give_item>QUEST_30359A 1</give_item>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="3">
+          <kill_npc>idabre_core_flyingworm_el_54_ah</kill_npc>
+          <kill_npc>idabre_core_flyingworm_el_55_ah</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="2">
+          <kill_npc>idabre_core_cyclops_fi_55_ah</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>30360</id>
+    <name>q30360</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Darkhum</acquired_npc>
+        <give_item>QUEST_30360A 1</give_item>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="3">
+          <kill_npc>idabre_core_flyingworm_el_54_ah</kill_npc>
+          <kill_npc>idabre_core_flyingworm_el_55_ah</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="2">
+          <kill_npc>idabre_core_cyclops_fi_55_ah</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_ui_pattern>
+    <id>30361</id>
+    <name>q30361</name>
+    <ui_event_handlers>
+      <on_hyperlink_clicked_ui>
+        <reward_npc>Ab1_1011_TreasureGate_Da</reward_npc>
+        <talk_npc section_val="1">Erik</talk_npc>
+        <talk_npc section_val="2">Ab1_NPC_LugBug</talk_npc>
+      </on_hyperlink_clicked_ui>
+      <on_use_item_ui>
+        <use_item>QUEST_30361A</use_item>
+      </on_use_item_ui>
+    </ui_event_handlers>
+  </quest_ai_ui_pattern>
+  <quest_ai_h_pattern>
+    <id>30362</id>
+    <name>q30362</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Ab1_1011_TreasureGate_Da</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="10">
+          <kill_npc>idabre_core_seed</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_ui_pattern>
+    <id>30364</id>
+    <name>q30364</name>
+    <ui_event_handlers>
+      <on_hyperlink_clicked_ui>
+        <reward_npc>Sif</reward_npc>
+        <talk_npc section_val="1">Lanse</talk_npc>
+      </on_hyperlink_clicked_ui>
+      <on_use_item_ui>
+        <use_item>QUEST_30364A</use_item>
+      </on_use_item_ui>
+    </ui_event_handlers>
+  </quest_ai_ui_pattern>
+  <quest_ai_ui_pattern>
+    <id>30365</id>
+    <name>q30365</name>
+    <ui_event_handlers>
+      <on_hyperlink_clicked_ui>
+        <reward_npc>Arekedil</reward_npc>
+        <talk_npc section_val="1">Annemari</talk_npc>
+        <talk_npc section_val="2">Arekedil</talk_npc>
+        <talk_npc section_val="3">Haug</talk_npc>
+      </on_hyperlink_clicked_ui>
+      <on_use_item_ui>
+        <use_item>DOC_QUEST_30365A</use_item>
+      </on_use_item_ui>
+    </ui_event_handlers>
+  </quest_ai_ui_pattern>
+  <quest_ai_h_pattern>
+    <id>30366</id>
+    <name>q30366</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Ab1_1011_TreasureGate_Da</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="3">
+          <kill_npc>idabre_core_agrint_kn_55_ah</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>30367</id>
+    <name>q30367</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Ab1_1011_TreasureGate_Da</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="2">
+          <kill_npc>idabre_core_artifactcore</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+</quest_ai_patterns>

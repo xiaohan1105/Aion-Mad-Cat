@@ -1,0 +1,261 @@
+<npc_template npc_id="806118" level="60" name="None" name_id="350000" height="2.0" ai="NON_ATTACKABLE" x="1458.7759" y="1302.8674" z="348.55212" heading="0" front="0.35">
+	<stats maxHp="23691" />
+</npc_template>
+<npc_template npc_id="243396" level="80" name="None" name_id="2305732" height="2.24" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1490.3037" y="1305.0231" z="336.6993" heading="10" front="0.392">
+	<stats maxHp="2884679" />
+</npc_template>
+<npc_template npc_id="241330" level="80" name="None" name_id="2303642" height="2.1" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1499.0455" y="1307.3892" z="336.6601" heading="10" front="0.36749998">
+	<stats maxHp="2281519" />
+</npc_template>
+<npc_template npc_id="241330" level="80" name="None" name_id="2303642" height="2.1" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1526.4718" y="1302.7318" z="336.66006" heading="68" front="0.36749998">
+	<stats maxHp="2281519" />
+</npc_template>
+<npc_template npc_id="805778" level="80" name="None" name_id="467015" height="2.0" ai="NON_ATTACKABLE" x="1524.8207" y="1282.1123" z="337.40817" heading="0" front="0.35">
+	<stats maxHp="169133" />
+</npc_template>
+<npc_template npc_id="243396" level="80" name="None" name_id="2305732" height="2.24" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1413.165" y="1341.4121" z="337.9489" heading="95" front="0.392">
+	<stats maxHp="2884679" />
+</npc_template>
+<npc_template npc_id="243396" level="80" name="None" name_id="2305732" height="2.24" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1437.3037" y="1325.5231" z="336.6628" heading="36" front="0.392">
+	<stats maxHp="2884679" />
+</npc_template>
+<npc_template npc_id="836368" level="80" name="None" name_id="470306" height="2.0" title_id="470308" title="None" ai="NON_ATTACKABLE" x="1431.0" y="1313.0" z="336.74335" heading="45" front="0.35">
+	<stats maxHp="169524" />
+</npc_template>
+<npc_template npc_id="241327" level="80" name="None" name_id="2303639" height="2.2" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1432.25" y="1325.75" z="336.66" heading="65" front="0.385">
+	<stats maxHp="2884679" />
+</npc_template>
+<npc_template npc_id="241329" level="80" name="None" name_id="2303641" height="2.0" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1417.75" y="1316.75" z="336.67" heading="68" front="0.35">
+	<stats maxHp="2176622" />
+</npc_template>
+<npc_template npc_id="241327" level="80" name="None" name_id="2303639" height="2.2" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1404.8003" y="1313.9272" z="336.60355" heading="68" front="0.385">
+	<stats maxHp="2884679" />
+</npc_template>
+<npc_template npc_id="243396" level="80" name="None" name_id="2305732" height="2.24" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1455.8037" y="1333.0231" z="336.66" heading="36" front="0.392">
+	<stats maxHp="2884679" />
+</npc_template>
+<npc_template npc_id="243396" level="80" name="None" name_id="2305732" height="2.24" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1481.8037" y="1322.5231" z="336.731" heading="10" front="0.392">
+	<stats maxHp="2884679" />
+</npc_template>
+<npc_template npc_id="241330" level="80" name="None" name_id="2303642" height="2.1" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1490.7504" y="1326.4695" z="336.66006" heading="10" front="0.36749998">
+	<stats maxHp="2281519" />
+</npc_template>
+<npc_template npc_id="731684" level="1" name="None" name_id="467588" height="2.0" ai="NON_ATTACKABLE" x="1488.2455" y="1333.5758" z="336.6601" heading="66" front="0.35">
+	<stats maxHp="172" />
+</npc_template>
+<npc_template npc_id="241327" level="80" name="None" name_id="2303639" height="2.2" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1514.4214" y="1321.2466" z="332.08792" heading="4" front="0.385">
+	<stats maxHp="2884679" />
+</npc_template>
+<npc_template npc_id="241329" level="80" name="None" name_id="2303641" height="2.0" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1515.1154" y="1319.3379" z="332.1469" heading="4" front="0.35">
+	<stats maxHp="2176622" />
+</npc_template>
+<npc_template npc_id="241327" level="80" name="None" name_id="2303639" height="2.2" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1515.8162" y="1317.368" z="332.21365" heading="4" front="0.385">
+	<stats maxHp="2884679" />
+</npc_template>
+<npc_template npc_id="243396" level="80" name="None" name_id="2305732" height="2.24" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1520.5724" y="1337.3083" z="329.87515" heading="10" front="0.392">
+	<stats maxHp="2884679" />
+</npc_template>
+<npc_template npc_id="243396" level="80" name="None" name_id="2305732" height="2.24" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1527.1362" y="1321.667" z="329.875" heading="10" front="0.392">
+	<stats maxHp="2884679" />
+</npc_template>
+<npc_template npc_id="241327" level="80" name="None" name_id="2303639" height="2.2" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1572.2817" y="1343.0287" z="316.30164" heading="10" front="0.385">
+	<stats maxHp="2884679" />
+</npc_template>
+<npc_template npc_id="243396" level="80" name="None" name_id="2305732" height="2.24" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1418.8799" y="1345.2585" z="337.93048" heading="95" front="0.392">
+	<stats maxHp="2884679" />
+</npc_template>
+<npc_template npc_id="805995" level="80" name="None" name_id="467294" height="1.16875" title_id="350419" title="None" ai="NON_ATTACKABLE" x="1418.5121" y="1367.6459" z="338.74295" heading="77" front="0.595">
+	<stats maxHp="169133" />
+</npc_template>
+<npc_template npc_id="805994" level="80" name="None" name_id="467293" height="1.16875" title_id="350419" title="None" ai="NON_ATTACKABLE" x="1419.5234" y="1366.0459" z="338.74298" heading="83" front="0.595">
+	<stats maxHp="169133" />
+</npc_template>
+<npc_template npc_id="805993" level="80" name="None" name_id="467292" height="2.0" title_id="463212" title="None" ai="NON_ATTACKABLE" x="1411.1364" y="1366.7615" z="338.20984" heading="94" front="0.35">
+	<stats maxHp="169133" />
+</npc_template>
+<npc_template npc_id="805992" level="80" name="None" name_id="467291" height="2.0" title_id="350417" title="None" ai="NON_ATTACKABLE" x="1408.7762" y="1365.0065" z="338.20984" heading="102" front="0.35">
+	<stats maxHp="169133" />
+</npc_template>
+<npc_template npc_id="241328" level="80" name="None" name_id="2303640" height="2.0" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1458.3556" y="1358.5089" z="336.74094" heading="101" front="0.35">
+	<stats maxHp="2176622" />
+</npc_template>
+<npc_template npc_id="243396" level="80" name="None" name_id="2305732" height="2.24" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1476.1948" y="1372.7438" z="336.59814" heading="70" front="0.392">
+	<stats maxHp="2884679" />
+</npc_template>
+<npc_template npc_id="243396" level="80" name="None" name_id="2305732" height="2.24" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1486.3464" y="1368.3124" z="336.54266" heading="70" front="0.392">
+	<stats maxHp="2884679" />
+</npc_template>
+<npc_template npc_id="835217" level="80" name="None" name_id="469109" height="2.0" title_id="469117" title="None" ai="NON_ATTACKABLE" x="1492.381" y="1365.5469" z="336.6158" heading="75" front="0.35">
+	<stats maxHp="270549" />
+</npc_template>
+<npc_template npc_id="806266" level="80" name="None" name_id="467950" height="2.0" title_id="467978" title="None" ai="NON_ATTACKABLE" x="1502.2758" y="1355.2769" z="336.66016" heading="75" front="0.35">
+	<stats maxHp="270549" />
+</npc_template>
+<npc_template npc_id="806262" level="80" name="None" name_id="467946" height="2.0" title_id="467976" title="None" ai="NON_ATTACKABLE" x="1498.447" y="1359.3135" z="336.66016" heading="75" front="0.35">
+	<stats maxHp="270549" />
+</npc_template>
+<npc_template npc_id="806258" level="80" name="None" name_id="467956" height="2.0" title_id="467974" title="None" ai="NON_ATTACKABLE" x="1495.7849" y="1362.9984" z="336.66013" heading="75" front="0.35">
+	<stats maxHp="270549" />
+</npc_template>
+<npc_template npc_id="241330" level="80" name="None" name_id="2303642" height="2.1" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1507.8412" y="1346.3517" z="336.66013" heading="68" front="0.36749998">
+	<stats maxHp="2281519" />
+</npc_template>
+<npc_template npc_id="806270" level="80" name="None" name_id="467954" height="1.2375" title_id="467980" title="None" ai="NON_ATTACKABLE" x="1505.3453" y="1350.9696" z="336.66013" heading="75" front="0.63">
+	<stats maxHp="169133" />
+</npc_template>
+<npc_template npc_id="241327" level="80" name="None" name_id="2303639" height="2.2" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1566.6548" y="1355.6823" z="316.3142" heading="10" front="0.385">
+	<stats maxHp="2884679" />
+</npc_template>
+<npc_template npc_id="241327" level="80" name="None" name_id="2303639" height="2.2" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1565.6495" y="1357.5579" z="316.3921" heading="10" front="0.385">
+	<stats maxHp="2884679" />
+</npc_template>
+<npc_template npc_id="241327" level="80" name="None" name_id="2303639" height="2.2" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1572.411" y="1354.5627" z="315.6986" heading="117" front="0.385">
+	<stats maxHp="2884679" />
+</npc_template>
+<npc_template npc_id="241328" level="80" name="None" name_id="2303640" height="2.0" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1572.7446" y="1352.7133" z="315.73734" heading="117" front="0.35">
+	<stats maxHp="2176622" />
+</npc_template>
+<npc_template npc_id="241327" level="80" name="None" name_id="2303639" height="2.2" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1573.52" y="1350.8718" z="315.7386" heading="117" front="0.385">
+	<stats maxHp="2884679" />
+</npc_template>
+<npc_template npc_id="248984" level="1" name="None" name_id="350000" height="1.0" ai="NON_ATTACKABLE" x="1581.5123" y="1355.1959" z="314.3612" heading="0" front="0.5">
+	<stats maxHp="1" />
+</npc_template>
+<npc_template npc_id="241327" level="80" name="None" name_id="2303639" height="2.2" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1571.195" y="1345.4005" z="316.1977" heading="10" front="0.385">
+	<stats maxHp="2884679" />
+</npc_template>
+<npc_template npc_id="243651" level="80" name="None" name_id="2305798" height="2.1" title_id="2305766" title="None" ai="NON_ATTACKABLE" x="1407.9653" y="1395.0101" z="334.6869" heading="91" front="0.36749998">
+	<stats maxHp="23664371" />
+</npc_template>
+<npc_template npc_id="243649" level="1" name="None" name_id="2305796" height="2.0" ai="ATTACKABLE" x="1408.0575" y="1392.4364" z="334.55377" heading="30" front="0.35">
+	<stats maxHp="99999999" />
+</npc_template>
+<npc_template npc_id="243651" level="80" name="None" name_id="2305798" height="2.1" title_id="2305766" title="None" ai="NON_ATTACKABLE" x="1427.859" y="1394.8004" z="334.3499" heading="90" front="0.36749998">
+	<stats maxHp="23664371" />
+</npc_template>
+<npc_template npc_id="243693" level="1" name="None" name_id="2305796" height="2.0" ai="ATTACKABLE" x="1418.0201" y="1392.625" z="334.08853" heading="30" front="0.35">
+	<stats maxHp="99999999" />
+</npc_template>
+<npc_template npc_id="243697" level="80" name="None" name_id="350000" height="1.0" ai="NON_ATTACKABLE" x="1417.8728" y="1393.0894" z="336.95273" heading="30" front="0.5">
+	<stats maxHp="23664371" />
+</npc_template>
+<npc_template npc_id="243649" level="1" name="None" name_id="2305796" height="2.0" ai="ATTACKABLE" x="1427.8777" y="1392.3119" z="335.034" heading="30" front="0.35">
+	<stats maxHp="99999999" />
+</npc_template>
+<npc_template npc_id="243396" level="80" name="None" name_id="2305732" height="2.24" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1460.55" y="1392.0128" z="336.65927" heading="38" front="0.392">
+	<stats maxHp="2884679" />
+</npc_template>
+<npc_template npc_id="243396" level="80" name="None" name_id="2305732" height="2.24" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1453.5139" y="1389.4226" z="336.65927" heading="38" front="0.392">
+	<stats maxHp="2884679" />
+</npc_template>
+<npc_template npc_id="241328" level="80" name="None" name_id="2303640" height="2.0" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1490.2261" y="1390.6307" z="337.36615" heading="10" front="0.35">
+	<stats maxHp="2176622" />
+</npc_template>
+<npc_template npc_id="243396" level="80" name="None" name_id="2305732" height="2.24" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1499.2388" y="1388.617" z="337.36615" heading="38" front="0.392">
+	<stats maxHp="2884679" />
+</npc_template>
+<npc_template npc_id="243396" level="80" name="None" name_id="2305732" height="2.24" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1496.6516" y="1395.084" z="337.36615" heading="100" front="0.392">
+	<stats maxHp="2884679" />
+</npc_template>
+<npc_template npc_id="805917" level="80" name="None" name_id="467199" height="1.8899999" title_id="467201" title="None" ai="NON_ATTACKABLE" x="1498.1061" y="1402.3657" z="339.5808" heading="100" front="0.36749998">
+	<stats maxHp="169133" />
+</npc_template>
+<npc_template npc_id="243396" level="80" name="None" name_id="2305732" height="2.24" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1504.688" y="1398.8153" z="337.36618" heading="100" front="0.392">
+	<stats maxHp="2884679" />
+</npc_template>
+<npc_template npc_id="241330" level="80" name="None" name_id="2303642" height="2.1" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1517.8447" y="1396.7438" z="337.36615" heading="38" front="0.36749998">
+	<stats maxHp="2281519" />
+</npc_template>
+<npc_template npc_id="243285" level="68" name="None" name_id="2305610" height="0.8040001" ai="AGGRESSIVE" x="1538.544" y="1399.6519" z="300.75" heading="97" front="0.522">
+	<stats maxHp="26268" />
+</npc_template>
+<npc_template npc_id="243284" level="67" name="None" name_id="2305609" height="0.8040001" ai="AGGRESSIVE" x="1556.6727" y="1398.929" z="300.5" heading="9" front="0.522">
+	<stats maxHp="25773" />
+</npc_template>
+<npc_template npc_id="703064" level="1" name="None" name_id="467417" height="2.0" ai="NON_ATTACKABLE" x="1571.9618" y="1406.0989" z="301.75" heading="66" front="0.35">
+	<stats maxHp="172" />
+</npc_template>
+<npc_template npc_id="243396" level="80" name="None" name_id="2305732" height="2.24" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1427.5878" y="1416.4358" z="333.3679" heading="10" front="0.392">
+	<stats maxHp="2884679" />
+</npc_template>
+<npc_template npc_id="243396" level="80" name="None" name_id="2305732" height="2.24" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1431.1927" y="1411.8927" z="333.3352" heading="10" front="0.392">
+	<stats maxHp="2884679" />
+</npc_template>
+<npc_template npc_id="241330" level="80" name="None" name_id="2303642" height="2.1" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1425.8217" y="1419.1735" z="333.64014" heading="10" front="0.36749998">
+	<stats maxHp="2281519" />
+</npc_template>
+<npc_template npc_id="241330" level="80" name="None" name_id="2303642" height="2.1" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1432.2126" y="1408.8774" z="333.5756" heading="10" front="0.36749998">
+	<stats maxHp="2281519" />
+</npc_template>
+<npc_template npc_id="243695" level="1" name="None" name_id="2305796" height="2.0" ai="ATTACKABLE" x="1416.904" y="1414.8633" z="334.19867" heading="105" front="0.35">
+	<stats maxHp="99999999" />
+</npc_template>
+<npc_template npc_id="243699" level="80" name="None" name_id="350000" height="1.0" ai="NON_ATTACKABLE" x="1416.8145" y="1414.8573" z="335.52594" heading="30" front="0.5">
+	<stats maxHp="23664371" />
+</npc_template>
+<npc_template npc_id="805903" level="80" name="None" name_id="467185" height="8.0" title_id="468949" title="None" ai="NON_ATTACKABLE" x="1494.8223" y="1411.0321" z="334.7809" heading="0" front="2.5">
+	<stats maxHp="169133" />
+</npc_template>
+<npc_template npc_id="243285" level="68" name="None" name_id="2305610" height="0.8040001" ai="AGGRESSIVE" x="1519.2894" y="1413.4558" z="300.75" heading="37" front="0.522">
+	<stats maxHp="26268" />
+</npc_template>
+<npc_template npc_id="241669" level="68" name="None" name_id="2303990" height="2.08" ai="ATTACKABLE" x="1535.7909" y="1424.5829" z="300.75" heading="12" front="0.325">
+	<stats maxHp="26268" />
+</npc_template>
+<npc_template npc_id="243284" level="67" name="None" name_id="2305609" height="0.8040001" ai="AGGRESSIVE" x="1554.5608" y="1434.8882" z="300.71497" heading="56" front="0.522">
+	<stats maxHp="25773" />
+</npc_template>
+<npc_template npc_id="241667" level="68" name="None" name_id="2303988" height="1.2" ai="ATTACKABLE" x="1573.4899" y="1415.7423" z="302.8109" heading="112" front="0.375">
+	<stats maxHp="8519" />
+</npc_template>
+<npc_template npc_id="241666" level="67" name="None" name_id="2303987" height="1.2" ai="ATTACKABLE" x="1572.0493" y="1419.204" z="302.67474" heading="97" front="0.375">
+	<stats maxHp="8359" />
+</npc_template>
+<npc_template npc_id="241666" level="67" name="None" name_id="2303987" height="1.2" ai="ATTACKABLE" x="1574.3551" y="1416.1724" z="302.8623" heading="47" front="0.375">
+	<stats maxHp="8359" />
+</npc_template>
+<npc_template npc_id="243285" level="68" name="None" name_id="2305610" height="0.8040001" ai="AGGRESSIVE" x="1489.134" y="1461.3553" z="300.73254" heading="113" front="0.522">
+	<stats maxHp="26268" />
+</npc_template>
+<npc_template npc_id="243285" level="68" name="None" name_id="2305610" height="0.8040001" ai="AGGRESSIVE" x="1520.5204" y="1444.8441" z="300.63873" heading="35" front="0.522">
+	<stats maxHp="26268" />
+</npc_template>
+<npc_template npc_id="241669" level="68" name="None" name_id="2303990" height="2.08" ai="ATTACKABLE" x="1505.405" y="1453.3564" z="300.70978" heading="47" front="0.325">
+	<stats maxHp="26268" />
+</npc_template>
+<npc_template npc_id="241671" level="68" name="None" name_id="2303992" height="2.9" ai="ATTACKABLE" x="1517.5977" y="1459.9774" z="301.6966" heading="82" front="1.75">
+	<stats maxHp="26268" />
+</npc_template>
+<npc_template npc_id="241671" level="68" name="None" name_id="2303992" height="2.9" ai="ATTACKABLE" x="1538.8243" y="1452.188" z="302.40872" heading="28" front="1.75">
+	<stats maxHp="26268" />
+</npc_template>
+<npc_template npc_id="241668" level="67" name="None" name_id="2303989" height="2.08" ai="ATTACKABLE" x="1549.5886" y="1455.8679" z="301.625" heading="29" front="0.325">
+	<stats maxHp="25773" />
+</npc_template>
+<npc_template npc_id="243396" level="80" name="None" name_id="2305732" height="2.24" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1417.8036" y="1406.6827" z="333.83652" heading="0" front="0.392">
+	<stats maxHp="2884679" />
+</npc_template>
+<npc_template npc_id="798100" level="15" name="None" name_id="350579" height="1.16875" ai="NON_ATTACKABLE" x="0.0" y="0.0" z="0.0" heading="59" front="0.595">
+	<stats maxHp="2256" />
+</npc_template>
+<npc_template npc_id="241327" level="80" name="None" name_id="2303639" height="2.2" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1495.523" y="1289.4056" z="336.63016" heading="15" front="0.385">
+	<stats maxHp="2884679" />
+</npc_template>
+<npc_template npc_id="241329" level="80" name="None" name_id="2303641" height="2.0" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1496.023" y="1286.9056" z="336.59903" heading="15" front="0.35">
+	<stats maxHp="2176622" />
+</npc_template>
+<npc_template npc_id="241327" level="80" name="None" name_id="2303639" height="2.2" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1496.523" y="1284.4056" z="336.59204" heading="15" front="0.385">
+	<stats maxHp="2884679" />
+</npc_template>
+<npc_template npc_id="241329" level="80" name="None" name_id="2303641" height="2.0" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1421.4795" y="1324.3195" z="336.67755" heading="13" front="0.35">
+	<stats maxHp="2176622" />
+</npc_template>
+<npc_template npc_id="241327" level="80" name="None" name_id="2303639" height="2.2" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1423.8003" y="1324.9272" z="336.67746" heading="15" front="0.385">
+	<stats maxHp="2884679" />
+</npc_template>
+<npc_template npc_id="241327" level="80" name="None" name_id="2303639" height="2.2" title_id="467447" title="None" ai="NON_ATTACKABLE" x="1448.2235" y="1336.4365" z="336.65976" heading="8" front="0.385">
+	<stats maxHp="2884679" />
+</npc_template>
+<npc_template npc_id="798100" level="15" name="None" name_id="350579" height="1.16875" ai="NON_ATTACKABLE" x="0.0" y="0.0" z="0.0" heading="69" front="0.595">
+	<stats maxHp="2256" />
+</npc_template>

@@ -1,0 +1,4602 @@
+<?xml version="1.0" encoding="utf-8"?>
+<npc_tribe_relations xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <tribe Tribe="guard">
+    <aggressive>pc_dark,guard_dark,general_dark,guard_dragon</aggressive>
+    <friendly>pc,dummy,dummy2,light_mob</friendly>
+  </tribe>
+  <tribe Tribe="guard_dark">
+    <aggressive>pc,guard,general,guard_dragon</aggressive>
+    <friendly>pc_dark,dummy,dummy2,dark_mob</friendly>
+  </tribe>
+  <tribe Tribe="guard_dragon">
+    <aggressive>pc_dark,guard_dark,general_dark,pc,guard,general</aggressive>
+  </tribe>
+  <tribe Tribe="useall">
+    <friendly>all</friendly>
+  </tribe>
+  <tribe Tribe="general">
+    <friendly>pc,guard,idtransform_pc,idtransform_deva,ideternity_war_alb_li,ideternity_war_piece</friendly>
+    <none>pc_dark,neutral_dguard,ydummy_dguard,ydummy2_dguard,ldf4b_sparring_dguard,ldf4b_sparring_dguard2,ldf5_dummy1_dguard,ldf5_dummy2_dguard,ldf5_sparring1_dguard,ldf5_sparring2_dguard,f6_invasion_da,f6_invasion_li,ideternity_war_flag_li</none>
+  </tribe>
+  <tribe Tribe="general_dark">
+    <friendly>pc_dark,guard_dark,idtransform_pc,idtransform_deva,ideternity_war_alb_da,ideternity_war_piece</friendly>
+    <none>pc,neutral_lguard,ydummy_lguard,ydummy2_lguard,ldf4b_sparring_guard,ldf4b_sparring_guard2,ldf5_dummy1_lguard,ldf5_dummy2_lguard,ldf5_sparring1_lguard,ldf5_sparring2_lguard,f6_invasion_da,f6_invasion_li,ideternity_war_flag_da</none>
+  </tribe>
+  <tribe Tribe="general_dragon">
+    <none>all</none>
+  </tribe>
+  <tribe Tribe="field_object_light">
+    <friendly>pc</friendly>
+    <none>pc_dark</none>
+  </tribe>
+  <tribe Tribe="field_object_dark">
+    <friendly>pc_dark</friendly>
+    <none>pc_dark</none>
+  </tribe>
+  <tribe Tribe="monster">
+    <hostile>pc,pc_dark,yun_guard,idab1_ere_smigol,idab1_ere_heal_01,idab1_ere_heal_02,idab1_ere_heal_03</hostile>
+  </tribe>
+  <tribe Tribe="None" />
+  <tribe Tribe="Npc" />
+  <tribe Tribe="pc">
+    <neutral>idtransform_dragon_cinema</neutral>
+    <friendly>light_mob,light_sur_mob,light_lich,f6_invasion_da,f6_event_attacker_li,f6_event_cannon_li,f6_event_li,ab1_u_shugo,event_solo_porguss,event_solo_polymorph,event_solo_tog,idab1_ere_hero,idab1_ere_deva,ideternity_war_piece,idab1_ere_escort_deva,idab1_ere_heal_01,idab1_ere_heal_02,idab1_ere_heal_03,f6_event_high_po_li,f6_event_high_wi_li,idab1_heroes_polymorph</friendly>
+    <none>lasberg,neutral_dguard,ydummy_dguard,ydummy2_dguard,ldf4b_sparring_dguard,ldf4b_sparring_dguard2,xdrakan_unattack,ldf5_dummy1_dguard,ldf5_dummy2_dguard,ldf5_sparring1_dguard,ldf5_sparring2_dguard,f6_invasion_li,ideternity_02_boss_area,dreadgion_module_weapon,idab1_ere_prison_door,idab1_ere_poly_bomb,idab1_ere_poly_ice,ideternity_war_flag_li,idab1_ere_darksoul,idab1_ere_poly_soul,ideternity_03_event_da,idinfinity_target,ab1_weapon_li_noatk,ab1_weapon_da_noatk</none>
+  </tribe>
+  <tribe Tribe="pc_dark">
+    <neutral>field_object_all,field_object_all_hostilemonster,idtransform_dragon_cinema</neutral>
+    <friendly>dark_mob,dark_sur_mob,dark_lich,f6_invasion_li,f6_event_attacker_da,f6_event_cannon_da,f6_event_da,ab1_u_shugo,event_solo_porguss,event_solo_polymorph,event_solo_tog,idab1_ere_hero,idab1_ere_deva,ideternity_war_piece,idab1_ere_escort_deva,idab1_ere_heal_01,idab1_ere_heal_02,idab1_ere_heal_03,f6_event_high_po_da,f6_event_high_wi_da,idab1_heroes_polymorph</friendly>
+    <none>neutral_lguard,ydummy_lguard,ydummy2_lguard,ldf4b_sparring_guard,ldf4b_sparring_guard2,xdrakan_unattack,ldf5_dummy1_lguard,ldf5_dummy2_lguard,ldf5_sparring1_lguard,ldf5_sparring2_lguard,f6_invasion_da,ideternity_02_boss_area,dreadgion_module_weapon,idab1_ere_prison_door,idab1_ere_poly_bomb,idab1_ere_poly_ice,ideternity_war_flag_da,idab1_ere_darksoul,idab1_ere_poly_soul,ideternity_03_event_li,idinfinity_target,ab1_weapon_li_noatk,ab1_weapon_da_noatk</none>
+  </tribe>
+  <tribe Tribe="pc_dragon">
+    <friendly>useall_teleporter_li,useall_teleporter_da</friendly>
+  </tribe>
+  <tribe Tribe="pet">
+    <base_tribe>pc</base_tribe>
+  </tribe>
+  <tribe Tribe="pet_dark">
+    <base_tribe>pc_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="aggressivesinglemonster">
+    <aggressive>pc,pc_dark</aggressive>
+    <none>f6_invasion_da,f6_invasion_li,idab1_ere_prison_door</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="aggressivesupportmonster">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>aggressivesupportmonster</support>
+    <none>f6_invasion_da,f6_invasion_li</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="frillfaimamcouple">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>frillfaimamcouple</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="spaky">
+    <aggressive>fungus</aggressive>
+    <support>spaky</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="muta">
+    <aggressive>fungus</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="fungus">
+    <friendly>pc,guard,pc_dark,guard_dark</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="orc">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>orc,goblin</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="goblin">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>orc,goblin</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="polymorphfungy">
+    <friendly>monster,pc_dark,guard_dark,questguard_dark</friendly>
+    <base_tribe>pc</base_tribe>
+  </tribe>
+  <tribe Tribe="fungy">
+    <aggressive>polymorphfungy</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="brax">
+    <support>brax</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="hippolizard">
+    <support>hippolizard</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="frillfaimambaby">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>frillfaimammom</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="frillfaimammom">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>frillfaimambaby</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="fethlot">
+    <support>fethlot</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="gargoyle">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>gargoyle</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="minx">
+    <hostile>zaif</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="zaif">
+    <aggressive>pc,pc_dark,minx,tog</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="tog">
+    <aggressive>pc,pc_dark,minx,zaif</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="guard_d1noattack">
+    <friendly>zaif</friendly>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="zaif_atog">
+    <aggressive>pc,pc_dark,tog_azaif</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="tog_azaif">
+    <aggressive>pc,pc_dark,zaif_atog</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="zaif_aminx">
+    <aggressive>pc,pc_dark,minx_hzaif</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="minx_hzaif">
+    <hostile>zaif_aminx</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="merdion">
+    <support>merdion</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="guardian">
+    <aggressive>pc,pc_dark</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="daru">
+    <support>daru</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="lupyllini">
+    <support>lupyllini</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="mosbearbaby">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>mosbearfather</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="mosbearfather">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>mosbearbaby</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="souledstone">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>souledstone_mini</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="souledstone_mini">
+    <aggressive>pc,pc_dark</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="minx_hkalnif">
+    <hostile>kalnif_aminx</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="kalnif_aminx">
+    <aggressive>pc,pc_dark,minx_hkalnif</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="kalnif_atog">
+    <aggressive>pc,pc_dark,tog_akalnif</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="tog_akalnif">
+    <aggressive>pc,pc_dark,kalnif_atog</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="farmer_hkerubim_lf1">
+    <hostile>kerubim_afarmer_lf1</hostile>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="kerubim_afarmer_lf1">
+    <aggressive>farmer_hkerubim_lf1</aggressive>
+    <hostile>guard_light_akerubim_lf1</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="guard_light_akerubim_lf1">
+    <aggressive>kerubim_afarmer_lf1</aggressive>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="d1_hkerubim_lf1">
+    <hostile>kerubim_ad1_lf1</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="kerubim_ad1_lf1">
+    <aggressive>d1_hkerubim_lf1</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="brownie">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>krall,brownie</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="browniecoward">
+    <support>browniecoward</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="brownieguard">
+    <support>krall,brownie,browniecoward</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="browniefeller_hzaif_lf1">
+    <aggressive>pc,pc_dark</aggressive>
+    <hostile>zaif_abrowniefeller_lf1</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="zaif_abrowniefeller_lf1">
+    <aggressive>pc,pc_dark,browniefeller_hzaif_lf1</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="krall">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>krall,krallmaster,krall_training</support>
+    <none>krallwizardcy</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="krallmaster">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="krallwizardcy">
+    <aggressive>pc,pc_dark,cyclopsboss</aggressive>
+    <support>krall</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="krall_training">
+    <aggressive>pc,guard,pc_dark,guard_dark,targetbasfelt_df1</aggressive>
+    <support>krall,krallmaster,krall_training</support>
+    <none>krallwizardcy</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="sprigg_hrobberalder_df1">
+    <hostile>robberalder_asprigg_df1</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="robberalder_asprigg_df1">
+    <aggressive>sprigg_hrobberalder_df1</aggressive>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="spriggrefuse_df1">
+    <support>spriggrefuse_df1</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="archerybasfelt_atargetbasfelt_df1">
+    <aggressive>targetbasfelt_df1</aggressive>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="archerybasfelt_atargetbasfelt_lf1">
+    <aggressive>targetbasfelt_df1</aggressive>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="targetbasfelt_df1">
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="archerybasfelt2_atargetbasfelt2_df1">
+    <aggressive>targetbasfelt2_df1</aggressive>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="archerybasfelt2_atargetbasfelt2_lf1">
+    <aggressive>targetbasfelt2_df1</aggressive>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="targetbasfelt2_df1">
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="guard_ftargetbasfelt_df1">
+    <friendly>targetbasfelt_df1,targetbasfelt2_df1</friendly>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="guard_ftargetbasfelt_lf1">
+    <friendly>targetbasfelt_df1,targetbasfelt2_df1</friendly>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="lycan">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>lycan,lycan_mage,lycan_pet,lycan_hunter,ratmanworker,lycanmaster,towerman,lycan_aguard_dark_df1,lycan_training</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="lycan_hunter">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>lycan,lycan_mage,lycan_pet,lycan_hunter,ratmanworker,lycanmaster,towerman,lycan_aguard_dark_df1,lycan_training</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="lycan_mage">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>lycan,lycan_mage,lycan_pet,lycan_hunter,ratmanworker,lycanmaster,towerman,lycan_aguard_dark_df1,lycan_training</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="lycan_aguard_dark_df1">
+    <aggressive>pc,guard,pc_dark,guard_dark,guard_dark_alycanaratman_df1</aggressive>
+    <support>lycan,lycan_mage,lycan_pet,lycan_hunter,ratmanworker,lycanmaster,towerman,lycan_aguard_dark_df1,lycan_training</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="lycan_training">
+    <aggressive>pc,guard,pc_dark,guard_dark,targetbasfelt_df1</aggressive>
+    <support>lycan,lycan_mage,lycan_pet,lycan_hunter,ratmanworker,lycanmaster,towerman,lycan_aguard_dark_df1,lycan_training</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="lycanmaster">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>lycan</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="lycan_pet">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>lycan_hunter</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="lycan_pet_training">
+    <aggressive>pc,guard,pc_dark,guard_dark,targetbasfelt_df1</aggressive>
+    <support>lycan_hunter</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="lycan_sum">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>lycan_mage</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="lycandf2master">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>lycandf2slave1</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="lycandf2slave1">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>lycandf2master</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="lycandf2slave2">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>lycandf2master</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="towerman">
+    <aggressive>pc,pc_dark</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ratman">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>towerman</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ratmanworker">
+    <aggressive>samm</aggressive>
+    <support>ratman,ratmanworker,lycanmaster,lycan,lycan_aguard_dark_df1,ratman_aguard_dark_df1</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ratmandfworker">
+    <aggressive>samm</aggressive>
+    <support>ratman,ratmanworker,ratmandfworker</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="samm">
+    <hostile>ratmanworker</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ratman_aguard_dark_df1">
+    <aggressive>pc,pc_dark,guard_dark_alycanaratman_df1</aggressive>
+    <support>towerman</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="guard_dark_alycanaratman_df1">
+    <aggressive>lycan_aguard_dark_df1,ratman_aguard_dark_df1</aggressive>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="undeadgradiator_df1">
+    <aggressive>undeadgradiator_df1</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="guard_lightma">
+    <friendly>pc,general,guard</friendly>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="guard_darkma">
+    <friendly>pc_dark,general_dark,guard_dark</friendly>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="guard_dragonma">
+    <friendly>pc_dragon,general_dragon,guard_dragon</friendly>
+    <base_tribe>guard_dragon</base_tribe>
+  </tribe>
+  <tribe Tribe="neut">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>neut,neutqueen</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="neutqueen">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>neut,neutqueen</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="neutbug">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>neutqueen</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="aggressive_light">
+    <aggressive>pc,general,guard</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="aggressive_dark">
+    <aggressive>pc_dark,general_dark,guard_dark</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="aggressive_dragon">
+    <aggressive>pc_dragon,general_dragon,guard_dragon</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="polymorphparrot">
+    <friendly>monster</friendly>
+    <base_tribe>pc</base_tribe>
+  </tribe>
+  <tribe Tribe="abdragon_aabdark">
+    <aggressive>abdark_aabdragon</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="abdark_aabdragon">
+    <aggressive>abdragon_aabdark</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="octasidebaby">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>octasidebaby</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="guard_darkaenemy">
+    <aggressive>enemy_aguard_dark</aggressive>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="enemy_aguard_dark">
+    <aggressive>guard_darkaenemy</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="griffo">
+    <support>griffon,griffo</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="griffon">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>griffo</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="shellizardmom">
+    <support>shellizardbaby</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="shellizardbaby">
+    <support>shellizardmom</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="manduritweak">
+    <support>manduritweak</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="cherubim2nd">
+    <support>cherubim2nd</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="lehpar">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>lehpar,lehpar_aguarddark,lehpar_apretor</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="guarddark_alehpar">
+    <aggressive>lehpar_aguarddark</aggressive>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="lehpar_aguarddark">
+    <aggressive>pc,guard,pc_dark,guard_dark,guarddark_alehpar</aggressive>
+    <support>lehpar,lehpar_aguarddark,lehpar_apretor</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="aggressive1_aaggressive2">
+    <aggressive>pc,pc_dark,aggressive2_aaggressive1</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="aggressive2_aaggressive1">
+    <aggressive>pc,pc_dark,aggressive1_aaggressive2</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="lehpar_apretor">
+    <aggressive>pc,guard,pc_dark,guard_dark,pretor_alehpar</aggressive>
+    <support>lehpar,lehpar_aguarddark,lehpar_apretor</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="pretor_alehpar">
+    <aggressive>pc,pc_dark,lehpar_apretor</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="cyclopsboss">
+    <aggressive>pc,pc_dark,krallwizardcy</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="fireelboss">
+    <aggressive>pc,pc_dark</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="fireel1">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>fireel1,fireelboss</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="fireel2">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>fireel2,fireelboss</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="fireel3">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>fireel3,fireelboss</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="airelboss">
+    <aggressive>pc,pc_dark</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="airel1">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>airel1,airelboss</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="airel2">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>airel2,airelboss</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="airel3">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>airel3,airelboss</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ettin">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>ettin</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="l_drguard_adraggmob1">
+    <aggressive>draggmob_adrguard1</aggressive>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="draggmob_adrguard1">
+    <aggressive>l_drguard_adraggmob1</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="daru_hzaif">
+    <hostile>zaif_adaru</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="zaif_adaru">
+    <aggressive>pc,pc_dark,daru_hzaif</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="muta_hoctaside">
+    <hostile>octaside_amuta</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="octaside_amuta">
+    <aggressive>pc,pc_dark,muta_hoctaside</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="lizardman">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>lizardman</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="atauric">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>ahellhound</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ahellhound">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>atauric</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="apretor">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>atauric</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ghostlight">
+    <aggressive>pc_dark</aggressive>
+    <friendly>pc</friendly>
+    <support>ghostlight</support>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="ghostdark">
+    <aggressive>pc</aggressive>
+    <friendly>pc_dark</friendly>
+    <support>ghostdark</support>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="bmlguardian">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>bmlguardian</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="bmdguardian">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>bmdguardian</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="gmaster">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>gslave</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="gslave">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>gmaster</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="elemental_fire">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>elemental_fire</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="elemental_earth">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>elemental_earth</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="elemental_air">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>elemental_air</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="elemental_water">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>elemental_water</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="bat_family_elite">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>bat_family_elite</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="succubus_elite">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>succubus_elite</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="sam_elite">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>gargoyle_elite,sam_elite,maidengolem_elite</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="maidengolem_elite">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>gargoyle_elite,sam_elite,maidengolem_elite</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="gargoyle_elite">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>gargoyle_elite,sam_elite,maidengolem_elite</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="aggressive_light_hspectre">
+    <aggressive>pc,general,guard</aggressive>
+    <hostile>spectre_aalightdark</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="aggressive_dark_hspectre">
+    <aggressive>pc_dark,general_dark,guard_dark</aggressive>
+    <hostile>spectre_aalightdark</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="spectre_aalightdark">
+    <aggressive>pc,pc_dark,aggressive_light_hspectre,aggressive_dark_hspectre</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="drama_eve_nonpc_a">
+    <aggressive>drama_eve_nonpc_b</aggressive>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="drama_eve_nonpc_b">
+    <aggressive>drama_eve_nonpc_a</aggressive>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="drama_kimeia_npc">
+    <friendly>drama_kimeia_mob</friendly>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="drama_eve_nonpc_darka">
+    <aggressive>drama_eve_nonpc_b</aggressive>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="drama_eve_nonpc_darkb">
+    <aggressive>drama_eve_nonpc_a</aggressive>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="drama_kimeia_darknpc">
+    <friendly>drama_kimeia_mob</friendly>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="drama_kimeia_mob">
+    <aggressive>pc,guard,pc_dark,guard_dark,drama_kimeia_npc,drama_kimeia_darknpc</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="xipeto">
+    <aggressive>pc,pc_dark</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="xipetobaby">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>xipeto</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="tauric">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>tauric</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="crestlich">
+    <support>crestlich</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="nnaga">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>nlizardman,nlizardraiser,nlizardpet,nlizardpriest,nnaga_priest,nnaga,nnaga_elementalist,nnaga_priestboss,xdrakan,xdrakan_elementalist,xdrakan_priest,dragon</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="nnaga_priest">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>nlizardman,nlizardraiser,nlizardpet,nlizardpriest,nnaga_priest,nnaga,nnaga_elementalist,nnaga_priestboss,nnaga_servant,xdrakan,xdrakan_elementalist,xdrakan_priest,dragon</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="nnaga_servant">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>nnaga_priest</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="nnaga_elementalist">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>nlizardman,nlizardraiser,nlizardpet,nlizardpriest,nnaga_priest,nnaga,nnaga_elementalist,nnaga_priestboss,nnaga_elemental,xdrakan,xdrakan_elementalist,xdrakan_priest,dragon</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="nnaga_elemental">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>nnaga_elementalist</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="nlizardman">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>nlizardman,nlizardraiser,nlizardpet,nlizardpriest,nnaga_priest,nnaga,nnaga_elementalist,nnaga_priestboss,xdrakan,xdrakan_elementalist,xdrakan_priest,dragon,nlizardman2</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="nlizardraiser">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>nlizardman,nlizardraiser,nlizardpet,nlizardpriest,nnaga_priest,nnaga,nnaga_elementalist,nnaga_priestboss,xdrakan,xdrakan_elementalist,xdrakan_priest,dragon</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="nlizardpet">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>nlizardraiser</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="nlizardpriest">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>nlizardman,nlizardraiser,nlizardpet,nlizardpriest,nnaga_priest,nnaga,nnaga_elementalist,nnaga_priestboss,xdrakan,xdrakan_elementalist,xdrakan_priest,dragon</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="nnaga_priestboss">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>nlizardman,nlizardraiser,nlizardpet,nlizardpriest,nnaga_priest,nnaga,nnaga_elementalist,xdrakan,xdrakan_elementalist,xdrakan_priest,dragon</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="nnaga_boss_servant">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>nnaga_priestboss</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="seiren_master">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>seiren_master,seiren_snake,seiren</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="seiren_snake">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>seiren_master</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="general_adadr">
+    <aggressive>pc_dark,general_dark,guard_dark,pc_dragon,general_dragon,guard_dragon</aggressive>
+    <friendly>f4raid</friendly>
+    <support>pc</support>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="generalda_alidr">
+    <aggressive>pc,general,guard,pc_dragon,general_dragon,guard_dragon</aggressive>
+    <friendly>f4raid</friendly>
+    <support>pc_dark</support>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="generaldr_alida">
+    <aggressive>pc,general,guard,pc_dark,general_dark,guard_dark</aggressive>
+    <friendly>f4raid</friendly>
+    <base_tribe>general_dragon</base_tribe>
+  </tribe>
+  <tribe Tribe="lizardman_bomb">
+    <aggressive>pc,general,guard,pc_dark,general_dark,guard_dark</aggressive>
+    <friendly>bomb_lizardman</friendly>
+    <support>lizardman_bomb</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="bomb_lizardman">
+    <aggressive>lizardman_bomb</aggressive>
+    <friendly>nnaga</friendly>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="lizardman_kb">
+    <aggressive>pc,general,guard,pc_dark,general_dark,guard_dark</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="drakepurple_master">
+    <aggressive>pc,general,guard,pc_dark,general_dark,guard_dark</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="drakepurple_slave">
+    <support>drakepurple_master</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="draky_bomb_master">
+    <aggressive>pc,general,guard,pc_dark,general_dark,guard_dark</aggressive>
+    <support>nlizardman,nlizardraiser,nlizardpet,nlizardpriest,nnaga_priest,nnaga,nnaga_elementalist</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="draky_bomb_ex">
+    <aggressive>pc,general,guard,pc_dark,general_dark,guard_dark</aggressive>
+    <support>draky_bomb_master</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="firefungy">
+    <support>firefungy</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="nofight">
+    <friendly>pc,guard,pc_dark,guard_dark</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="field_object_all">
+    <neutral>pc_dark</neutral>
+    <base_tribe>field_object_light</base_tribe>
+  </tribe>
+  <tribe Tribe="drakandf3boss">
+    <aggressive>pc,general,guard,pc_dark,general_dark,guard_dark</aggressive>
+    <support>drakandf3slave,drakandf3boss</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="drakandf3slave">
+    <aggressive>pc,general,guard,pc_dark,general_dark,guard_dark</aggressive>
+    <support>drakandf3boss</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="consiade">
+    <aggressive>pc,general,pc_dark,general_dark</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="consiade_sum">
+    <aggressive>pc,general,pc_dark,general_dark</aggressive>
+    <support>consiade</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="parentsmonster">
+    <aggressive>pc,general,guard,pc_dark,general_dark,guard_dark</aggressive>
+    <friendly>childmonster</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="childmonster">
+    <aggressive>pc,general,guard,pc_dark,general_dark,guard_dark</aggressive>
+    <friendly>parentsmonster</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="seiren">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>seiren_master,seiren_snake,seiren</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="test_light_adark">
+    <aggressive>pc_dark,general_dark,guard_dark</aggressive>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="test_light_adragon">
+    <aggressive>pc_dragon,general_dragon,guard_dragon</aggressive>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="test_light_aetc">
+    <aggressive>monster</aggressive>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="test_dark_alight">
+    <aggressive>pc,general,guard</aggressive>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="test_dark_adragon">
+    <aggressive>pc_dragon,general_dragon,guard_dragon</aggressive>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="test_dark_aetc">
+    <aggressive>monster</aggressive>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="test_dragon_alight">
+    <aggressive>pc,general,guard</aggressive>
+    <base_tribe>general_dragon</base_tribe>
+  </tribe>
+  <tribe Tribe="test_dragon_adark">
+    <aggressive>pc_dark,general_dark,guard_dark</aggressive>
+    <base_tribe>general_dragon</base_tribe>
+  </tribe>
+  <tribe Tribe="test_dragon_aetc">
+    <aggressive>monster</aggressive>
+    <base_tribe>general_dragon</base_tribe>
+  </tribe>
+  <tribe Tribe="test_etc_alight">
+    <aggressive>pc,general,guard</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="test_etc_adark">
+    <aggressive>pc_dark,general_dark,guard_dark</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="test_etc_adragon">
+    <aggressive>pc_dragon,general_dragon,guard_dragon</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="abyssdrakangate">
+    <friendly>guard,guard_dark,guard_dragon,pc,pc_dark</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="dark_npc">
+    <aggressive>pc,general,guard</aggressive>
+    <friendly>pc_dark,general_dark,guard_dark,dark_sur_mob,dark_lich,lich_souledstone,dark_mob</friendly>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="light_npc">
+    <aggressive>pc_dark,general_dark,guard_dark</aggressive>
+    <friendly>pc,general,guard,light_sur_mob,light_lich,lich_souledstone,light_mob</friendly>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="dark_mob">
+    <aggressive>pc,general,guard</aggressive>
+    <friendly>pc_dark,general_dark,guard_dark</friendly>
+    <support>dark_npc</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="light_mob">
+    <aggressive>pc_dark,general_dark,guard_dark</aggressive>
+    <friendly>pc,general,guard</friendly>
+    <support>light_npc</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="dark_sur_mob">
+    <aggressive>pc,general,guard</aggressive>
+    <friendly>pc_dark,general_dark,guard_dark</friendly>
+    <support>dark_npc,dark_sur_mob</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="light_sur_mob">
+    <aggressive>pc_dark,general_dark,guard_dark</aggressive>
+    <friendly>pc,general,guard</friendly>
+    <support>light_npc,light_sur_mob</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="dark_lich">
+    <aggressive>pc,general,guard</aggressive>
+    <friendly>pc_dark,general_dark,guard_dark</friendly>
+    <support>dark_npc,dark_sur_mob</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="light_lich">
+    <aggressive>pc_dark,general_dark,guard_dark</aggressive>
+    <friendly>pc,general,guard</friendly>
+    <support>light_npc,light_sur_mob</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="lich_souledstone">
+    <friendly>dark_lich,light_lich</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="light_denlabis">
+    <aggressive>pc_dark,general_dark,guard_dark</aggressive>
+    <friendly>pc,general,guard,firetemple_mob</friendly>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="firetemple_mob">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <friendly>light_denlabis</friendly>
+    <support>firetemple_mob</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="questguard_dark">
+    <aggressive>pc,general,guard</aggressive>
+    <support>pc_dark</support>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="questguard_light">
+    <aggressive>pc_dark,general_dark,guard_dark</aggressive>
+    <support>pc</support>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="brohum">
+    <aggressive>pc,general,guard,pc_dark,general_dark,guard_dark</aggressive>
+    <support>brohum</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="calydon">
+    <aggressive>pc,general,guard</aggressive>
+    <support>calydon</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="calydon_polymorph">
+    <friendly>monster,pc_dark,general_dark,guard_dark,pc,general,guard</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="swellfish">
+    <support>swellfish</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="tricon">
+    <aggressive>pc_dark,general_dark,guard_dark,pc,general,guard</aggressive>
+    <support>tricon,trico</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="trico">
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="protectguard_light">
+    <aggressive>f6_event_da,f6_event_attacker_da,f6_event_cannon_da</aggressive>
+    <friendly>monster,protectguard_light_f2a,f6_event_li,f6_event_attacker_li,f6_event_cannon_li</friendly>
+    <support>protectguard_light_hero</support>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="protectguard_dark">
+    <aggressive>f6_event_li,f6_event_attacker_li,f6_event_cannon_li</aggressive>
+    <friendly>monster,protectguard_dark_f2a,f6_event_da,f6_event_attacker_da,f6_event_cannon_da</friendly>
+    <support>protectguard_dark_hero</support>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="field_object_all_monster">
+    <friendly>monster,pc_dark,general_dark,guard_dark</friendly>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="holyservant">
+    <aggressive>holyservant_debuffer,pc,pc_dark</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="holyservant_debuffer">
+    <aggressive>holyservant</aggressive>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="holyservant_despawn">
+    <friendly>monster</friendly>
+    <support>holyservant</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ranmark">
+    <aggressive>pc,pc_dark,general,general_dark</aggressive>
+    <support>ranmark</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="aggressivesupportmonster2">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>aggressivesinglemonster,aggressivesupportmonster</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="lasberg">
+    <none>pc</none>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="shulack">
+    <aggressive>pc,pc_dark,aggressivetoshulack2</aggressive>
+    <friendly>shulack_attacked</friendly>
+    <support>shulack,shulack_deck,shulack_attacking,shulack_support</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="escort">
+    <hostile>monster,aggressiveescort</hostile>
+    <friendly>pc,pc_dark</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="aggressiveescort">
+    <aggressive>escort</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="xdrakan">
+    <aggressive>pc,guard,pc_dark,guard_dark,escort,idab1_ere_hero,idab1_ere_smigol,idab1_ere_escort_deva,idab1_heroes_polymorph</aggressive>
+    <hostile>idcatacombs_taros</hostile>
+    <neutral>drakan_lguard,drakan_dguard</neutral>
+    <support>xdrakan,xdrakan_elementalist,xdrakan_priest,dragon</support>
+    <none>idab1_ere_prison_door</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="xdrakan_elementalist">
+    <aggressive>pc,guard,pc_dark,guard_dark,escort</aggressive>
+    <support>xdrakan,xdrakan_elementalist,xdrakan_priest,dragon</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="xdrakan_pet">
+    <aggressive>pc,guard,pc_dark,guard_dark,escort</aggressive>
+    <support>xdrakan_elementalist</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="xdrakan_priest">
+    <aggressive>pc,guard,pc_dark,guard_dark,escort</aggressive>
+    <support>xdrakan,xdrakan_elementalist,xdrakan_priest,dragon</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="xdrakan_servant">
+    <aggressive>pc,guard,pc_dark,guard_dark,escort</aggressive>
+    <support>xdrakan_priest</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="aggressivetoshulack">
+    <aggressive>shulack</aggressive>
+    <support>aggressivetoshulack</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="shulack_deck">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>shulack,shulack_deck</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="shulack_deck_killer">
+    <aggressive>shulack_deck</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="dragon">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="dragon_slave">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>dragon</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="dragon_ctrl">
+    <aggressive>dragon</aggressive>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="aggressivetoshulack2">
+    <aggressive>shulack</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="spaller">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="spallerctrl">
+    <hostile>spaller</hostile>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="shulack_slave">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>shulack,shulack_slave</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idlf1_monster">
+    <aggressive>pc,pc_dark,escort</aggressive>
+    <support>idlf1_monster</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="aggressivetopcpet">
+    <hostile>pc,pc_dark,general,general_dark</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="generaldr_alida_support">
+    <support>generaldr_alida</support>
+    <base_tribe>general_dragon</base_tribe>
+  </tribe>
+  <tribe Tribe="golem_switch">
+    <support>aggressivesinglemonster</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="useallnonetomonster">
+    <none>monster</none>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="fanatic">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>fanatic,xdrakan_elementalist,xdrakan_priest,dragon,xdrakan</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idtemple_bugs">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>idtemple_bugs</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idtemple_stone">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>idtemple_stone</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idelim">
+    <aggressive>pc,guard,pc_dark,guard_dark,general_dark,aggressivetoidelim</aggressive>
+    <neutral>idelim_friend</neutral>
+    <support>idelim</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idelim_friend">
+    <hostile>idelim</hostile>
+    <friendly>pc,guard,general,pc_dark,guard_dark,general_dark,useall</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="friendlytoidelim">
+    <aggressive>general</aggressive>
+    <friendly>idelim</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="aggressivetoidelim">
+    <aggressive>idelim</aggressive>
+    <neutral>idelim_friend</neutral>
+    <support>pc,guard,general,pc_dark,guard_dark,general_dark</support>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idcatacombs_taros">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>xdrakan</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idcatacombs_drake">
+    <aggressive>pc,pc_dark</aggressive>
+    <friendly>idcatacombs_drake_sum</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idcatacombs_drake_sum">
+    <aggressive>pc,pc_dark,idcatacombs_drake</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="dummy">
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="hostile_all">
+    <hostile>pc,pc_dark,pc_dragon,general,guard,general_dark,guard_dark,general_dragon,guard_dragon,useall,monster</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="aggressive_all">
+    <aggressive>pc,pc_dark,pc_dragon,general,guard,general_dark,guard_dark,general_dragon,guard_dragon,useall,monster</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="f4guard_light">
+    <friendly>f4raid</friendly>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="f4guard_dark">
+    <friendly>f4raid</friendly>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="f4guard_dragon">
+    <friendly>f4raid</friendly>
+    <base_tribe>guard_dragon</base_tribe>
+  </tribe>
+  <tribe Tribe="f4raid">
+    <aggressive>pc,pc_dark</aggressive>
+    <friendly>f4guard_light,f4guard_dark,general_adadr,generalda_alidr,f4guard_dragon,generaldr_alida,guard,guard_dark</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="dramata">
+    <aggressive>pc,guard,general,pc_dark,guard_dark,general_dark</aggressive>
+    <neutral>aggressivesupportmonster</neutral>
+    <support>dramata</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="dramatatimera">
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="dramatatimerb">
+    <aggressive>dramatatimera</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="drakanpolymorph">
+    <aggressive>drakandoor</aggressive>
+    <friendly>pc,general,guard_dark</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="drakandoor">
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ghtimer">
+    <aggressive>guard,guard_dark</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="shulack_attacking">
+    <aggressive>pc,guard,general,pc_dark,guard_dark,general_dark,shulack_attacked</aggressive>
+    <support>shulack,shulack_support</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="shulack_attacked">
+    <aggressive>shulack_attacking</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="shulack_support">
+    <support>shulack,shulack_attacking</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="nlizardman2">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="dummy2">
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="dummy_dguard">
+    <aggressive>dummy</aggressive>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="dummy2_dguard">
+    <aggressive>dummy2</aggressive>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="crystal">
+    <aggressive>anti_crystal,pc,pc_dark</aggressive>
+    <friendly>monster,crystal_nmdd</friendly>
+    <support>crystal</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="anti_crystal">
+    <aggressive>crystal</aggressive>
+    <hostile>pc,pc_dark</hostile>
+    <support>anti_crystal</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="dummy_lguard">
+    <aggressive>dummy</aggressive>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="dummy2_lguard">
+    <aggressive>dummy2</aggressive>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="hostileonlymonster">
+    <hostile>monster</hostile>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="atkdrakan">
+    <aggressive>monster,pc_dragon,general_dragon,guard_dragon</aggressive>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="crystal_nmdd">
+    <hostile>pc,pc_dark,guard,guard_dark</hostile>
+    <friendly>crystal_sum</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="crystal_sum">
+    <aggressive>crystal_nmdd</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="general_krall">
+    <friendly>krall,krall_pc</friendly>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="general_dark_lycan">
+    <friendly>lycan,lycan_pc</friendly>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="wave_tree">
+    <aggressive>wave_swarm1,wave_swarm2,xdrakan</aggressive>
+    <friendly>pc,pc_dark</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="wave_swarm1">
+    <aggressive>wave_tree,pc,pc_dark</aggressive>
+    <friendly>wave_swarm2</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="wave_swarm2">
+    <aggressive>wave_tree</aggressive>
+    <friendly>wave_swarm1</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="lycan_pc">
+    <hostile>pc,guard,pc_dark,guard_dark</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="krall_pc">
+    <hostile>pc,guard,pc_dark,guard_dark</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idelemental2healsum">
+    <aggressive>aggressivemonster</aggressive>
+    <none>useall</none>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="aggressivemonster">
+    <aggressive>pc,pc_dark</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idyun_xdrakan">
+    <aggressive>pc,pc_dark,idyun_ancient,idyun_polymorph</aggressive>
+    <support>idyun_xdrakan</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idyun_siegeweapon">
+    <aggressive>pc,pc_dark</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idyun_ancient">
+    <aggressive>idyun_xdrakan</aggressive>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idyun_hdrakan">
+    <aggressive>pc,pc_dark,idyun_d1</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idyun_odrakan">
+    <aggressive>pc,pc_dark,idyun_objects</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idyun_rdrakan">
+    <aggressive>idyun_target</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idyun_d1">
+    <hostile>pc,pc_dark</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idyun_objects">
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idyun_target">
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idraksha_drakan">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <neutral>idraksha_dragontooth,idraksha_normal</neutral>
+    <support>idraksha_drakan,idraksha_raksha</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idraksha_dragontooth">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <neutral>idraksha_normal</neutral>
+    <support>idraksha_drakan,idraksha_dragontooth,idraksha_raksha</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idraksha_normal">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <neutral>idraksha_drakan,idraksha_dragontooth</neutral>
+    <support>idraksha_normal,idraksha_raksha</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idraksha_raksha">
+    <hostile>pc,guard,pc_dark,guard_dark</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="decoy">
+    <friendly>pc,pc_dark</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="decoy_hunger">
+    <aggressive>decoy</aggressive>
+    <hostile>pc,pc_dark</hostile>
+    <support>decoy_hunger</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idyun_bomber">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>idyun_ancient</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idyun_antibomber">
+    <hostile>idyun_bomber</hostile>
+    <friendly>pc,pc_dark,idyun_ancient</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="predator">
+    <aggressive>pc,guard,pc_dark,guard_dark,prey</aggressive>
+    <support>predator</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="prey">
+    <hostile>predator,pc,pc_dark</hostile>
+    <support>prey</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idyun_polymorph">
+    <aggressive>idyun_door,xdrakan</aggressive>
+    <hostile>idyun_xdrakan</hostile>
+    <friendly>pc,pc_dark,idyun_ancient</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idyun_door">
+    <aggressive>idyun_vasarti</aggressive>
+    <hostile>idyun_siegeweapon</hostile>
+    <friendly>pc,pc_dark,idyun_ancient</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idyun_vasarti">
+    <aggressive>idyun_merops</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idyun_merops">
+    <hostile>idyun_vasarti</hostile>
+    <friendly>pc,pc_dark,idyun_ancient</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idyun_fist">
+    <hostile>idyun_vasarti</hostile>
+    <friendly>pc,pc_dark,idyun_ancient</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4a_sandwarm">
+    <aggressive>pc,general,guard,pc_dark,general_dark,guard_dark</aggressive>
+    <support>ldf4a_sandwarm</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4a_nepilim">
+    <aggressive>pc,general,guard,pc_dark,general_dark,guard_dark</aggressive>
+    <support>ldf4a_nepilim</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4a_owllau">
+    <aggressive>pc,general,guard,pc_dark,general_dark,guard_dark</aggressive>
+    <support>ldf4a_owllau</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4a_calydon">
+    <aggressive>pc,general,guard,pc_dark,general_dark,guard_dark</aggressive>
+    <support>ldf4a_calydon</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4b_aggressiveyunsoldier">
+    <aggressive>ldf4b_fanatic</aggressive>
+    <hostile>aggressivesinglemonster</hostile>
+    <support>pc,pc_dark</support>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4b_attackwagon">
+    <aggressive>ldf4b_wagon</aggressive>
+    <hostile>pc,guard,pc_dark,guard_dark</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4b_fanatic">
+    <aggressive>pc,pc_dark</aggressive>
+    <hostile>ldf4b_aggressiveyunsoldier</hostile>
+    <support>ldf4b_fanatic</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idldf4a_decoy">
+    <aggressive>decoy,pc,pc_dark</aggressive>
+    <support>decoy_hunger</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="general_idldf4a_intro">
+    <aggressive>general_dark_idldf4a_intro</aggressive>
+    <hostile>pc_dark</hostile>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="general_dark_idldf4a_intro">
+    <aggressive>general_idldf4a_intro</aggressive>
+    <hostile>pc</hostile>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="agressivetomonster">
+    <aggressive>monster</aggressive>
+    <friendly>pc,guard</friendly>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4a_public_monster">
+    <aggressive>pc,pc_dark,general,general_dark,guard,guard_dark</aggressive>
+    <support>ldf4a_public_monster</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="general_ldf4a_public_yun">
+    <aggressive>monster_ldf4a_public_lizardman</aggressive>
+    <hostile>monster</hostile>
+    <friendly>pc,guard,pc_dark,guard_dark</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="monster_ldf4a_public_lizardman">
+    <aggressive>general_ldf4a_public_yun</aggressive>
+    <hostile>pc,guard,pc_dark,guard_dark</hostile>
+    <friendly>ldf4a_public_monster</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ydummy">
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ydummy2">
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ydummy_guard">
+    <aggressive>ydummy</aggressive>
+    <neutral>ydummy2</neutral>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="ydummy2_guard">
+    <aggressive>ydummy2</aggressive>
+    <neutral>ydummy</neutral>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="yun_guard">
+    <aggressive>idyun_xdrakan</aggressive>
+    <hostile>monster</hostile>
+    <friendly>ydummy,ydummy2</friendly>
+    <support>pc,pc_dark,yun_guard,neutral_lguard,neutral_dguard</support>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4b_wagon">
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4b_sparring_guard">
+    <aggressive>ldf4b_sparring_y</aggressive>
+    <none>pc_dark</none>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4b_sparring_y">
+    <aggressive>ldf4b_sparring_guard,ldf4b_sparring_dguard</aggressive>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="gururu_d1">
+    <hostile>pc,pc_dark</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="gururu_deco">
+    <aggressive>gururu_d1</aggressive>
+    <hostile>pc,pc_dark</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4b_sparring_guard2">
+    <aggressive>ldf4b_sparring_y2</aggressive>
+    <none>pc_dark</none>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4b_sparring_y2">
+    <aggressive>ldf4b_sparring_guard2,ldf4b_sparring_dguard2</aggressive>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="ydummy_lguard">
+    <aggressive>ydummy</aggressive>
+    <neutral>ydummy2</neutral>
+    <none>pc_dark</none>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="ydummy2_lguard">
+    <aggressive>ydummy2</aggressive>
+    <neutral>ydummy</neutral>
+    <none>pc_dark</none>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="ydummy_dguard">
+    <aggressive>ydummy</aggressive>
+    <neutral>ydummy2</neutral>
+    <none>pc</none>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="ydummy2_dguard">
+    <aggressive>ydummy2</aggressive>
+    <neutral>ydummy</neutral>
+    <none>pc</none>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4b_sparring_dguard">
+    <aggressive>ldf4b_sparring_y</aggressive>
+    <none>pc</none>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4b_sparring_dguard2">
+    <aggressive>ldf4b_sparring_y2</aggressive>
+    <none>pc</none>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="tdown_drakan">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>tdown_drakan</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="neutral_lguard">
+    <aggressive>idyun_xdrakan</aggressive>
+    <neutral>ydummy_lguard,ydummy2_lguard,ydummy,ydummy2,general_dark</neutral>
+    <support>pc,pc_dark,yun_guard,neutral_lguard,neutral_dguard</support>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="neutral_dguard">
+    <aggressive>idyun_xdrakan</aggressive>
+    <neutral>ydummy_dguard,ydummy2_dguard,ydummy,ydummy2,general</neutral>
+    <support>pc,pc_dark,yun_guard,neutral_lguard,neutral_dguard</support>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4a_nepilim_summon">
+    <aggressive>pc,general,guard,pc_dark,general_dark,guard_dark</aggressive>
+    <support>ldf4a_nepilim,ldf4a_nepilim_summon</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="drakan_lguard">
+    <neutral>xdrakan</neutral>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="drakan_dguard">
+    <neutral>xdrakan</neutral>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4b_mine">
+    <aggressive>idyun_xdrakan</aggressive>
+    <friendly>pc,pc_dark,idyun_ancient</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4a_yun_guard">
+    <hostile>monster</hostile>
+    <friendly>ldf4a_sandwarm,ldf4a_nepilim,ldf4a_owllau,ldf4a_calydon,ldf4a_public_monster,ldf4a_poly_shulack</friendly>
+    <support>pc,pc_dark,ldf4a_yun_guard</support>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="xdrakan_lguard">
+    <aggressive>xdrakan</aggressive>
+    <support>xdrakan_lguard,pc</support>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="xdrakan_dguard">
+    <aggressive>xdrakan</aggressive>
+    <support>xdrakan_dguard,pc_dark</support>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4a_lg_skill">
+    <aggressive>ldf4a_lg_skill_receive</aggressive>
+    <friendly>pc,pc_dark,ldf4a_nepilim</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4a_lg_skill_receive">
+    <aggressive>ldf4a_lg_skill</aggressive>
+    <friendly>pc,pc_dark</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4a_poly_shulack">
+    <friendly>shulack,ldf4a_yun_guard</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="testbattle_npc">
+    <aggressive>monster</aggressive>
+    <friendly>useall</friendly>
+    <support>pc,pc_dark,testbattle_npc</support>
+    <base_tribe>pc</base_tribe>
+  </tribe>
+  <tribe Tribe="tiamatremnant_drakan">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <friendly>tiamatremnant_lizard</friendly>
+    <support>tiamatremnant_drakan,tiamatremnant_lizard_injury</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="tiamatremnant_lizard">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>tiamatremnant_drakan,tiamatremnant_lizard,tiamatremnant_lizard_injury</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="tiamatremnant_lizard_injury">
+    <hostile>pc,guard,pc_dark,guard_dark</hostile>
+    <friendly>tiamatremnant_drakan,tiamatremnant_lizard,tiamatremnant_lizard_injury</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="neutral_guard">
+    <neutral>pc,pc_dark</neutral>
+    <support>neutral_guard,neutral_guard_on_attack,neutral_guard_on_attack01</support>
+    <none>monster</none>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="vritra">
+    <aggressive>pc,guard,pc_dark,guard_dark,escort,idldf5re_solo_q</aggressive>
+    <neutral>xdrakan</neutral>
+    <friendly>vritra,vritrasupport,nonagrressivefriendlyvritra,agrressivefriendlyvritra,agrressivefriendlyvritra2,idvritra_base_rebirth,idf5_td_assult,idf5_td_siege,idrunewp_vritra,idrunewp_ancientarm</friendly>
+    <base_tribe>guard_dragon</base_tribe>
+  </tribe>
+  <tribe Tribe="idevent01_summon">
+    <aggressive>idevent01_tower</aggressive>
+    <friendly>pc,pc_dark</friendly>
+    <support>idevent01_summon</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="light_sur_mob_df2adirectportal">
+    <aggressive>pc_dark,general_dark,guard_dark</aggressive>
+    <hostile>pc,general,guard</hostile>
+    <support>light_npc,light_sur_mob,light_sur_mob_df2adirectportal,light_lich_df2adirectportal</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="light_lich_df2adirectportal">
+    <aggressive>pc_dark,general_dark,guard_dark</aggressive>
+    <hostile>pc,general,guard</hostile>
+    <support>light_npc,light_sur_mob,light_sur_mob_df2adirectportal,light_lich_df2adirectportal</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_calydon">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>ldf5_calydon</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_owllau">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>ldf5_owllau</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_gururu">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>ldf5_gururu</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="elemental_light">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>elemental_light</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="neutral_guard_on_attack">
+    <hostile>pc,pc_dark</hostile>
+    <support>neutral_guard,neutral_guard_on_attack,neutral_guard_on_attack01</support>
+    <none>monster</none>
+    <base_tribe>guard_dragon</base_tribe>
+  </tribe>
+  <tribe Tribe="neutral_guard_on_attack01">
+    <hostile>pc,pc_dark</hostile>
+    <support>neutral_guard,neutral_guard_on_attack,neutral_guard_on_attack01</support>
+    <base_tribe>guard_dragon</base_tribe>
+  </tribe>
+  <tribe Tribe="xdrakan_unattack">
+    <friendly>xdrakan</friendly>
+    <none>pc,pc_dark</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="god_kaisinel">
+    <hostile>tiamat,pc_dark,guard_dark</hostile>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="god_marchutan">
+    <hostile>tiamat,pc,guard</hostile>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="tiamat">
+    <aggressive>god_kaisinel,god_marchutan</aggressive>
+    <hostile>kahrun,pc,pc_dark</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_vespa">
+    <hostile>pc,pc_dark</hostile>
+    <support>ldf5_vespa</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_spakle">
+    <hostile>pc,pc_dark</hostile>
+    <support>ldf5_spakle</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_lupyllini">
+    <hostile>pc,pc_dark</hostile>
+    <support>ldf5_lupyllini</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_brax">
+    <aggressive>pc,pc_dark</aggressive>
+    <friendly>ldf5_brax</friendly>
+    <support>brax</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_shulack_keeper">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>shulack,ldf5_shulack_keeper,ldf5_worker</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_worker">
+    <hostile>pc,pc_dark</hostile>
+    <friendly>ldf5_worker</friendly>
+    <support>shulack,ldf5_shulack_keeper</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="kahrun">
+    <hostile>tiamat,xdrakan</hostile>
+    <friendly>pc,pc_dark</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idtiamat_xdrakan">
+    <aggressive>pc,pc_dark,idtiamat_ancient</aggressive>
+    <support>idtiamat_xdrakan</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idtiamat_ancient">
+    <aggressive>idtiamat_xdrakan</aggressive>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_daru">
+    <aggressive>pc,pc_dark</aggressive>
+    <friendly>ldf5_daru</friendly>
+    <support>daru</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idevent01_tower">
+    <aggressive>idevent01_summon</aggressive>
+    <friendly>pc,pc_dark</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idtiamat_spawnheal">
+    <aggressive>xdrakan</aggressive>
+    <friendly>pc,pc_dark,tiamat,god_kaisinel,god_marchutan</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idtiamat_areahide">
+    <hostile>xdrakan</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idevent01_polymorphl">
+    <hostile>idevent01_summon</hostile>
+    <friendly>pc_dark,idevent01_mc</friendly>
+    <base_tribe>pc</base_tribe>
+  </tribe>
+  <tribe Tribe="idevent01_polymorphd">
+    <hostile>idevent01_summon</hostile>
+    <friendly>pc,idevent01_mc</friendly>
+    <base_tribe>pc_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_siegeweapon">
+    <friendly>pc,general,guard,pc_dark,general_dark,guard_dark,idf5_siegeweapon_pc_dark,idf5_siegeweapon</friendly>
+    <base_tribe>pc</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_siegeweapon_attack">
+    <aggressive>idf5_siegeweapon,idf5_siegeweapon_pc_dark</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idevent01_mc">
+    <hostile>pc,pc_dark</hostile>
+    <friendly>idevent01_polymorphl,idevent01_polymorphd,dragon</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_r2_sync1">
+    <aggressive>pc,pc_dark</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_r2_sync1_attack">
+    <aggressive>idf5_r2_sync1</aggressive>
+    <none>pc,pc_dark</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_r2_sync2">
+    <aggressive>pc,pc_dark</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_r2_sync2_attack">
+    <aggressive>idf5_r2_sync2</aggressive>
+    <none>pc,pc_dark</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_r2_sync3">
+    <aggressive>pc,pc_dark</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_r2_sync3_attack">
+    <aggressive>idf5_r2_sync3</aggressive>
+    <none>pc,pc_dark</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_fungy">
+    <hostile>pc,pc_dark</hostile>
+    <support>ldf5_fungy</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_v_chief_l">
+    <aggressive>ldf5_v_killer_d,ldf5_v_killer_dr,pc_dark,guard_dark,pc_dragon,guard_dragon,general_dragon</aggressive>
+    <friendly>pc,guard,general</friendly>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_v_chief_d">
+    <aggressive>ldf5_v_killer_l,ldf5_v_killer_dr,pc,guard,pc_dragon,guard_dragon,general_dragon</aggressive>
+    <friendly>pc_dark,guard_dark,general_dark</friendly>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_v_chief_dr">
+    <aggressive>ldf5_v_killer_l,ldf5_v_killer_d,pc,pc_dark,guard,guard_dark,general,general_dark</aggressive>
+    <friendly>pc_dragon,guard_dragon,general_dragon</friendly>
+    <base_tribe>guard_dragon</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_v_killer_l">
+    <aggressive>ldf5_v_chief_d,ldf5_v_chief_dr</aggressive>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_v_killer_d">
+    <aggressive>ldf5_v_chief_l,ldf5_v_chief_dr</aggressive>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_v_killer_dr">
+    <aggressive>ldf5_v_chief_l,ldf5_v_chief_d</aggressive>
+    <base_tribe>guard_dragon</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_babarian">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>ldf5_babarian</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_td_weapon_pc">
+    <hostile>monster,pc_dark,general_dark,guard_dark,idf5_td_weapon_pc_dark</hostile>
+    <friendly>pc,general,guard,idf5_td_weapon_pc</friendly>
+    <base_tribe>pc</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_td_door">
+    <hostile>monster</hostile>
+    <friendly>pc,general,guard,pc_dark,general_dark,guard_dark</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_td_assult">
+    <aggressive>pc,general,guard,pc_dark,general_dark,guard_dark,idf5_td_weapon_pc,idf5_td_weapon_pc_dark</aggressive>
+    <friendly>vritra,idf5_td_siege,vritrasupport</friendly>
+    <support>idf5_td_assult</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_td_siege">
+    <aggressive>pc,general,guard,pc_dark,general_dark,guard_dark,idf5_td_door</aggressive>
+    <friendly>vritra,idf5_td_siege,idf5_td_assult,vritrasupport</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="test_attacktopc">
+    <aggressive>pc</aggressive>
+    <support>pc_dark</support>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="test_attacktopc_dark">
+    <aggressive>pc_dark</aggressive>
+    <support>pc</support>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="test_attacktonpc">
+    <aggressive>test_attacktopc,test_attacktopc_dark</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="test_supportnpc">
+    <hostile>test_drakan</hostile>
+    <support>pc,pc_dark</support>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="test_drakan">
+    <aggressive>test_supportnpc</aggressive>
+    <support>xdrakan</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf_v_chief_l">
+    <aggressive>ldf_v_killer_lehpar,ldf_v_killer_krall,ldf_v_killer_lycan</aggressive>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf_v_chief_d">
+    <aggressive>ldf_v_killer_lehpar,ldf_v_killer_krall,ldf_v_killer_lycan</aggressive>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf_v_killer_lehpar">
+    <aggressive>ldf_v_chief_l,ldf_v_chief_d</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf_v_killer_krall">
+    <aggressive>ldf_v_chief_l,ldf_v_chief_d</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf_v_killer_lycan">
+    <aggressive>ldf_v_chief_l,ldf_v_chief_d</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf_v_guard_light">
+    <aggressive>lycan,lehpar,krall</aggressive>
+    <friendly>monster</friendly>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf_v_guard_dark">
+    <aggressive>lycan,lehpar,krall</aggressive>
+    <friendly>monster</friendly>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_td_commander_li">
+    <aggressive>idf5_td_assult,idf5_td_siege,vritrasupport</aggressive>
+    <hostile>monster</hostile>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_td_commander_da">
+    <aggressive>idf5_td_assult,idf5_td_siege,vritrasupport</aggressive>
+    <hostile>monster</hostile>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="idldf5_under_rune">
+    <aggressive>pc,guard,pc_dark,guard_dark,escort</aggressive>
+    <support>idldf5_under_rune</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5b_killer">
+    <aggressive>ldf5b_door_li,ldf5b_door_da,ldf5b_door_dr</aggressive>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5b_door_li">
+    <hostile>ldf5b_killer</hostile>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5b_door_da">
+    <hostile>ldf5b_killer</hostile>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5b_door_dr">
+    <hostile>ldf5b_killer</hostile>
+    <base_tribe>general_dragon</base_tribe>
+  </tribe>
+  <tribe Tribe="field_object_all_hostilemonster">
+    <hostile>monster</hostile>
+    <neutral>pc_dark</neutral>
+    <base_tribe>field_object_light</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5b_fobj_hostilepc">
+    <hostile>pc,pc_dark</hostile>
+    <neutral>general,general_dark,general_dragon</neutral>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_td_guard_light">
+    <aggressive>idf5_td_assult,idf5_td_siege,vritra,vritrasupport</aggressive>
+    <hostile>monster</hostile>
+    <friendly>pc,general</friendly>
+    <support>guard,idf5_td_guard_light</support>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_td_guard_dark">
+    <aggressive>idf5_td_assult,idf5_td_siege,vritra,vritrasupport</aggressive>
+    <hostile>monster</hostile>
+    <friendly>pc_dark,general_dark</friendly>
+    <support>guard_dark,idf5_td_guard_dark</support>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="idrunewp_vritra">
+    <aggressive>pc,guard,pc_dark,guard_dark,escort</aggressive>
+    <neutral>xdrakan</neutral>
+    <support>vritra,idrunewp_escort,idrunewp_vritra</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idrunewp_escort">
+    <neutral>vritra,idrunewp_vritra</neutral>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idrunewp_ancientarm">
+    <aggressive>pc,guard,pc_dark,guard_dark,escort</aggressive>
+    <neutral>idrunewp_escort</neutral>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_debrie">
+    <hostile>pc,pc_dark</hostile>
+    <support>ldf5_debrie</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_neut">
+    <hostile>pc,pc_dark</hostile>
+    <support>ldf5_neut,neut,neutqueen</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idldf5re_solo_q">
+    <aggressive>vritra</aggressive>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_shulack_direct">
+    <aggressive>ldf5_native_direct</aggressive>
+    <hostile>pc,pc_dark</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_native_direct">
+    <aggressive>ldf5_shulack_direct</aggressive>
+    <hostile>pc,pc_dark</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="shulack_slave_notaggressive">
+    <support>shulack</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5b_out_door_killer_li">
+    <aggressive>ldf5b_door_da,ldf5b_door_dr</aggressive>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5b_out_door_killer_da">
+    <aggressive>ldf5b_door_li,ldf5b_door_dr</aggressive>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_muta">
+    <hostile>pc,pc_dark</hostile>
+    <support>ldf5_muta</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="useall_ldf5_tower_li">
+    <aggressive>pc_dark,guard_dark,general_dark</aggressive>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="useall_ldf5_tower_da">
+    <aggressive>pc,guard,general</aggressive>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="monster_friendly_ldfchief">
+    <neutral>ldf_v_chief_l,ldf_v_chief_d</neutral>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="useall_teleporter_li">
+    <none>monster</none>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="useall_teleporter_da">
+    <none>monster</none>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="idasteria_iu_monster">
+    <aggressive>pc,pc_dark,idasteria_iu_polymorphl,idasteria_iu_polymorphd</aggressive>
+    <support>idasteria_iu_monster,idasteria_iu_monster2</support>
+    <none>idasteria_iu_npc</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idasteria_iu_npc">
+    <hostile>idasteria_iu_monster,idasteria_iu_monster2</hostile>
+    <friendly>idasteria_iu_polymorphl,idasteria_iu_polymorphd,pc,pc_dark</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idasteria_iu_polymorphl">
+    <hostile>idasteria_iu_monster,idasteria_iu_monster2</hostile>
+    <friendly>pc_dark,idasteria_iu_atk</friendly>
+    <base_tribe>pc</base_tribe>
+  </tribe>
+  <tribe Tribe="idasteria_iu_polymorphd">
+    <hostile>idasteria_iu_monster,idasteria_iu_monster2</hostile>
+    <friendly>pc,idasteria_iu_atk</friendly>
+    <base_tribe>pc_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_r2_cannon">
+    <hostile>idf5_r2_cannon_attack</hostile>
+    <friendly>monster</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_r2_cannon_attack">
+    <aggressive>pc,general,guard,pc_dark,general_dark,guard_dark</aggressive>
+    <friendly>idf5_r2_cannon</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idasteria_iu_atk">
+    <friendly>idasteria_iu_polymorphl,idasteria_iu_polymorphd,pc,pc_dark</friendly>
+    <none>idasteria_iu_npc</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="useall_hostilepc">
+    <hostile>pc,pc_dark,pet,pet_dark</hostile>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idrunewp_runedevice">
+    <aggressive>pc,guard,pc_dark,guard_dark,escort</aggressive>
+    <support>idrunewp_ancientarm</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idasteria_iu_monster2">
+    <hostile>pc,pc_dark,idasteria_iu_polymorphl,idasteria_iu_polymorphd</hostile>
+    <support>idasteria_iu_monster,idasteria_iu_monster2</support>
+    <none>idasteria_iu_npc</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="nonagrressivefriendlyvritra">
+    <hostile>pc_dark,guard_dark,general_dark</hostile>
+    <friendly>vritra,vritrasupport,idvritra_base_rebirth,idf5_td_assult,idf5_td_siege,agrressivefriendlyvritra,agrressivefriendlyvritra2</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idvritra_base_rebirth">
+    <aggressive>vritra,vritrasupport</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idkamar_vritra">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <hostile>idkamar_siegeweapon_light,idkamar_siegeweapon_dark</hostile>
+    <friendly>idkamar_protectguard_light,idkamar_protectguard_dark</friendly>
+    <support>idkamar_vritra</support>
+    <base_tribe>guard_dragon</base_tribe>
+  </tribe>
+  <tribe Tribe="idrunewp_vritradevice">
+    <aggressive>pc,guard,pc_dark,guard_dark,escort</aggressive>
+    <neutral>xdrakan</neutral>
+    <support>vritra,idrunewp_escort,idrunewp_vritra</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idkamar_siegeweapon_light">
+    <aggressive>idkamar_cannon</aggressive>
+    <hostile>idkamar_vritra</hostile>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="idkamar_siegeweapon_dark">
+    <aggressive>idkamar_cannon</aggressive>
+    <hostile>idkamar_vritra</hostile>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_td_weapon_pc_dark">
+    <hostile>monster,pc,general,guard,idf5_td_weapon_pc</hostile>
+    <friendly>pc_dark,general_dark,guard_dark,idf5_td_weapon_pc_dark</friendly>
+    <base_tribe>pc_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="idrunewp_aggressiveancientarm">
+    <aggressive>idrunewp_ancientarm</aggressive>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="vritrasupport">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <neutral>xdrakan</neutral>
+    <friendly>vritra,nonagrressivefriendlyvritra,idvritra_base_rebirth,idf5_td_assult,idf5_td_siege,agrressivefriendlyvritra,agrressivefriendlyvritra2</friendly>
+    <support>vritrasupport</support>
+    <base_tribe>guard_dragon</base_tribe>
+  </tribe>
+  <tribe Tribe="agrressivefriendlyvritra">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <neutral>xdrakan</neutral>
+    <friendly>vritra,nonagrressivefriendlyvritra,idvritra_base_rebirth,idf5_td_assult,idf5_td_siege,vritrasupport,agrressivefriendlyvritra2</friendly>
+    <support>agrressivefriendlyvritra</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="agrressivefriendlyvritra2">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <neutral>xdrakan</neutral>
+    <friendly>vritra,nonagrressivefriendlyvritra,idvritra_base_rebirth,idf5_td_assult,idf5_td_siege,agrressivefriendlyvritra,vritrasupport</friendly>
+    <support>agrressivefriendlyvritra2</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="vritratank">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <neutral>xdrakan</neutral>
+    <friendly>vritra,nonagrressivefriendlyvritra,idvritra_base_rebirth,idf5_td_assult,idf5_td_siege,agrressivefriendlyvritra,agrressivefriendlyvritra2</friendly>
+    <support>vritrasupport</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="agrressivevritraandpc">
+    <aggressive>pc,guard,pc_dark,guard_dark,vritra,nonagrressivefriendlyvritra,idvritra_base_rebirth,idf5_td_assult,idf5_td_siege,agrressivefriendlyvritra,agrressivefriendlyvritra2,vritrasupport</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="tigran">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>tigran</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5u1_vritra">
+    <aggressive>pc,guard,pc_dark,guard_dark,escort,idf5u1_tank,idf5u1_pcflag</aggressive>
+    <neutral>xdrakan</neutral>
+    <support>idf5u1_vritra,idf5u1_vritraflag,idf5u1_vritraweapon</support>
+    <base_tribe>guard_dragon</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5u1_vritraweapon">
+    <hostile>pc,guard,pc_dark,guard_dark,escort,idf5u1_tank,idf5u1_pcflag</hostile>
+    <neutral>xdrakan</neutral>
+    <friendly>idf5u1_vritra</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5u1_vritratrap">
+    <aggressive>pc,guard,pc_dark,guard_dark,escort,idf5u1_tank,idf5u1_pcflag</aggressive>
+    <neutral>xdrakan</neutral>
+    <friendly>idf5u1_vritra</friendly>
+    <support>idf5u1_vritraflag,idf5u1_vritraweapon</support>
+    <base_tribe>guard_dragon</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5u1_tank">
+    <hostile>idf5u1_vritraweapon</hostile>
+    <neutral>idf5u1_aggressivetank,idf5u1_vritraflag,idf5u1_vritra,idf5u1_vritratrap,monster</neutral>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5u1_aggressivetank">
+    <aggressive>idf5u1_tank</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idkamar_siegeweapon_attack">
+    <aggressive>protectguard_light_siegeweapon,protectguard_dark_siegeweapon</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="protectguard_light_siegeweapon">
+    <aggressive>idkamar_cannon</aggressive>
+    <friendly>monster</friendly>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="protectguard_dark_siegeweapon">
+    <aggressive>idkamar_cannon</aggressive>
+    <friendly>monster</friendly>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_td_bomber">
+    <aggressive>idf5_td_door</aggressive>
+    <friendly>vritra,idf5_td_siege,idf5_td_assult,vritrasupport,pc,pc_dark</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5u2_vritra">
+    <aggressive>pc,guard,pc_dark,guard_dark,escort</aggressive>
+    <neutral>monster,idf5u2_guard,idf5u2_guard_dark,idf5u2_shulack,idf5u2_shulack_slave</neutral>
+    <friendly>idf5u2_arrowtrap</friendly>
+    <support>idf5u2_vritra</support>
+    <base_tribe>guard_dragon</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5u2_vritratrap">
+    <aggressive>pc,guard,pc_dark,guard_dark,escort</aggressive>
+    <neutral>monster,idf5u2_guard,idf5u2_guard_dark,idf5u2_shulack,idf5u2_shulack_slave</neutral>
+    <friendly>idf5u2_vritra,idf5u2_arrowtrap</friendly>
+    <base_tribe>guard_dragon</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5u2_guard">
+    <neutral>monster,idf5u2_vritra,idf5u2_vritratrap,idf5u2_shulack,idf5u2_shulack_slave</neutral>
+    <friendly>idf5u2_arrowtrap</friendly>
+    <support>idf5u2_guard</support>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5u2_guard_dark">
+    <neutral>monster,idf5u2_vritra,idf5u2_vritratrap,idf5u2_shulack,idf5u2_shulack_slave</neutral>
+    <friendly>idf5u2_arrowtrap</friendly>
+    <support>idf5u2_guard_dark</support>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5u2_shulack">
+    <aggressive>pc,pc_dark</aggressive>
+    <neutral>monster,idf5u2_guard,idf5u2_guard_dark,idf5u2_vritra,idf5u2_vritratrap</neutral>
+    <friendly>idf5u2_arrowtrap</friendly>
+    <support>idf5u2_shulack,idf5u2_shulack_escort</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5u2_shulack_slave">
+    <aggressive>pc,pc_dark</aggressive>
+    <neutral>monster,idf5u2_guard,idf5u2_guard_dark,idf5u2_vritra,idf5u2_vritratrap</neutral>
+    <friendly>idf5u2_arrowtrap</friendly>
+    <support>idf5u2_shulack,idf5u2_shulack_slave,idf5u2_shulack_escort</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5u2_shulack_escort">
+    <friendly>idf5u2_arrowtrap</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5u1_vritraflag">
+    <hostile>pc,guard,pc_dark,guard_dark,escort,idf5u1_tank,idf5u1_pcflag</hostile>
+    <neutral>xdrakan</neutral>
+    <friendly>idf5u1_vritra</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5u1_pcflag">
+    <hostile>idf5u1_vritra,idf5u1_vritraweapon,idf5u1_vritratrap,idf5u1_aggressivetank</hostile>
+    <neutral>pc,pc_dark,idf5u1_tank</neutral>
+    <base_tribe>none</base_tribe>
+  </tribe>
+  <tribe Tribe="idkamar_protectguard_light">
+    <friendly>monster,idkamar_vritra</friendly>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="idkamar_protectguard_dark">
+    <friendly>monster,idkamar_vritra</friendly>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5u2_arrowtrap">
+    <hostile>pc,pc_dark,pet,pet_dark</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idkamar_cannon">
+    <aggressive>idkamar_siegeweapon_dark,idkamar_siegeweapon_light,protectguard_light_siegeweapon,protectguard_dark_siegeweapon</aggressive>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idasteria_iu_world_monster">
+    <aggressive>pc,pc_dark,idasteria_iu_world_polymorphl,idasteria_iu_world_polymorphd</aggressive>
+    <support>idasteria_iu_world_monster,idasteria_iu_world_monster2</support>
+    <none>idasteria_iu_world_npc</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idasteria_iu_world_npc">
+    <hostile>idasteria_iu_world_monster,idasteria_iu_world_monster2</hostile>
+    <friendly>idasteria_iu_world_polymorphl,idasteria_iu_world_polymorphd,pc,pc_dark</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idasteria_iu_world_polymorphl">
+    <hostile>idasteria_iu_world_monster,idasteria_iu_world_monster2</hostile>
+    <friendly>pc_dark</friendly>
+    <base_tribe>pc</base_tribe>
+  </tribe>
+  <tribe Tribe="idasteria_iu_world_polymorphd">
+    <hostile>idasteria_iu_world_monster,idasteria_iu_world_monster2</hostile>
+    <friendly>pc</friendly>
+    <base_tribe>pc_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="idasteria_iu_world_monster2">
+    <hostile>pc,pc_dark,idasteria_iu_world_polymorphl,idasteria_iu_world_polymorphd</hostile>
+    <support>idasteria_iu_world_monster,idasteria_iu_world_monster2</support>
+    <none>idasteria_iu_world_npc</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5u2_fobj">
+    <neutral>pc,pc_dark,pet,pet_dark</neutral>
+    <friendly>idf5u2_fobj</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_teleport_monster">
+    <aggressive>pc,pc_dark,pet,pet_dark,idf5_teleport_npc</aggressive>
+    <support>idf5_teleport_monster</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_teleport_npc">
+    <aggressive>idf5_teleport_monster</aggressive>
+    <friendly>pc,pc_dark,pet,pet_dark</friendly>
+    <support>idf5_teleport_npc</support>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="under_01_war_vritra">
+    <aggressive>pc,guard,pc_dark,guard_dark,escort,idldf5re_solo_q</aggressive>
+    <neutral>xdrakan</neutral>
+    <friendly>vritra,vritrasupport,nonagrressivefriendlyvritra,agrressivefriendlyvritra,agrressivefriendlyvritra2,idvritra_base_rebirth,idf5_td_assult,idf5_td_siege,idrunewp_vritra,idrunewp_ancientarm</friendly>
+    <support>under_01_war_vritra</support>
+    <base_tribe>guard_dragon</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_u3_obj">
+    <hostile>idf5_u3_vritra_01,idf5_u3_vritra_02,idf5_u3_vritra_hide,vritra,vritrasupport,idf5_u3_vritra_sum,idf5_u3_vritra</hostile>
+    <friendly>pc,pc_dark</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_u3_vritra_01">
+    <aggressive>idf5_u3_obj</aggressive>
+    <hostile>pc,pc_dark</hostile>
+    <neutral>xdrakan</neutral>
+    <friendly>idf5_u3_vritra_hide,idf5_u3_vritra_02,idf5_u3_cannon,idf5_u3_vritra_sum,idf5_u3_vritra_boss_sum</friendly>
+    <support>vritra,vritrasupport,idf5_u3_vritra_01,idf5_u3_vritra</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_u3_vritra_02">
+    <aggressive>idf5_u3_obj</aggressive>
+    <hostile>pc,pc_dark</hostile>
+    <neutral>xdrakan</neutral>
+    <friendly>idf5_u3_vritra_hide,idf5_u3_vritra_01,idf5_u3_cannon,idf5_u3_vritra_sum,idf5_u3_vritra_boss_sum</friendly>
+    <support>vritra,vritrasupport,idf5_u3_vritra_02,idf5_u3_vritra</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_u3_vritra_hide">
+    <aggressive>idf5_u3_obj</aggressive>
+    <hostile>pc,pc_dark</hostile>
+    <neutral>xdrakan</neutral>
+    <friendly>idf5_u3_vritra_01,idf5_u3_vritra_02,idf5_u3_cannon,idf5_u3_vritra_sum</friendly>
+    <support>vritra,vritrasupport,idf5_u3_vritra_hide,idf5_u3_vritra</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_td_war_light">
+    <friendly>monster,vritra,vritrasupport,general_dark</friendly>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_td_war_dark">
+    <friendly>monster,vritra,vritrasupport,general</friendly>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_u3_cannon">
+    <hostile>idf5_u3_vritra_01,idf5_u3_vritra_02,idf5_u3_vritra_hide,vritra,vritrasupport</hostile>
+    <support>pc,pc_dark,idf5_u3_cannon,idf5_u3_obj</support>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_u1_war_01_guard">
+    <aggressive>monster,pc_dark,general_dark,under_01_war_vritra,idf5_u1_war_01_guard_dark</aggressive>
+    <neutral>field_object_all,field_object_light,field_object_dark,idf5_u1_war_01_reward</neutral>
+    <support>pc,idf5_u1_war_01_guard</support>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_u1_war_01_guard_dark">
+    <aggressive>monster,pc,general,under_01_war_vritra,idf5_u1_war_01_guard</aggressive>
+    <neutral>field_object_all,field_object_light,field_object_dark,idf5_u1_war_01_reward</neutral>
+    <support>pc_dark,idf5_u1_war_01_guard_dark</support>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_u1_war_01_reward">
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_u3_vritra">
+    <aggressive>pc,pc_dark</aggressive>
+    <hostile>idf5_u3_obj</hostile>
+    <friendly>idf5_u3_vritra_sum,idf5_u3_vritra_hide,idf5_u3_vritra_01,idf5_u3_vritra_02,idf5_u3_cannon,idf5_u3_vritra_boss_sum</friendly>
+    <support>idf5_u3_vritra</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_u3_vritra_sum">
+    <aggressive>pc,pc_dark,idf5_u3_obj</aggressive>
+    <friendly>idf5_u3_vritra_sum,idf5_u3_cannon,idf5_u3_vritra_boss_sum</friendly>
+    <support>idf5_u3_vritra,idf5_u3_vritra_hide,idf5_u3_vritra_01,idf5_u3_vritra_02</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_u3_vritra_boss_sum">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>idf5_u3_vritra</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="gab1_01_point_01">
+    <aggressive>gab1_01_point_02,gab1_01_point_03,gab1_01_point_04,gab1_01_point_05,gab1_02_point_01,gab1_02_point_02,gab1_02_point_03,gab1_02_point_04,gab1_02_point_05,gab1_03_point_01,gab1_03_point_02,gab1_03_point_03,gab1_03_point_04,gab1_03_point_05,gab1_04_point_01,gab1_04_point_02,gab1_04_point_03,gab1_04_point_04,gab1_04_point_05,gab1_01_remnant,gab1_02_remnant,gab1_03_remnant,gab1_04_remnant,gab1_monster,gab1_killer</aggressive>
+    <hostile>gab1_sub_dest_70,gab1_sub_dest_71,gab1_sub_dest_72,gab1_sub_drakan,gab1_sub_nonaggressive_drakan,gab1_sub_killer,gab1_monster_nonaggre,gab1_sub_attackable_fobj,gab1_sub_dest_70_aggressive,gab1_sub_dest_71_aggressive,gab1_sub_dest_72_aggressive</hostile>
+    <friendly>gab1_shugo,gab1_turret,gab1_sub_dest_69,gab1_sub_dest_69_aggressive</friendly>
+  </tribe>
+  <tribe Tribe="gab1_01_point_02">
+    <aggressive>gab1_01_point_01,gab1_01_point_03,gab1_01_point_04,gab1_01_point_05,gab1_02_point_01,gab1_02_point_02,gab1_02_point_03,gab1_02_point_04,gab1_02_point_05,gab1_03_point_01,gab1_03_point_02,gab1_03_point_03,gab1_03_point_04,gab1_03_point_05,gab1_04_point_01,gab1_04_point_02,gab1_04_point_03,gab1_04_point_04,gab1_04_point_05,gab1_01_remnant,gab1_02_remnant,gab1_03_remnant,gab1_04_remnant,gab1_monster,gab1_killer</aggressive>
+    <hostile>gab1_monster_nonaggre</hostile>
+    <friendly>gab1_shugo,gab1_turret</friendly>
+  </tribe>
+  <tribe Tribe="gab1_01_point_03">
+    <aggressive>gab1_01_point_01,gab1_01_point_02,gab1_01_point_04,gab1_01_point_05,gab1_02_point_01,gab1_02_point_02,gab1_02_point_03,gab1_02_point_04,gab1_02_point_05,gab1_03_point_01,gab1_03_point_02,gab1_03_point_03,gab1_03_point_04,gab1_03_point_05,gab1_04_point_01,gab1_04_point_02,gab1_04_point_03,gab1_04_point_04,gab1_04_point_05,gab1_01_remnant,gab1_02_remnant,gab1_03_remnant,gab1_04_remnant,gab1_monster,gab1_killer</aggressive>
+    <hostile>gab1_monster_nonaggre</hostile>
+    <friendly>gab1_shugo,gab1_turret</friendly>
+  </tribe>
+  <tribe Tribe="gab1_01_point_04">
+    <aggressive>gab1_01_point_01,gab1_01_point_02,gab1_01_point_03,gab1_01_point_05,gab1_02_point_01,gab1_02_point_02,gab1_02_point_03,gab1_02_point_04,gab1_02_point_05,gab1_03_point_01,gab1_03_point_02,gab1_03_point_03,gab1_03_point_04,gab1_03_point_05,gab1_04_point_01,gab1_04_point_02,gab1_04_point_03,gab1_04_point_04,gab1_04_point_05,gab1_01_remnant,gab1_02_remnant,gab1_03_remnant,gab1_04_remnant,gab1_monster,gab1_killer</aggressive>
+    <hostile>gab1_monster_nonaggre</hostile>
+    <friendly>gab1_shugo,gab1_turret</friendly>
+  </tribe>
+  <tribe Tribe="gab1_01_point_05">
+    <aggressive>gab1_01_point_01,gab1_01_point_02,gab1_01_point_03,gab1_01_point_04,gab1_02_point_01,gab1_02_point_02,gab1_02_point_03,gab1_02_point_04,gab1_02_point_05,gab1_03_point_01,gab1_03_point_02,gab1_03_point_03,gab1_03_point_04,gab1_03_point_05,gab1_04_point_01,gab1_04_point_02,gab1_04_point_03,gab1_04_point_04,gab1_04_point_05,gab1_01_remnant,gab1_02_remnant,gab1_03_remnant,gab1_04_remnant,gab1_monster,gab1_killer</aggressive>
+    <hostile>gab1_monster_nonaggre</hostile>
+    <friendly>gab1_shugo,gab1_turret</friendly>
+  </tribe>
+  <tribe Tribe="gab1_02_point_01">
+    <aggressive>gab1_01_point_01,gab1_01_point_02,gab1_01_point_03,gab1_01_point_04,gab1_01_point_05,gab1_02_point_02,gab1_02_point_03,gab1_02_point_04,gab1_02_point_05,gab1_03_point_01,gab1_03_point_02,gab1_03_point_03,gab1_03_point_04,gab1_03_point_05,gab1_04_point_01,gab1_04_point_02,gab1_04_point_03,gab1_04_point_04,gab1_04_point_05,gab1_01_remnant,gab1_02_remnant,gab1_03_remnant,gab1_04_remnant,gab1_monster,gab1_killer</aggressive>
+    <hostile>gab1_sub_dest_69,gab1_sub_dest_71,gab1_sub_dest_72,gab1_sub_drakan,gab1_sub_nonaggressive_drakan,gab1_sub_killer,gab1_monster_nonaggre,gab1_sub_attackable_fobj,gab1_sub_dest_69_aggressive,gab1_sub_dest_71_aggressive,gab1_sub_dest_72_aggressive</hostile>
+    <friendly>gab1_shugo,gab1_turret,gab1_sub_dest_70,gab1_sub_dest_70_aggressive</friendly>
+  </tribe>
+  <tribe Tribe="gab1_02_point_02">
+    <aggressive>gab1_01_point_01,gab1_01_point_02,gab1_01_point_03,gab1_01_point_04,gab1_01_point_05,gab1_02_point_01,gab1_02_point_03,gab1_02_point_04,gab1_02_point_05,gab1_03_point_01,gab1_03_point_02,gab1_03_point_03,gab1_03_point_04,gab1_03_point_05,gab1_04_point_01,gab1_04_point_02,gab1_04_point_03,gab1_04_point_04,gab1_04_point_05,gab1_01_remnant,gab1_02_remnant,gab1_03_remnant,gab1_04_remnant,gab1_monster,gab1_killer</aggressive>
+    <hostile>gab1_monster_nonaggre</hostile>
+    <friendly>gab1_shugo,gab1_turret</friendly>
+  </tribe>
+  <tribe Tribe="gab1_02_point_03">
+    <aggressive>gab1_01_point_01,gab1_01_point_02,gab1_01_point_03,gab1_01_point_04,gab1_01_point_05,gab1_02_point_01,gab1_02_point_02,gab1_02_point_04,gab1_02_point_05,gab1_03_point_01,gab1_03_point_02,gab1_03_point_03,gab1_03_point_04,gab1_03_point_05,gab1_04_point_01,gab1_04_point_02,gab1_04_point_03,gab1_04_point_04,gab1_04_point_05,gab1_01_remnant,gab1_02_remnant,gab1_03_remnant,gab1_04_remnant,gab1_monster,gab1_killer</aggressive>
+    <hostile>gab1_monster_nonaggre</hostile>
+    <friendly>gab1_shugo,gab1_turret</friendly>
+  </tribe>
+  <tribe Tribe="gab1_02_point_04">
+    <aggressive>gab1_01_point_01,gab1_01_point_02,gab1_01_point_03,gab1_01_point_04,gab1_01_point_05,gab1_02_point_01,gab1_02_point_02,gab1_02_point_03,gab1_02_point_05,gab1_03_point_01,gab1_03_point_02,gab1_03_point_03,gab1_03_point_04,gab1_03_point_05,gab1_04_point_01,gab1_04_point_02,gab1_04_point_03,gab1_04_point_04,gab1_04_point_05,gab1_01_remnant,gab1_02_remnant,gab1_03_remnant,gab1_04_remnant,gab1_monster,gab1_killer</aggressive>
+    <hostile>gab1_monster_nonaggre</hostile>
+    <friendly>gab1_shugo,gab1_turret</friendly>
+  </tribe>
+  <tribe Tribe="gab1_02_point_05">
+    <aggressive>gab1_01_point_01,gab1_01_point_02,gab1_01_point_03,gab1_01_point_04,gab1_01_point_05,gab1_02_point_01,gab1_02_point_02,gab1_02_point_03,gab1_02_point_04,gab1_03_point_01,gab1_03_point_02,gab1_03_point_03,gab1_03_point_04,gab1_03_point_05,gab1_04_point_01,gab1_04_point_02,gab1_04_point_03,gab1_04_point_04,gab1_04_point_05,gab1_01_remnant,gab1_02_remnant,gab1_03_remnant,gab1_04_remnant,gab1_monster,gab1_killer</aggressive>
+    <hostile>gab1_monster_nonaggre</hostile>
+    <friendly>gab1_shugo,gab1_turret</friendly>
+  </tribe>
+  <tribe Tribe="gab1_03_point_01">
+    <aggressive>gab1_01_point_01,gab1_01_point_02,gab1_01_point_03,gab1_01_point_04,gab1_01_point_05,gab1_02_point_01,gab1_02_point_02,gab1_02_point_03,gab1_02_point_04,gab1_02_point_05,gab1_03_point_02,gab1_03_point_03,gab1_03_point_04,gab1_03_point_05,gab1_04_point_01,gab1_04_point_02,gab1_04_point_03,gab1_04_point_04,gab1_04_point_05,gab1_01_remnant,gab1_02_remnant,gab1_03_remnant,gab1_04_remnant,gab1_monster,gab1_killer</aggressive>
+    <hostile>gab1_sub_dest_69,gab1_sub_dest_70,gab1_sub_dest_72,gab1_sub_drakan,gab1_sub_nonaggressive_drakan,gab1_sub_killer,gab1_monster_nonaggre,gab1_sub_attackable_fobj,gab1_sub_dest_69_aggressive,gab1_sub_dest_70_aggressive,gab1_sub_dest_72_aggressive</hostile>
+    <friendly>gab1_shugo,gab1_turret,gab1_sub_dest_71,gab1_sub_dest_71_aggressive</friendly>
+  </tribe>
+  <tribe Tribe="gab1_03_point_02">
+    <aggressive>gab1_01_point_01,gab1_01_point_02,gab1_01_point_03,gab1_01_point_04,gab1_01_point_05,gab1_02_point_01,gab1_02_point_02,gab1_02_point_03,gab1_02_point_04,gab1_02_point_05,gab1_03_point_01,gab1_03_point_03,gab1_03_point_04,gab1_03_point_05,gab1_04_point_01,gab1_04_point_02,gab1_04_point_03,gab1_04_point_04,gab1_04_point_05,gab1_01_remnant,gab1_02_remnant,gab1_03_remnant,gab1_04_remnant,gab1_monster,gab1_killer</aggressive>
+    <hostile>gab1_monster_nonaggre</hostile>
+    <friendly>gab1_shugo,gab1_turret</friendly>
+  </tribe>
+  <tribe Tribe="gab1_03_point_03">
+    <aggressive>gab1_01_point_01,gab1_01_point_02,gab1_01_point_03,gab1_01_point_04,gab1_01_point_05,gab1_02_point_01,gab1_02_point_02,gab1_02_point_03,gab1_02_point_04,gab1_02_point_05,gab1_03_point_01,gab1_03_point_02,gab1_03_point_04,gab1_03_point_05,gab1_04_point_01,gab1_04_point_02,gab1_04_point_03,gab1_04_point_04,gab1_04_point_05,gab1_01_remnant,gab1_02_remnant,gab1_03_remnant,gab1_04_remnant,gab1_monster,gab1_killer</aggressive>
+    <hostile>gab1_monster_nonaggre</hostile>
+    <friendly>gab1_shugo,gab1_turret</friendly>
+  </tribe>
+  <tribe Tribe="gab1_03_point_04">
+    <aggressive>gab1_01_point_01,gab1_01_point_02,gab1_01_point_03,gab1_01_point_04,gab1_01_point_05,gab1_02_point_01,gab1_02_point_02,gab1_02_point_03,gab1_02_point_04,gab1_02_point_05,gab1_03_point_01,gab1_03_point_02,gab1_03_point_03,gab1_03_point_05,gab1_04_point_01,gab1_04_point_02,gab1_04_point_03,gab1_04_point_04,gab1_04_point_05,gab1_01_remnant,gab1_02_remnant,gab1_03_remnant,gab1_04_remnant,gab1_monster,gab1_killer</aggressive>
+    <hostile>gab1_monster_nonaggre</hostile>
+    <friendly>gab1_shugo,gab1_turret</friendly>
+  </tribe>
+  <tribe Tribe="gab1_03_point_05">
+    <aggressive>gab1_01_point_01,gab1_01_point_02,gab1_01_point_03,gab1_01_point_04,gab1_01_point_05,gab1_02_point_01,gab1_02_point_02,gab1_02_point_03,gab1_02_point_04,gab1_02_point_05,gab1_03_point_01,gab1_03_point_02,gab1_03_point_03,gab1_03_point_04,gab1_04_point_01,gab1_04_point_02,gab1_04_point_03,gab1_04_point_04,gab1_04_point_05,gab1_01_remnant,gab1_02_remnant,gab1_03_remnant,gab1_04_remnant,gab1_monster,gab1_killer</aggressive>
+    <hostile>gab1_monster_nonaggre</hostile>
+    <friendly>gab1_shugo,gab1_turret</friendly>
+  </tribe>
+  <tribe Tribe="gab1_04_point_01">
+    <aggressive>gab1_01_point_01,gab1_01_point_02,gab1_01_point_03,gab1_01_point_04,gab1_01_point_05,gab1_02_point_01,gab1_02_point_02,gab1_02_point_03,gab1_02_point_04,gab1_02_point_05,gab1_03_point_01,gab1_03_point_02,gab1_03_point_03,gab1_03_point_04,gab1_03_point_05,gab1_04_point_02,gab1_04_point_03,gab1_04_point_04,gab1_04_point_05,gab1_01_remnant,gab1_02_remnant,gab1_03_remnant,gab1_04_remnant,gab1_monster,gab1_killer</aggressive>
+    <hostile>gab1_sub_dest_69,gab1_sub_dest_70,gab1_sub_dest_71,gab1_sub_drakan,gab1_sub_nonaggressive_drakan,gab1_sub_killer,gab1_monster_nonaggre,gab1_sub_attackable_fobj,gab1_sub_dest_69_aggressive,gab1_sub_dest_70_aggressive,gab1_sub_dest_71_aggressive</hostile>
+    <friendly>gab1_shugo,gab1_turret,gab1_sub_dest_72,gab1_sub_dest_72_aggressive</friendly>
+  </tribe>
+  <tribe Tribe="gab1_04_point_02">
+    <aggressive>gab1_01_point_01,gab1_01_point_02,gab1_01_point_03,gab1_01_point_04,gab1_01_point_05,gab1_02_point_01,gab1_02_point_02,gab1_02_point_03,gab1_02_point_04,gab1_02_point_05,gab1_03_point_01,gab1_03_point_02,gab1_03_point_03,gab1_03_point_04,gab1_03_point_05,gab1_04_point_01,gab1_04_point_03,gab1_04_point_04,gab1_04_point_05,gab1_01_remnant,gab1_02_remnant,gab1_03_remnant,gab1_04_remnant,gab1_monster,gab1_killer</aggressive>
+    <hostile>gab1_monster_nonaggre</hostile>
+    <friendly>gab1_shugo,gab1_turret</friendly>
+  </tribe>
+  <tribe Tribe="gab1_04_point_03">
+    <aggressive>gab1_01_point_01,gab1_01_point_02,gab1_01_point_03,gab1_01_point_04,gab1_01_point_05,gab1_02_point_01,gab1_02_point_02,gab1_02_point_03,gab1_02_point_04,gab1_02_point_05,gab1_03_point_01,gab1_03_point_02,gab1_03_point_03,gab1_03_point_04,gab1_03_point_05,gab1_04_point_01,gab1_04_point_02,gab1_04_point_04,gab1_04_point_05,gab1_01_remnant,gab1_02_remnant,gab1_03_remnant,gab1_04_remnant,gab1_monster,gab1_killer</aggressive>
+    <hostile>gab1_monster_nonaggre</hostile>
+    <friendly>gab1_shugo,gab1_turret</friendly>
+  </tribe>
+  <tribe Tribe="gab1_04_point_04">
+    <aggressive>gab1_01_point_01,gab1_01_point_02,gab1_01_point_03,gab1_01_point_04,gab1_01_point_05,gab1_02_point_01,gab1_02_point_02,gab1_02_point_03,gab1_02_point_04,gab1_02_point_05,gab1_03_point_01,gab1_03_point_02,gab1_03_point_03,gab1_03_point_04,gab1_03_point_05,gab1_04_point_01,gab1_04_point_02,gab1_04_point_03,gab1_04_point_05,gab1_01_remnant,gab1_02_remnant,gab1_03_remnant,gab1_04_remnant,gab1_monster,gab1_killer</aggressive>
+    <hostile>gab1_monster_nonaggre</hostile>
+    <friendly>gab1_shugo,gab1_turret</friendly>
+  </tribe>
+  <tribe Tribe="gab1_04_point_05">
+    <aggressive>gab1_01_point_01,gab1_01_point_02,gab1_01_point_03,gab1_01_point_04,gab1_01_point_05,gab1_02_point_01,gab1_02_point_02,gab1_02_point_03,gab1_02_point_04,gab1_02_point_05,gab1_03_point_01,gab1_03_point_02,gab1_03_point_03,gab1_03_point_04,gab1_03_point_05,gab1_04_point_01,gab1_04_point_02,gab1_04_point_03,gab1_04_point_04,gab1_01_remnant,gab1_02_remnant,gab1_03_remnant,gab1_04_remnant,gab1_monster,gab1_killer</aggressive>
+    <hostile>gab1_monster_nonaggre</hostile>
+    <friendly>gab1_shugo,gab1_turret</friendly>
+  </tribe>
+  <tribe Tribe="gab1_monster">
+    <aggressive>gab1_01_point_01,gab1_01_point_02,gab1_01_point_03,gab1_01_point_04,gab1_01_point_05,gab1_02_point_01,gab1_02_point_02,gab1_02_point_03,gab1_02_point_04,gab1_02_point_05,gab1_03_point_01,gab1_03_point_02,gab1_03_point_03,gab1_03_point_04,gab1_03_point_05,gab1_04_point_01,gab1_04_point_02,gab1_04_point_03,gab1_04_point_04,gab1_04_point_05,gab1_01_remnant,gab1_02_remnant,gab1_03_remnant,gab1_04_remnant</aggressive>
+    <friendly>gab1_shugo,gab1_turret,gab1_killer</friendly>
+  </tribe>
+  <tribe Tribe="gab1_shugo">
+    <friendly>gab1_01_point_01,gab1_01_point_02,gab1_01_point_03,gab1_01_point_04,gab1_01_point_05,gab1_02_point_01,gab1_02_point_02,gab1_02_point_03,gab1_02_point_04,gab1_02_point_05,gab1_03_point_01,gab1_03_point_02,gab1_03_point_03,gab1_03_point_04,gab1_03_point_05</friendly>
+  </tribe>
+  <tribe Tribe="idfortress_switch_light">
+    <neutral>monster,idfortress_vritra,vritrasupport</neutral>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="idfortress_switch_dark">
+    <neutral>monster,idfortress_vritra,vritrasupport,general</neutral>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="idfortress_vritra">
+    <aggressive>pc,guard,pc_dark,guard_dark,escort</aggressive>
+    <neutral>monster,idfortress_switch_light,idfortress_switch_dark</neutral>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="gab1_01_remnant">
+    <aggressive>gab1_01_point_01,gab1_01_point_02,gab1_01_point_03,gab1_01_point_04,gab1_01_point_05,gab1_02_point_01,gab1_02_point_02,gab1_02_point_03,gab1_02_point_04,gab1_02_point_05,gab1_03_point_01,gab1_03_point_02,gab1_03_point_03,gab1_03_point_04,gab1_03_point_05,gab1_04_point_01,gab1_04_point_02,gab1_04_point_03,gab1_04_point_04,gab1_04_point_05,gab1_02_remnant,gab1_03_remnant,gab1_04_remnant,gab1_monster,gab1_monster_nonaggre</aggressive>
+    <friendly>gab1_shugo</friendly>
+  </tribe>
+  <tribe Tribe="gab1_02_remnant">
+    <aggressive>gab1_01_point_01,gab1_01_point_02,gab1_01_point_03,gab1_01_point_04,gab1_01_point_05,gab1_02_point_01,gab1_02_point_02,gab1_02_point_03,gab1_02_point_04,gab1_02_point_05,gab1_03_point_01,gab1_03_point_02,gab1_03_point_03,gab1_03_point_04,gab1_03_point_05,gab1_04_point_01,gab1_04_point_02,gab1_04_point_03,gab1_04_point_04,gab1_04_point_05,gab1_01_remnant,gab1_03_remnant,gab1_04_remnant,gab1_monster,gab1_monster_nonaggre</aggressive>
+    <friendly>gab1_shugo</friendly>
+  </tribe>
+  <tribe Tribe="gab1_03_remnant">
+    <aggressive>gab1_01_point_01,gab1_01_point_02,gab1_01_point_03,gab1_01_point_04,gab1_01_point_05,gab1_02_point_01,gab1_02_point_02,gab1_02_point_03,gab1_02_point_04,gab1_02_point_05,gab1_03_point_01,gab1_03_point_02,gab1_03_point_03,gab1_03_point_04,gab1_03_point_05,gab1_04_point_01,gab1_04_point_02,gab1_04_point_03,gab1_04_point_04,gab1_04_point_05,gab1_01_remnant,gab1_02_remnant,gab1_04_remnant,gab1_monster,gab1_monster_nonaggre</aggressive>
+    <friendly>gab1_shugo</friendly>
+  </tribe>
+  <tribe Tribe="gab1_04_remnant">
+    <aggressive>gab1_01_point_01,gab1_01_point_02,gab1_01_point_03,gab1_01_point_04,gab1_01_point_05,gab1_02_point_01,gab1_02_point_02,gab1_02_point_03,gab1_02_point_04,gab1_02_point_05,gab1_03_point_01,gab1_03_point_02,gab1_03_point_03,gab1_03_point_04,gab1_03_point_05,gab1_04_point_01,gab1_04_point_02,gab1_04_point_03,gab1_04_point_04,gab1_04_point_05,gab1_01_remnant,gab1_02_remnant,gab1_03_remnant,gab1_monster,gab1_monster_nonaggre</aggressive>
+    <friendly>gab1_shugo</friendly>
+  </tribe>
+  <tribe Tribe="idrunewp_runefriend">
+    <support>idrunewp_ancientarm</support>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idldf4_re_01">
+    <aggressive>pc,pc_dark,idldf4_re_01_guard,idldf4_re_01_guard_dark</aggressive>
+    <neutral>idldf4_re_01_door</neutral>
+    <support>idldf4_re_01,aggressivesinglemonster,idldf4_re_01_friend</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idldf4_re_01_door">
+    <neutral>idldf4_re_01,aggressivesinglemonster,idldf4_re_01_friend</neutral>
+    <friendly>pc,pc_dark,idldf4_re_01_guard</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idldf4_re_01_guard">
+    <aggressive>idldf4_re_01,aggressivesinglemonster</aggressive>
+    <support>pc</support>
+    <none>eresukigal,idldf4_re_01_guard_dark,pc_dark</none>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="gab1_turret">
+    <friendly>gab1_01_point_01,gab1_01_point_02,gab1_01_point_03,gab1_01_point_04,gab1_01_point_05,gab1_02_point_01,gab1_02_point_02,gab1_02_point_03,gab1_02_point_04,gab1_02_point_05,gab1_03_point_01,gab1_03_point_02,gab1_03_point_03,gab1_03_point_04,gab1_03_point_05,gab1_04_point_01,gab1_04_point_02,gab1_04_point_03,gab1_04_point_04,gab1_04_point_05,gab1_01_remnant,gab1_02_remnant,gab1_03_remnant,gab1_04_remnant,gab1_monster</friendly>
+  </tribe>
+  <tribe Tribe="ldf4_advance_single">
+    <hostile>pc,pc_dark</hostile>
+    <none>ldf4_advance_godelitelf,ldf4_advance_godelitedm</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4_advance_saam">
+    <hostile>pc,pc_dark</hostile>
+    <support>ldf4_advance_saam</support>
+    <none>ldf4_advance_godelitelf,ldf4_advance_godelitedm</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4_advance_worker">
+    <hostile>pc,pc_dark</hostile>
+    <support>ldf4_advance_worker</support>
+    <none>ldf4_advance_godelitelf,ldf4_advance_godelitedm</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4_advance_chapire_single">
+    <hostile>pc,pc_dark</hostile>
+    <support>ldf4_advance_chapire_single</support>
+    <none>ldf4_advance_godelitelf,ldf4_advance_godelitedm</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4_advance_potcrab">
+    <hostile>pc,pc_dark</hostile>
+    <support>ldf4_advance_potcrab</support>
+    <none>ldf4_advance_godelitelf,ldf4_advance_godelitedm</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4_advance_tiamat">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>ldf4_advance_tiamat</support>
+    <none>ldf4_advance_godelitelf,ldf4_advance_godelitedm</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4_advance_manduri">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>ldf4_advance_manduri</support>
+    <none>ldf4_advance_godelitelf,ldf4_advance_godelitedm</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4_advance_chapire_support">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>ldf4_advance_chapire_support</support>
+    <none>ldf4_advance_godelitelf,ldf4_advance_godelitedm</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4_advance_neuth">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>ldf4_advance_neuth</support>
+    <none>ldf4_advance_godelitelf,ldf4_advance_godelitedm</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4_advance_xiprto">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>ldf4_advance_xiprto</support>
+    <none>ldf4_advance_godelitelf,ldf4_advance_godelitedm</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4_advance_popoku">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>ldf4_advance_popoku</support>
+    <none>ldf4_advance_godelitelf,ldf4_advance_godelitedm</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4_advance_mudthorn">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>ldf4_advance_mudthorn</support>
+    <none>ldf4_advance_godelitelf,ldf4_advance_godelitedm</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idldf4_re_01_guard_dark">
+    <aggressive>idldf4_re_01,aggressivesinglemonster</aggressive>
+    <support>pc_dark</support>
+    <none>eresukigal,idldf4_re_01_guard,pc</none>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="gab1_sub_drakan">
+    <aggressive>gab1_01_point_01,gab1_02_point_01,gab1_03_point_01,gab1_04_point_01</aggressive>
+    <hostile>gab1_sub_dest_69,gab1_sub_dest_70,gab1_sub_dest_71,gab1_sub_dest_72,gab1_sub_dest_69_aggressive,gab1_sub_dest_70_aggressive,gab1_sub_dest_71_aggressive,gab1_sub_dest_72_aggressive</hostile>
+    <support>gab1_sub_drakan,gab1_sub_nonaggressive_drakan</support>
+  </tribe>
+  <tribe Tribe="gab1_sub_nonaggressive_drakan">
+    <hostile>gab1_01_point_01,gab1_02_point_01,gab1_03_point_01,gab1_04_point_01,gab1_sub_dest_69,gab1_sub_dest_70,gab1_sub_dest_71,gab1_sub_dest_72,gab1_sub_dest_69_aggressive,gab1_sub_dest_70_aggressive,gab1_sub_dest_71_aggressive,gab1_sub_dest_72_aggressive</hostile>
+    <friendly>gab1_sub_nonaggressive_drakan</friendly>
+    <support>gab1_sub_drakan</support>
+  </tribe>
+  <tribe Tribe="gab1_sub_dest_69">
+    <hostile>gab1_02_point_01,gab1_03_point_01,gab1_04_point_01,gab1_sub_drakan,gab1_sub_nonaggressive_drakan,gab1_sub_dest_70,gab1_sub_dest_71,gab1_sub_dest_72,gab1_sub_killer,gab1_sub_attackable_fobj,gab1_sub_dest_70_aggressive,gab1_sub_dest_71_aggressive,gab1_sub_dest_72_aggressive</hostile>
+    <friendly>gab1_01_point_01,gab1_sub_dest_69,gab1_sub_dest_69_aggressive</friendly>
+  </tribe>
+  <tribe Tribe="gab1_sub_dest_70">
+    <hostile>gab1_01_point_01,gab1_03_point_01,gab1_04_point_01,gab1_sub_drakan,gab1_sub_nonaggressive_drakan,gab1_sub_dest_69,gab1_sub_dest_71,gab1_sub_dest_72,gab1_sub_killer,gab1_sub_attackable_fobj,gab1_sub_dest_69_aggressive,gab1_sub_dest_71_aggressive,gab1_sub_dest_72_aggressive</hostile>
+    <friendly>gab1_02_point_01,gab1_sub_dest_70,gab1_sub_dest_70_aggressive</friendly>
+  </tribe>
+  <tribe Tribe="gab1_sub_dest_71">
+    <hostile>gab1_01_point_01,gab1_02_point_01,gab1_04_point_01,gab1_sub_drakan,gab1_sub_nonaggressive_drakan,gab1_sub_dest_69,gab1_sub_dest_70,gab1_sub_dest_72,gab1_sub_killer,gab1_sub_attackable_fobj,gab1_sub_dest_69_aggressive,gab1_sub_dest_70_aggressive,gab1_sub_dest_72_aggressive</hostile>
+    <friendly>gab1_03_point_01,gab1_sub_dest_71,gab1_sub_dest_71_aggressive</friendly>
+  </tribe>
+  <tribe Tribe="gab1_sub_dest_72">
+    <hostile>gab1_01_point_01,gab1_02_point_01,gab1_03_point_01,gab1_sub_drakan,gab1_sub_nonaggressive_drakan,gab1_sub_dest_69,gab1_sub_dest_70,gab1_sub_dest_71,gab1_sub_killer,gab1_sub_attackable_fobj,gab1_sub_dest_69_aggressive,gab1_sub_dest_70_aggressive,gab1_sub_dest_71_aggressive</hostile>
+    <friendly>gab1_04_point_01,gab1_sub_dest_72,gab1_sub_dest_72_aggressive</friendly>
+  </tribe>
+  <tribe Tribe="gab1_sub_killer">
+    <aggressive>gab1_sub_dest_69,gab1_sub_dest_70,gab1_sub_dest_71,gab1_sub_dest_72,gab1_sub_dest_69_aggressive,gab1_sub_dest_70_aggressive,gab1_sub_dest_71_aggressive,gab1_sub_dest_72_aggressive</aggressive>
+    <hostile>gab1_01_point_01,gab1_02_point_01,gab1_03_point_01,gab1_04_point_01</hostile>
+    <friendly>gab1_sub_drakan,gab1_sub_nonaggressive_drakan,gab1_sub_attackable_fobj</friendly>
+  </tribe>
+  <tribe Tribe="gab1_killer">
+    <aggressive>gab1_01_point_01,gab1_02_point_01,gab1_03_point_01,gab1_04_point_01</aggressive>
+    <friendly>gab1_shugo,gab1_turret,gab1_monster</friendly>
+  </tribe>
+  <tribe Tribe="ldf5_fortress_vritra">
+    <aggressive>ldf5_fortress_light,ldf5_fortress_dark</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_fortress_light">
+    <aggressive>ldf5_fortress_vritra,ldf5_fortress_dark</aggressive>
+    <hostile>pc_dark</hostile>
+    <base_tribe>pc</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_fortress_dark">
+    <aggressive>ldf5_fortress_vritra,ldf5_fortress_light</aggressive>
+    <hostile>pc</hostile>
+    <base_tribe>pc_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="idldf4_re_01_friend">
+    <support>idldf4_re_01,aggressivesinglemonster</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="worldraid_monster">
+    <aggressive>pc,pc_dark</aggressive>
+    <hostile>worldraid_monster_sandwormsum</hostile>
+    <friendly>guard,guard_dark,guard_dragon,neutral_guard,monster,aggressivesinglemonster,aggressivesupportmonster,xdrakan,vritra,worldraid_monster</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_dummy1">
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_dummy2">
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_dummy1_lguard">
+    <aggressive>ldf5_dummy1</aggressive>
+    <neutral>ldf5_dummy2</neutral>
+    <none>pc_dark</none>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_dummy2_lguard">
+    <aggressive>ldf5_dummy2</aggressive>
+    <neutral>ldf5_dummy1</neutral>
+    <none>pc_dark</none>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_dummy1_dguard">
+    <aggressive>ldf5_dummy1</aggressive>
+    <neutral>ldf5_dummy2</neutral>
+    <none>pc</none>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_dummy2_dguard">
+    <aggressive>ldf5_dummy2</aggressive>
+    <neutral>ldf5_dummy1</neutral>
+    <none>pc</none>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_sparring1_lguard">
+    <aggressive>ldf5_sparring2_lguard</aggressive>
+    <none>pc_dark</none>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_sparring2_lguard">
+    <aggressive>ldf5_sparring1_lguard</aggressive>
+    <none>pc_dark</none>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_sparring1_dguard">
+    <aggressive>ldf5_sparring2_dguard</aggressive>
+    <none>pc</none>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_sparring2_dguard">
+    <aggressive>ldf5_sparring1_dguard</aggressive>
+    <none>pc</none>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4_advance_lguard">
+    <aggressive>pc_dark,ldf4_advance_dguard,ldf4_advance_drguard</aggressive>
+    <neutral>ldf4_advance_single,ldf4_advance_saam,ldf4_advance_worker,ldf4_advance_chapire_single,ldf4_advance_potcrab,ldf4_advance_tiamat,ldf4_advance_manduri,ldf4_advance_chapire_support,ldf4_advance_neuth,ldf4_advance_xiprto,ldf4_advance_popoku,ldf4_advance_mudthorn</neutral>
+    <support>pc,ldf4_advance_lguard</support>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4_advance_dguard">
+    <aggressive>pc,ldf4_advance_lguard,ldf4_advance_drguard</aggressive>
+    <neutral>ldf4_advance_single,ldf4_advance_saam,ldf4_advance_worker,ldf4_advance_chapire_single,ldf4_advance_potcrab,ldf4_advance_tiamat,ldf4_advance_manduri,ldf4_advance_chapire_support,ldf4_advance_neuth,ldf4_advance_xiprto,ldf4_advance_popoku,ldf4_advance_mudthorn</neutral>
+    <support>pc_dark,ldf4_advance_dguard</support>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4_advance_drguard">
+    <aggressive>pc,pc_dark,ldf4_advance_lguard,ldf4_advance_dguard</aggressive>
+    <neutral>ldf4_advance_single,ldf4_advance_saam,ldf4_advance_worker,ldf4_advance_chapire_single,ldf4_advance_potcrab,ldf4_advance_tiamat,ldf4_advance_manduri,ldf4_advance_chapire_support,ldf4_advance_neuth,ldf4_advance_xiprto,ldf4_advance_popoku,ldf4_advance_mudthorn</neutral>
+    <support>ldf4_advance_drguard</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="worldraid_monster_sandwormsum">
+    <friendly>pc,pc_dark,guard,guard_dark,guard_dragon,neutral_guard,monster,aggressivesinglemonster,aggressivesupportmonster,xdrakan,vritra,worldraid_monster,worldraid_monster_sandwormsum</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_fortress_tank_light">
+    <hostile>guard_dark,guard_dragon,monster,teleportor_li,teleportor_da</hostile>
+    <support>protectguard_light,general,guard</support>
+    <base_tribe>pc</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf5_fortress_tank_dark">
+    <hostile>guard,guard_dragon,monster,teleportor_li,teleportor_da</hostile>
+    <support>protectguard_dark,general_dark,guard_dark</support>
+    <base_tribe>pc_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="teleportor_li">
+    <none>neutral_dguard,ydummy_dguard,ydummy2_dguard,ldf4b_sparring_dguard,ldf4b_sparring_dguard2,ldf5_dummy1_dguard,ldf5_dummy2_dguard,ldf5_sparring1_dguard,ldf5_sparring2_dguard</none>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="teleportor_da">
+    <none>neutral_lguard,ydummy_lguard,ydummy2_lguard,ldf4b_sparring_guard,ldf4b_sparring_guard2,ldf5_dummy1_lguard,ldf5_dummy2_lguard,ldf5_sparring1_lguard,ldf5_sparring2_lguard</none>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="gab1_monster_nonaggre">
+    <hostile>gab1_01_point_01,gab1_01_point_02,gab1_01_point_03,gab1_01_point_04,gab1_01_point_05,gab1_02_point_01,gab1_02_point_02,gab1_02_point_03,gab1_02_point_04,gab1_02_point_05,gab1_03_point_01,gab1_03_point_02,gab1_03_point_03,gab1_03_point_04,gab1_03_point_05,gab1_04_point_01,gab1_04_point_02,gab1_04_point_03,gab1_04_point_04,gab1_04_point_05,gab1_01_remnant,gab1_02_remnant,gab1_03_remnant,gab1_04_remnant</hostile>
+    <friendly>gab1_shugo,gab1_turret,gab1_killer,gab1_monster</friendly>
+  </tribe>
+  <tribe Tribe="idvritra_base_gi_beacon">
+    <hostile>pc,pc_dark</hostile>
+    <friendly>vritra,vritrasupport,agrressivefriendlyvritra,agrressivefriendlyvritra2,nonagrressivefriendlyvritra</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idvritra_base_gi_cannon">
+    <aggressive>idvritra_base_gi_beacon</aggressive>
+    <hostile>pc,pc_dark</hostile>
+    <friendly>vritra,vritrasupport,agrressivefriendlyvritra,agrressivefriendlyvritra2,nonagrressivefriendlyvritra</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idf5_siegeweapon_pc_dark">
+    <friendly>pc,general,guard,pc_dark,general_dark,guard_dark,idf5_siegeweapon_pc_dark,idf5_siegeweapon</friendly>
+    <base_tribe>pc_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="worldraid_npc">
+    <none>pc,pc_dark</none>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4_advance_lipopoku">
+    <aggressive>pc_dark,ldf4_advance_dguard,ldf4_advance_dachapire</aggressive>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4_advance_dachapire">
+    <aggressive>pc,ldf4_advance_lguard,ldf4_advance_lipopoku</aggressive>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4_advance_godelitelf">
+    <aggressive>ldf4_advance_godelitedm</aggressive>
+    <hostile>pc_dark</hostile>
+    <none>ldf4_advance_single,ldf4_advance_saam,ldf4_advance_worker,ldf4_advance_chapire_single,ldf4_advance_potcrab,ldf4_advance_tiamat,ldf4_advance_manduri,ldf4_advance_chapire_support,ldf4_advance_neuth,ldf4_advance_xiprto,ldf4_advance_popoku,ldf4_advance_mudthorn,ldf4_advance_lipopoku,ldf4_advance_dachapire,aggressivesinglemonster,aggressivesupportmonster,ldf4_advance_aggressivesingle</none>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4_advance_godelitedm">
+    <aggressive>ldf4_advance_godelitelf</aggressive>
+    <hostile>pc</hostile>
+    <none>ldf4_advance_single,ldf4_advance_saam,ldf4_advance_worker,ldf4_advance_chapire_single,ldf4_advance_potcrab,ldf4_advance_tiamat,ldf4_advance_manduri,ldf4_advance_chapire_support,ldf4_advance_neuth,ldf4_advance_xiprto,ldf4_advance_popoku,ldf4_advance_mudthorn,ldf4_advance_lipopoku,ldf4_advance_dachapire,aggressivesinglemonster,aggressivesupportmonster,ldf4_advance_aggressivesingle</none>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4_advance_aggressivesingle">
+    <aggressive>pc,pc_dark</aggressive>
+    <none>ldf4_advance_godelitelf,ldf4_advance_godelitedm</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ldf4_advance_fnamed_fobj">
+    <friendly>pc,pc_dark</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="gab1_sub_attackable_fobj">
+    <hostile>gab1_01_point_01,gab1_02_point_01,gab1_03_point_01,gab1_04_point_01,gab1_sub_dest_69,gab1_sub_dest_70,gab1_sub_dest_71,gab1_sub_dest_72</hostile>
+    <friendly>gab1_sub_nonaggressive_drakan,gab1_sub_drakan,gab1_sub_killer</friendly>
+  </tribe>
+  <tribe Tribe="gab1_sub_dest_69_aggressive">
+    <aggressive>gab1_02_point_01,gab1_03_point_01,gab1_04_point_01,gab1_sub_drakan,gab1_sub_nonaggressive_drakan,gab1_sub_dest_70,gab1_sub_dest_71,gab1_sub_dest_72,gab1_sub_killer,gab1_sub_attackable_fobj,gab1_sub_dest_70_aggressive,gab1_sub_dest_71_aggressive,gab1_sub_dest_72_aggressive</aggressive>
+    <friendly>gab1_01_point_01,gab1_sub_dest_69,gab1_sub_dest_69_aggressive</friendly>
+  </tribe>
+  <tribe Tribe="gab1_sub_dest_70_aggressive">
+    <aggressive>gab1_01_point_01,gab1_03_point_01,gab1_04_point_01,gab1_sub_drakan,gab1_sub_nonaggressive_drakan,gab1_sub_dest_69,gab1_sub_dest_71,gab1_sub_dest_72,gab1_sub_killer,gab1_sub_attackable_fobj,gab1_sub_dest_71_aggressive,gab1_sub_dest_72_aggressive</aggressive>
+    <friendly>gab1_02_point_01,gab1_sub_dest_70,gab1_sub_dest_70_aggressive</friendly>
+  </tribe>
+  <tribe Tribe="gab1_sub_dest_71_aggressive">
+    <aggressive>gab1_01_point_01,gab1_02_point_01,gab1_04_point_01,gab1_sub_drakan,gab1_sub_nonaggressive_drakan,gab1_sub_dest_69,gab1_sub_dest_70,gab1_sub_dest_72,gab1_sub_killer,gab1_sub_attackable_fobj,gab1_sub_dest_69_aggressive,gab1_sub_dest_70_aggressive,gab1_sub_dest_72_aggressive</aggressive>
+    <friendly>gab1_03_point_01,gab1_sub_dest_71,gab1_sub_dest_71_aggressive</friendly>
+  </tribe>
+  <tribe Tribe="gab1_sub_dest_72_aggressive">
+    <aggressive>gab1_01_point_01,gab1_02_point_01,gab1_03_point_01,gab1_sub_drakan,gab1_sub_nonaggressive_drakan,gab1_sub_dest_69,gab1_sub_dest_70,gab1_sub_dest_71,gab1_sub_killer,gab1_sub_attackable_fobj,gab1_sub_dest_69_aggressive,gab1_sub_dest_70_aggressive,gab1_sub_dest_71_aggressive</aggressive>
+    <friendly>gab1_04_point_01,gab1_sub_dest_72,gab1_sub_dest_72_aggressive</friendly>
+  </tribe>
+  <tribe Tribe="siegeweapon_pc">
+    <hostile>pc_dark,guard_dark,general_dark</hostile>
+    <friendly>pc,guard,general,protectguard_light,monster</friendly>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="siegeweapon_pc_dark">
+    <hostile>pc,guard,general</hostile>
+    <friendly>pc_dark,guard_dark,general_dark,protectguard_dark,monster</friendly>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="gab1_peace">
+    <friendly>gab1_01_point_01,gab1_01_point_02,gab1_01_point_03,gab1_01_point_04,gab1_01_point_05,gab1_02_point_01,gab1_02_point_02,gab1_02_point_03,gab1_02_point_04,gab1_02_point_05,gab1_03_point_01,gab1_03_point_02,gab1_03_point_03,gab1_03_point_04,gab1_03_point_05,gab1_04_point_01,gab1_04_point_02,gab1_04_point_03,gab1_04_point_04,gab1_04_point_05,gab1_01_remnant,gab1_02_remnant,gab1_03_remnant,gab1_04_remnant</friendly>
+  </tribe>
+  <tribe Tribe="idstation_boom">
+    <hostile>idstation_monster,monster</hostile>
+    <friendly>pc,pc_dark,idstation_polymorph</friendly>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="idsweep_monster">
+    <aggressive>pc,pc_dark,idsweep_polymorphl,idsweep_polymorphd</aggressive>
+    <hostile>idsweep_mine</hostile>
+    <support>idsweep_monster,idsweep_monster2</support>
+    <none>idsweep_npc</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idsweep_monster2">
+    <hostile>pc,pc_dark,idsweep_polymorphl,idsweep_polymorphd,idsweep_mine</hostile>
+    <support>idsweep_monster,idsweep_monster2</support>
+    <none>idsweep_npc</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idsweep_mine">
+    <hostile>idsweep_monster,idsweep_monster2,idsweep_monster3</hostile>
+    <friendly>pc,pc_dark,idsweep_polymorphl,idsweep_polymorphd,idsweep_mine</friendly>
+    <none>idsweep_npc</none>
+    <base_tribe>npc</base_tribe>
+  </tribe>
+  <tribe Tribe="idsweep_npc">
+    <friendly>pc,pc_dark</friendly>
+    <none>idsweep_monster,idsweep_monster2,idsweep_monster3</none>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idsweep_polymorphl">
+    <hostile>idsweep_monster,idsweep_monster2,idsweep_npc,idsweep_monster3</hostile>
+    <friendly>pc_dark,idsweep_mine</friendly>
+    <base_tribe>pc</base_tribe>
+  </tribe>
+  <tribe Tribe="idsweep_polymorphd">
+    <hostile>idsweep_monster,idsweep_monster2,idsweep_npc,idsweep_monster3</hostile>
+    <friendly>pc,idsweep_mine</friendly>
+    <base_tribe>pc_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="lf5_item">
+    <aggressive>pc,guard,pc_dark,guard_dark</aggressive>
+    <support>lf5_item</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="lf5_item_sum">
+    <support>lf5_item</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idsweep_monster3">
+    <aggressive>pc,pc_dark,idsweep_polymorphl,idsweep_polymorphd,idsweep_polymorphld</aggressive>
+    <hostile>idsweep_mine</hostile>
+    <none>idsweep_npc</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idstation_guide">
+    <none>pc,pc_dark,idstation_polymorph,idstation_monster</none>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="ab1_door_li">
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="ab1_door_da">
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="ab1_doorkiller">
+    <aggressive>ab1_door_da,ab1_door_li</aggressive>
+    <base_tribe>none</base_tribe>
+  </tribe>
+  <tribe Tribe="idsweep_bonus">
+    <hostile>idsweep_mine,pc,pc_dark,idsweep_polymorphl,idsweep_polymorphd</hostile>
+    <friendly>idsweep_monster,idsweep_monster2,idsweep_monster3</friendly>
+    <none>idsweep_npc</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idstation_polymorph">
+    <aggressive>idstation_monster</aggressive>
+    <friendly>pc_dark,pc</friendly>
+    <none>idstation_guide</none>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idstation_monster">
+    <aggressive>idstation_polymorph,pc,pc_dark</aggressive>
+    <support>idstation_monster</support>
+    <none>idstation_guide</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_pcguard">
+    <aggressive>idseal_boss,idseal_wave_dealer,idseal_wave_tanker,idseal_wave_healer,idseal_waveleader</aggressive>
+    <friendly>idseal_monster</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_pcguard_scene">
+    <none>monster</none>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_boss">
+    <aggressive>pc,pc_dark,pet,pet_dark,general,general_dark,guard,guard_dark,idseal_boss_obey</aggressive>
+    <hostile>idseal_boss_skill_01,idseal_boss_skill_04</hostile>
+    <friendly>idseal_boss_summon,idseal_pcguard_scene,idseal_boss_scene</friendly>
+    <support>idseal_pcguard</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_boss_scene">
+    <hostile>pc,pc_dark,pet,pet_dark,general,general_dark,guard,guard_dark,idseal_boss_obey</hostile>
+    <friendly>idseal_boss_summon,idseal_boss,idseal_pcguard_scene</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_boss_obey">
+    <hostile>pc,pc_dark,pet,pet_dark,general,general_dark,guard,guard_dark,idseal_sealguard,idseal_pcguard</hostile>
+    <friendly>idseal_boss_obey,idseal_boss,idseal_boss_summon,idseal_pcguard_scene</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_boss_summon">
+    <hostile>pc,pc_dark,pet,pet_dark,general,general_dark,guard,guard_dark,idseal_boss_obey,idseal_pcguard</hostile>
+    <friendly>idseal_boss,idseal_boss_skill_01,idseal_boss_skill_02,idseal_boss_skill_03,idseal_pcguard_scene</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_sealguard">
+    <aggressive>pc,pc_dark,pet,pet_dark,general,general_dark,guard,guard_dark,idseal_boss_obey</aggressive>
+    <friendly>idseal_boss_summon,idseal_boss,idseal_pcguard_scene,idseal_boss_scene</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_sealguard_skill">
+    <aggressive>pc,pc_dark,pet,pet_dark,general,general_dark,guard,guard_dark,idseal_boss,idseal_boss_obey</aggressive>
+    <friendly>idseal_pcguard,idseal_boss_summon,idseal_boss_skill_01,idseal_boss_skill_02,idseal_boss_skill_03,idseal_boss_skill_04,idseal_boss_skill_05,idseal_boss_scene</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_boss_skill_01">
+    <hostile>pc,pc_dark,pet,pet_dark,general,general_dark,guard,guard_dark,idseal_boss</hostile>
+    <friendly>idseal_boss_skill_01,idseal_boss_summon,idseal_pcguard_scene</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_boss_skill_02">
+    <hostile>pc,pc_dark,pet,pet_dark,general,general_dark,guard,guard_dark,idseal_boss_obey,idseal_boss_skill_03</hostile>
+    <friendly>idseal_boss,idseal_boss_skill_02,idseal_boss_summon,idseal_pcguard_scene</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_boss_skill_03">
+    <friendly>idseal_boss,idseal_boss_skill_03,idseal_boss_summon,idseal_pcguard_scene</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_boss_skill_04">
+    <hostile>pc,pc_dark,pet,pet_dark,general,general_dark,guard,guard_dark</hostile>
+    <friendly>idseal_boss_skill_01,idseal_boss_summon,idseal_boss_skill_04,idseal_boss,idseal_pcguard_scene</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_boss_skill_05">
+    <aggressive>pc,pc_dark,pet,pet_dark,general,general_dark,guard,guard_dark,idseal_boss_obey</aggressive>
+    <hostile>idseal_pcguard</hostile>
+    <friendly>idseal_boss_summon,idseal_boss,idseal_pcguard_scene,idseal_boss_scene</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_wave_dealer">
+    <aggressive>idseal_pcguard</aggressive>
+    <hostile>pc,pc_dark,pet,pet_dark,general,general_dark,idseal_wavetarget</hostile>
+    <friendly>idseal_wave_dealer,idseal_wave_tanker,idseal_pcguard_scene</friendly>
+    <support>idseal_wave_healer,idseal_waveleader</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_wave_tanker">
+    <aggressive>idseal_pcguard</aggressive>
+    <hostile>pc,pc_dark,pet,pet_dark,general,general_dark</hostile>
+    <friendly>idseal_waveleader,idseal_wave_tanker,idseal_pcguard_scene</friendly>
+    <support>idseal_wave_dealer,idseal_wave_healer</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_wave_healer">
+    <aggressive>idseal_pcguard</aggressive>
+    <hostile>pc,pc_dark,pet,pet_dark,general,general_dark</hostile>
+    <friendly>idseal_wave_dealer,idseal_wave_healer,idseal_wave_tanker,idseal_pcguard_scene</friendly>
+    <support>idseal_waveleader</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_waveleader">
+    <aggressive>idseal_pcguard</aggressive>
+    <hostile>pc,pc_dark,pet,pet_dark,general,general_dark</hostile>
+    <friendly>idseal_waveleader,idseal_wave_dealer,idseal_wave_tanker,idseal_pcguard_scene</friendly>
+    <support>idseal_wave_healer</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_wavetarget">
+    <hostile>pc,pc_dark,pet,pet_dark,general,general_dark,guard,guard_dark,idseal_pcguard</hostile>
+    <friendly>idseal_waveleader,idseal_wave_dealer,idseal_wave_healer,idseal_wave_tanker,idseal_pcguard_scene</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_groupmonster_1">
+    <hostile>pc,pc_dark,pet,pet_dark,general,general_dark,idseal_pcguard</hostile>
+    <friendly>idseal_pcguard_scene</friendly>
+    <support>idseal_groupleader_1</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_groupmonster_2">
+    <hostile>pc,pc_dark,pet,pet_dark,general,general_dark,idseal_pcguard</hostile>
+    <friendly>idseal_pcguard_scene</friendly>
+    <support>idseal_groupleader_2</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_groupmonster_3">
+    <hostile>pc,pc_dark,pet,pet_dark,general,general_dark,idseal_pcguard</hostile>
+    <friendly>idseal_pcguard_scene</friendly>
+    <support>idseal_groupleader_3</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_groupleader_1">
+    <aggressive>pc,pc_dark,pet,pet_dark,general,general_dark,guard,guard_dark</aggressive>
+    <friendly>idseal_pcguard_scene,idseal_pcguard</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_groupleader_2">
+    <aggressive>pc,pc_dark,pet,pet_dark,general,general_dark,guard,guard_dark</aggressive>
+    <friendly>idseal_pcguard_scene,idseal_pcguard</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_groupleader_3">
+    <aggressive>pc,pc_dark,pet,pet_dark,general,general_dark,guard,guard_dark</aggressive>
+    <friendly>idseal_pcguard_scene,idseal_pcguard</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_monster">
+    <aggressive>pc,pc_dark,pet,pet_dark,general,general_dark,guard,guard_dark</aggressive>
+    <friendly>idseal_pcguard_scene,idseal_pcguard</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idldf5re_solo_vritra_01">
+    <aggressive>pc,pc_dark,idldf5re_solo_cristal_01</aggressive>
+    <neutral>xdrakan</neutral>
+    <friendly>idldf5re_solo_vritra_01</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idldf5re_solo_cristal_01">
+    <aggressive>idldf5re_solo_vritra_01</aggressive>
+    <hostile>idf5_u3_vritra_01,idf5_u3_vritra_02,idf5_u3_vritra_hide,vritra,vritrasupport,idf5_u3_vritra_sum,idf5_u3_vritra</hostile>
+    <friendly>pc,pc_dark</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="df5_fungy">
+    <hostile>df5_merman</hostile>
+    <support>df5_fungy</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="df5_merman">
+    <aggressive>df5_fungy,df5_frillfaimam,df5_frillfaimam_baby,pc,pc_dark,df5_merman_muratun</aggressive>
+    <support>df5_merman</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="df5_frillfaimam">
+    <aggressive>pc,pc_dark,df5_merman</aggressive>
+    <support>df5_frillfaimam</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="df5_dummy1">
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="df5_dummy2">
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="df5_dummy1_dguard">
+    <aggressive>df5_dummy1</aggressive>
+    <neutral>df5_dummy2</neutral>
+    <none>pc,df5_dummy2_dguard</none>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="df5_dummy2_dguard">
+    <aggressive>df5_dummy2</aggressive>
+    <neutral>df5_dummy1</neutral>
+    <none>pc,df5_dummy1_dguard</none>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="df5_frillfaimam_baby">
+    <aggressive>df5_merman</aggressive>
+    <hostile>pc,pc_dark</hostile>
+    <support>df5_frillfaimam,df5_frillfaimam_baby</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="df5_merman_muratun">
+    <hostile>df5_merman</hostile>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="lf5_dummy1">
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="lf5_dummy2">
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="lf5_dummy1_lguard">
+    <aggressive>lf5_dummy1</aggressive>
+    <neutral>lf5_dummy2,dummy,ldf5_dummy1,ldf5_dummy2</neutral>
+    <none>pc_dark</none>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="lf5_dummy2_lguard">
+    <aggressive>lf5_dummy2</aggressive>
+    <neutral>lf5_dummy1,dummy,ldf5_dummy1,ldf5_dummy2</neutral>
+    <none>pc_dark</none>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="df5_vritra">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>df5_vritra</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="df5_guard_scene">
+    <aggressive>df5_vritra_scene</aggressive>
+    <support>df5_guard_scene</support>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="df5_vritra_scene">
+    <aggressive>df5_guard_scene</aggressive>
+    <support>df5_vritra_scene</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="lf5_guard_01_light">
+    <aggressive>pc_dark,guard_dark</aggressive>
+    <friendly>monster,protectguard_light</friendly>
+    <support>lf5_guard_01_light</support>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="lf5_guard_02_light">
+    <aggressive>pc_dark,guard_dark</aggressive>
+    <friendly>monster,protectguard_light</friendly>
+    <support>lf5_guard_02_light</support>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="lf5_guard_03_light">
+    <aggressive>pc_dark,guard_dark</aggressive>
+    <friendly>monster,protectguard_light</friendly>
+    <support>lf5_guard_03_light</support>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="lf5_guard_04_light">
+    <aggressive>pc_dark,guard_dark</aggressive>
+    <friendly>monster,protectguard_light</friendly>
+    <support>lf5_guard_04_light</support>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="df5_guard_01_dark">
+    <aggressive>pc,guard</aggressive>
+    <friendly>monster,protectguard_dark</friendly>
+    <support>df5_guard_01_dark</support>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="df5_guard_02_dark">
+    <aggressive>pc,guard</aggressive>
+    <friendly>monster,protectguard_dark</friendly>
+    <support>df5_guard_02_dark</support>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="df5_guard_03_dark">
+    <aggressive>pc,guard</aggressive>
+    <friendly>monster,protectguard_dark</friendly>
+    <support>df5_guard_03_dark</support>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="df5_guard_04_dark">
+    <aggressive>pc,guard</aggressive>
+    <friendly>monster,protectguard_dark</friendly>
+    <support>df5_guard_04_dark</support>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="lf5_guard_trap">
+    <aggressive>pc_dark,guard_dark</aggressive>
+    <friendly>monster,protectguard_light</friendly>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="df5_guard_trap">
+    <aggressive>pc,guard</aggressive>
+    <friendly>monster,protectguard_dark</friendly>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="eresukigal">
+    <aggressive>pc,pc_dark,pet,pet_dark,general,general_dark,guard,guard_dark,eresukigal_enemy,eresukigal_enemy_weapon,eresukigal_enemy_poition,dreadgion_sub_npc</aggressive>
+    <friendly>monster,ab1_boss</friendly>
+    <support>eresukigal</support>
+    <none>ab1_aggressivesinglemonster,ab1_aggressivesupportmonster,eresukigal_enemy_weapon_02,idldf4_re_01_guard,idldf4_re_01_guard_dark</none>
+    <base_tribe>guard_dragon</base_tribe>
+  </tribe>
+  <tribe Tribe="ab1_boss">
+    <aggressive>pc,pc_dark,pet,pet_dark,general,general_dark,guard,guard_dark</aggressive>
+    <friendly>monster,eresukigal</friendly>
+    <support>ab1_boss</support>
+    <none>ab1_aggressivesinglemonster,ab1_aggressivesupportmonster</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idelemental_2_e_npc">
+    <aggressive>idelemental_2_e_boss</aggressive>
+    <none>pc,pc_dark</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idelemental_2_e_boss">
+    <aggressive>pc,guard,pc_dark,guard_dark,escort</aggressive>
+    <hostile>idcatacombs_taros</hostile>
+    <neutral>drakan_lguard,drakan_dguard</neutral>
+    <support>xdrakan,xdrakan_elementalist,xdrakan_priest,dragon</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="protectguard_light_f2a">
+    <friendly>protectguard_light</friendly>
+    <support>protectguard_light_hero</support>
+    <none>monster</none>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="protectguard_dark_f2a">
+    <friendly>protectguard_dark</friendly>
+    <support>protectguard_dark_hero</support>
+    <none>monster</none>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_q_mob">
+    <aggressive>idseal_q_guard,idseal_q_guard_priest</aggressive>
+    <hostile>pc,pc_dark,pet,pet_dark,idseal_q_npc</hostile>
+    <friendly>idseal_q_mob_a,idseal_q_boss,idseal_q_wave,idseal_q_skill_01,idseal_q_skill_02,idseal_q_skill_03,idseal_q_skill_04</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_q_mob_a">
+    <aggressive>pc,pc_dark,idseal_q_guard,idseal_q_guard_priest</aggressive>
+    <hostile>pet,pet_dark,idseal_q_npc</hostile>
+    <friendly>idseal_q_mob,idseal_q_boss,idseal_q_wave,idseal_q_skill_01,idseal_q_skill_02,idseal_q_skill_03,idseal_q_skill_04</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_q_boss">
+    <aggressive>pc,pc_dark,pet,pet_dark,idseal_q_guard,idseal_q_npc,idseal_q_guard_priest</aggressive>
+    <hostile>idseal_q_skill_02</hostile>
+    <friendly>idseal_q_mob,idseal_q_mob_a,idseal_q_wave,idseal_q_skill_01,idseal_q_skill_03,idseal_q_skill_04</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_q_keynamed">
+    <aggressive>pc,pc_dark,pet,pet_dark</aggressive>
+    <hostile>idseal_q_skill_02</hostile>
+    <friendly>idseal_q_mob,idseal_q_mob_a,idseal_q_wave,idseal_q_skill_01,idseal_q_skill_03,idseal_q_skill_04,idseal_q_guard,idseal_q_npc,idseal_q_guard_priest</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_q_wave">
+    <aggressive>pc,pc_dark,pet,pet_dark,idseal_q_guard,idseal_q_npc,idseal_q_guard_priest</aggressive>
+    <friendly>idseal_q_mob,idseal_q_mob_a,idseal_q_boss,idseal_q_skill_01,idseal_q_skill_02,idseal_q_skill_03,idseal_q_skill_04</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_q_guard">
+    <aggressive>idseal_q_mob,idseal_q_mob_a,idseal_q_boss,idseal_q_wave</aggressive>
+    <friendly>pet,pet_dark,idseal_q_npc,idseal_q_skill_01,idseal_q_skill_02,idseal_q_skill_03,idseal_q_skill_04,idseal_q_keynamed</friendly>
+    <support>pc,pc_dark</support>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_q_guard_priest">
+    <aggressive>idseal_q_mob,idseal_q_mob_a,idseal_q_boss,idseal_q_wave</aggressive>
+    <friendly>pet,pet_dark,idseal_q_npc,idseal_q_skill_01,idseal_q_skill_02,idseal_q_skill_03,idseal_q_skill_04,idseal_q_keynamed</friendly>
+    <support>pc,pc_dark</support>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_q_npc">
+    <hostile>idseal_q_mob,idseal_q_mob_a,idseal_q_boss,idseal_q_wave,idseal_q_skill_04</hostile>
+    <friendly>pc,pc_dark,pet,pet_dark,idseal_q_guard,idseal_q_skill_01,idseal_q_skill_02,idseal_q_skill_03,idseal_q_keynamed,idseal_q_guard_priest</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_q_skill_01">
+    <hostile>pc,pc_dark,pet,pet_dark,idseal_q_guard,idseal_q_npc,idseal_q_guard_priest</hostile>
+    <friendly>idseal_q_mob,idseal_q_mob_a,idseal_q_boss,idseal_q_wave,idseal_q_skill_02,idseal_q_skill_03,idseal_q_skill_04</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_q_skill_02">
+    <hostile>pc,pc_dark,pet,pet_dark,idseal_q_guard,idseal_q_npc,idseal_q_boss,idseal_q_guard_priest</hostile>
+    <friendly>idseal_q_mob,idseal_q_mob_a,idseal_q_wave,idseal_q_skill_01,idseal_q_skill_02,idseal_q_skill_03,idseal_q_skill_04</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_q_skill_03">
+    <hostile>pc,pc_dark,pet,pet_dark,idseal_q_guard,idseal_q_npc,idseal_q_skill_04,idseal_q_guard_priest</hostile>
+    <friendly>idseal_q_mob,idseal_q_mob_a,idseal_q_wave,idseal_q_boss,idseal_q_skill_01,idseal_q_skill_02,idseal_q_skill_03</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idseal_q_skill_04">
+    <hostile>idseal_q_npc</hostile>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="protectguard_light_hero">
+    <friendly>protectguard_light,protectguard_light_f2a</friendly>
+    <none>monster</none>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="protectguard_dark_hero">
+    <friendly>protectguard_dark,protectguard_dark_f2a</friendly>
+    <none>monster</none>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="ab1_aggressivesinglemonster">
+    <aggressive>pc,pc_dark</aggressive>
+    <friendly>ab1_boss</friendly>
+    <none>protectguard_light,protectguard_dark,eresukigal</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ab1_aggressivesupportmonster">
+    <aggressive>pc,pc_dark</aggressive>
+    <friendly>ab1_boss</friendly>
+    <support>aggressivesupportmonster,ab1_aggressivesupportmonster</support>
+    <none>protectguard_light,protectguard_dark,eresukigal</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="iddf3_dragon_t_boss">
+    <aggressive>pc,pc_dark,pet,pet_dark,general,general_dark,guard,guard_dark,idseal_boss_obey</aggressive>
+    <friendly>iddf3_dragon_t_boss</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="f6_invasion_da">
+    <aggressive>guard,f6_event_li</aggressive>
+    <friendly>pc,monster,aggressivesinglemonster,guard_dark,f6_event_da,general_dark</friendly>
+    <none>pc_dark</none>
+  </tribe>
+  <tribe Tribe="f6_invasion_li">
+    <aggressive>guard_dark,f6_event_da</aggressive>
+    <friendly>pc_dark,monster,aggressivesinglemonster,guard,f6_event_li,general</friendly>
+    <none>pc</none>
+  </tribe>
+  <tribe Tribe="f6_event_attacker_da">
+    <aggressive>f6_event_li</aggressive>
+    <friendly>pc,pc_dark</friendly>
+  </tribe>
+  <tribe Tribe="f6_event_attacker_li">
+    <aggressive>f6_event_da</aggressive>
+    <friendly>pc,pc_dark</friendly>
+  </tribe>
+  <tribe Tribe="f6_event_da">
+    <aggressive>f6_event_li,pc,f6_invasion_li,f6_event_attacker_li</aggressive>
+    <friendly>f6_event_da,guard_dark,f6_event_cannon_da,f6_event_cannon_li,f6_invasion_da,pc_dark,general_dark</friendly>
+  </tribe>
+  <tribe Tribe="f6_event_li">
+    <aggressive>f6_event_da,pc_dark,f6_invasion_da,f6_event_attacker_da</aggressive>
+    <friendly>f6_event_li,guard,f6_event_cannon_da,f6_event_cannon_li,f6_invasion_li,pc,general</friendly>
+  </tribe>
+  <tribe Tribe="f6_event_cannon_da">
+    <aggressive>f6_event_li,pc</aggressive>
+    <friendly>f6_event_cannon_da,f6_event_da,pc_dark</friendly>
+  </tribe>
+  <tribe Tribe="f6_event_cannon_li">
+    <aggressive>f6_event_da,pc_dark</aggressive>
+    <friendly>f6_event_cannon_li,f6_event_li,pc</friendly>
+  </tribe>
+  <tribe Tribe="f6_krall">
+    <aggressive>pc,guard,pc_dark,guard_dark,f6_owllau</aggressive>
+    <friendly>protectguard_light,protectguard_dark</friendly>
+    <support>krall,krallmaster,krall_training,f6_krall</support>
+    <none>krallwizardcy</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="f6_owllau">
+    <aggressive>pc,pc_dark,f6_krall</aggressive>
+    <friendly>protectguard_light,protectguard_dark</friendly>
+    <support>ldf4a_owllau,ldf5_owllau,f6_owllau</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="f6_lycan">
+    <aggressive>pc,guard,pc_dark,guard_dark,f6_calydon</aggressive>
+    <friendly>protectguard_light,protectguard_dark</friendly>
+    <support>lycan,lycan_mage,lycan_pet,lycan_hunter,ratmanworker,lycanmaster,towerman,lycan_aguard_dark_df1,lycan_training,f6_lycan</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="f6_calydon">
+    <aggressive>pc,pc_dark,f6_lycan</aggressive>
+    <friendly>protectguard_light,protectguard_dark</friendly>
+    <support>calydon,ldf4a_calydon,ldf5_calydon,f6_calydon</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="grandrvr">
+    <aggressive>grandrvr_dark</aggressive>
+    <neutral>monster,pc_dark</neutral>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="grandrvr_dark">
+    <aggressive>grandrvr</aggressive>
+    <neutral>monster,pc</neutral>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_01_supportmonster">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>ideternity_01_supportmonster,ideternity_01_singlemonster</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_01_singlemonster">
+    <aggressive>pc,pc_dark</aggressive>
+    <friendly>ideternity_01_supportmonster</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_01_artifact">
+    <neutral>monster,pc_dark,pc</neutral>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_01_artifactroomcheck">
+    <support>ideternity_01_artifact</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="worldraid_event_aggressive">
+    <aggressive>pc,pc_dark</aggressive>
+    <friendly>guard,guard_dark,guard_dragon,neutral_guard,monster,aggressivesinglemonster,aggressivesupportmonster,xdrakan,worldraid_monster</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="worldraid_event">
+    <hostile>pc,pc_dark</hostile>
+    <friendly>guard,guard_dark,guard_dragon,neutral_guard,monster,aggressivesinglemonster,aggressivesupportmonster,xdrakan,worldraid_monster</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="rvr_lguard_01">
+    <aggressive>rvr_lizard_guard_01</aggressive>
+    <hostile>guard_dark,pc,pc_dark</hostile>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="rvr_lguard_02">
+    <aggressive>rvr_lizard_guard_02</aggressive>
+    <hostile>guard_dark,pc,pc_dark</hostile>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="rvr_lguard_03">
+    <aggressive>rvr_lizard_guard_03</aggressive>
+    <hostile>guard_dark,pc,pc_dark</hostile>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="rvr_lguard_04">
+    <aggressive>rvr_lizard_guard_04</aggressive>
+    <hostile>guard_dark,pc,pc_dark</hostile>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="rvr_lguard_05">
+    <aggressive>rvr_lizard_guard_05</aggressive>
+    <hostile>guard_dark,pc,pc_dark</hostile>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="rvr_lguard_06">
+    <aggressive>rvr_lizard_guard_06</aggressive>
+    <hostile>guard_dark,pc,pc_dark</hostile>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="rvr_lguard_07">
+    <aggressive>rvr_lizard_guard_07</aggressive>
+    <hostile>guard_dark,pc,pc_dark</hostile>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="rvr_lguard_08">
+    <aggressive>rvr_lizard_guard_08</aggressive>
+    <hostile>guard_dark,pc,pc_dark</hostile>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="rvr_lguard_09">
+    <aggressive>rvr_lizard_guard_09</aggressive>
+    <hostile>guard_dark,pc,pc_dark</hostile>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="rvr_dguard_01">
+    <aggressive>rvr_lizard_guard_01</aggressive>
+    <hostile>guard,pc,pc_dark</hostile>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="rvr_dguard_02">
+    <aggressive>rvr_lizard_guard_02</aggressive>
+    <hostile>guard,pc,pc_dark</hostile>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="rvr_dguard_03">
+    <aggressive>rvr_lizard_guard_03</aggressive>
+    <hostile>guard,pc,pc_dark</hostile>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="rvr_dguard_04">
+    <aggressive>rvr_lizard_guard_04</aggressive>
+    <hostile>guard,pc,pc_dark</hostile>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="rvr_dguard_05">
+    <aggressive>rvr_lizard_guard_05</aggressive>
+    <hostile>guard,pc,pc_dark</hostile>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="rvr_dguard_06">
+    <aggressive>rvr_lizard_guard_06</aggressive>
+    <hostile>guard,pc,pc_dark</hostile>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="rvr_dguard_07">
+    <aggressive>rvr_lizard_guard_07</aggressive>
+    <hostile>guard,pc,pc_dark</hostile>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="rvr_dguard_08">
+    <aggressive>rvr_lizard_guard_08</aggressive>
+    <hostile>guard,pc,pc_dark</hostile>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="rvr_dguard_09">
+    <aggressive>rvr_lizard_guard_09</aggressive>
+    <hostile>guard,pc,pc_dark</hostile>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="rvr_lizard_guard_01">
+    <aggressive>rvr_lguard_01,rvr_dguard_01</aggressive>
+    <hostile>guard,guard_dark,pc,pc_dark</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="rvr_lizard_guard_02">
+    <aggressive>rvr_lguard_02,rvr_dguard_02</aggressive>
+    <hostile>guard,guard_dark,pc,pc_dark</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="rvr_lizard_guard_03">
+    <aggressive>rvr_lguard_03,rvr_dguard_03</aggressive>
+    <hostile>guard,guard_dark,pc,pc_dark</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="rvr_lizard_guard_04">
+    <aggressive>rvr_lguard_04,rvr_dguard_04</aggressive>
+    <hostile>guard,guard_dark,pc,pc_dark</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="rvr_lizard_guard_05">
+    <aggressive>rvr_lguard_05,rvr_dguard_05</aggressive>
+    <hostile>guard,guard_dark,pc,pc_dark</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="rvr_lizard_guard_06">
+    <aggressive>rvr_lguard_06,rvr_dguard_06</aggressive>
+    <hostile>guard,guard_dark,pc,pc_dark</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="rvr_lizard_guard_07">
+    <aggressive>rvr_lguard_07,rvr_dguard_07</aggressive>
+    <hostile>guard,guard_dark,pc,pc_dark</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="rvr_lizard_guard_08">
+    <aggressive>rvr_lguard_08,rvr_dguard_08</aggressive>
+    <hostile>guard,guard_dark,pc,pc_dark</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="rvr_lizard_guard_09">
+    <aggressive>rvr_lguard_09,rvr_dguard_09</aggressive>
+    <hostile>guard,guard_dark,pc,pc_dark</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_01_named">
+    <aggressive>pc,pc_dark</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_01_summon">
+    <aggressive>ideternity_01_named</aggressive>
+    <neutral>pc,pc_dark</neutral>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idf6_adma_zombie">
+    <aggressive>pc,pc_dark</aggressive>
+    <neutral>idf6_adma_bat</neutral>
+    <support>idf6_adma_zombie</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idf6_adma_bat">
+    <aggressive>pc,pc_dark</aggressive>
+    <neutral>idf6_adma_zombie</neutral>
+    <support>idf6_adma_bat</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idf6_lap_statue">
+    <aggressive>pc,pc_dark</aggressive>
+    <neutral>idf6_lap_tesinon</neutral>
+    <support>idf6_lap_statue</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idf6_lap_tesinon">
+    <aggressive>pc,pc_dark</aggressive>
+    <neutral>idf6_lap_statue</neutral>
+    <support>idf6_lap_tesinon</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idf6_lap_sheluk">
+    <aggressive>pc,pc_dark</aggressive>
+    <neutral>idf6_lap_sheluk_baby</neutral>
+    <support>idf6_lap_sheluk</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idf6_lap_sheluk_baby">
+    <aggressive>pc,pc_dark</aggressive>
+    <support>idf6_lap_sheluk</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_01_pcsupport">
+    <hostile>ideternity_01_named,monster</hostile>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idf6_dragon_artifact">
+    <neutral>monster,pc_dark,pc</neutral>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idluna_siege_monster">
+    <aggressive>pc,pc_dark,idluna_siege_polymorph_l,idluna_siege_polymorph_d,idluna_siege_npc</aggressive>
+    <neutral>idluna_siege_cannon</neutral>
+    <support>idluna_siege_monster</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idluna_siege_npc">
+    <aggressive>idluna_siege_monster,idluna_siege_tower,idluna_siege_gate</aggressive>
+    <friendly>pc,pc_dark,idluna_siege_cannon,idluna_siege_polymorph_l,idluna_siege_polymorph_d</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idluna_siege_polymorph_l">
+    <aggressive>idluna_siege_monster</aggressive>
+    <friendly>pc,pc_dark,idluna_siege_cannon,idluna_siege_polymorph_l,idluna_siege_polymorph_d</friendly>
+    <base_tribe>pc</base_tribe>
+  </tribe>
+  <tribe Tribe="idluna_siege_polymorph_d">
+    <aggressive>idluna_siege_monster</aggressive>
+    <friendly>pc,pc_dark,idluna_siege_cannon,idluna_siege_polymorph_l,idluna_siege_polymorph_d</friendly>
+    <base_tribe>pc_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="idluna_siege_bomb">
+    <hostile>pc,pc_dark,idluna_siege_polymorph_l,idluna_siege_polymorph_d,idluna_siege_npc</hostile>
+    <friendly>idluna_siege_monster</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idluna_siege_cannon">
+    <aggressive>idluna_siege_gate</aggressive>
+    <friendly>pc,pc_dark,idluna_siege_polymorph_l,idluna_siege_polymorph_d</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idluna_def_monster">
+    <aggressive>idluna_def_npc,idluna_def_npc5</aggressive>
+    <hostile>pc,pc_dark,idluna_def_polymorph_l,idluna_def_polymorph_d</hostile>
+    <support>idluna_def_monster</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idluna_def_npc">
+    <aggressive>idluna_def_monster,idluna_def_monster2,idluna_def_monster4</aggressive>
+    <friendly>pc,pc_dark,idluna_def_polymorph_l,idluna_def_polymorph_d</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idluna_def_polymorph_l">
+    <aggressive>idluna_def_monster,idluna_def_monster2,idluna_def_monster3,idluna_def_monster4,idluna_def_monster5</aggressive>
+    <friendly>pc,pc_dark,idluna_def_polymorph_l,idluna_def_polymorph_d</friendly>
+    <base_tribe>pc</base_tribe>
+  </tribe>
+  <tribe Tribe="idluna_def_polymorph_d">
+    <aggressive>idluna_def_monster,idluna_def_monster2,idluna_def_monster3,idluna_def_monster4,idluna_def_monster5</aggressive>
+    <friendly>pc,pc_dark,idluna_def_polymorph_l,idluna_def_polymorph_d</friendly>
+    <base_tribe>pc_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="idluna_def_bomb">
+    <hostile>pc,pc_dark,idluna_def_monster,idluna_def_polymorph_l,idluna_def_polymorph_d,idluna_def_npc</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idluna_def_dead_npc">
+    <neutral>idluna_def_monster</neutral>
+    <friendly>pc,pc_dark,idluna_def_dead_npc,idluna_def_polymorph_l,idluna_def_polymorph_d</friendly>
+    <base_tribe>npc</base_tribe>
+  </tribe>
+  <tribe Tribe="idluna_def_npc2">
+    <aggressive>idluna_def_monster,idluna_def_monster2,idluna_def_monster4</aggressive>
+    <friendly>pc,pc_dark,idluna_def_polymorph_l,idluna_def_polymorph_d</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idluna_siege_tower">
+    <aggressive>pc,pc_dark,idluna_siege_polymorph_l,idluna_siege_polymorph_d,idluna_siege_npc</aggressive>
+    <hostile>idluna_siege_cannon</hostile>
+    <neutral>idluna_siege_bomb</neutral>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idluna_def_npc3">
+    <aggressive>idluna_def_monster,idluna_def_monster2,idluna_def_monster4</aggressive>
+    <friendly>pc,pc_dark,idluna_def_polymorph_l,idluna_def_polymorph_d</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="escort_idf6_lf1">
+    <aggressive>xdrakan_anu</aggressive>
+    <friendly>escort_idf6_lf1,pc,pc_dark</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="xdrakan_anu">
+    <aggressive>pc,pc_dark</aggressive>
+    <friendly>xdrakan_anu</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="dc_hero">
+    <aggressive>pc,pc_dark</aggressive>
+    <friendly>dc_hero</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="dc_villain">
+    <aggressive>pc,pc_dark</aggressive>
+    <friendly>dc_villain</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="shugobob_btground_l">
+    <aggressive>shugobob_hi_l</aggressive>
+    <friendly>shugobob_l,monster,pc</friendly>
+    <base_tribe>pc</base_tribe>
+  </tribe>
+  <tribe Tribe="shugobob_btground_d">
+    <aggressive>shugobob_hi_l</aggressive>
+    <friendly>shugobob_d,monster,pc_dark</friendly>
+    <base_tribe>pc_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="shugobob_l">
+    <neutral>pc,pc_dark</neutral>
+    <friendly>shugobob_btground_l</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="shugobob_d">
+    <neutral>pc,pc_dark</neutral>
+    <friendly>shugobob_btground_d</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idluna_siege_etc_01">
+    <hostile>pc,pc_dark,idluna_siege_monster</hostile>
+    <friendly>idluna_siege_npc,idluna_siege_cannon</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="shugobob_hi_l">
+    <friendly>pc,pc_dark</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="shugobob_hi_d">
+    <friendly>pc,pc_dark</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idf6_lf1_protect">
+    <aggressive>xdrakan_anu</aggressive>
+    <friendly>pc,pc_dark,idf6_lf1_protect</friendly>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="idf6_lf1_protect_d">
+    <aggressive>xdrakan_anu</aggressive>
+    <friendly>pc,pc_dark,idf6_lf1_protect</friendly>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="nepilim_earth">
+    <aggressive>nepilim_sun,ideternity_02_boss,nepilim_sun_battle</aggressive>
+    <neutral>ideternity_02_boss_sum</neutral>
+    <friendly>pc,pc_dark</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="nepilim_sun">
+    <aggressive>nepilim_earth</aggressive>
+    <neutral>pc,pc_dark</neutral>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="nepilim_summon">
+    <aggressive>pc,pc_dark,nepilim_normal</aggressive>
+    <neutral>nepilim_named</neutral>
+  </tribe>
+  <tribe Tribe="nepilim_named">
+    <aggressive>pc,pc_dark</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="nepilim_normal">
+    <aggressive>pc,pc_dark</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_02_polymorph">
+    <aggressive>ideternity_02_polymorph_enemy</aggressive>
+    <support>useall</support>
+    <base_tribe>none</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_02_polymorph_enemy">
+    <aggressive>ideternity_02_polymorph</aggressive>
+    <neutral>pc,pc_dark</neutral>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idluna_def_monster2">
+    <aggressive>idluna_def_npc2,idluna_def_npc4,idluna_def_npc5</aggressive>
+    <hostile>pc,pc_dark,idluna_def_polymorph_l,idluna_def_polymorph_d</hostile>
+    <support>idluna_def_monster2</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idluna_def_monster3">
+    <aggressive>idluna_def_npc5</aggressive>
+    <hostile>pc,pc_dark,idluna_def_polymorph_l,idluna_def_polymorph_d</hostile>
+    <support>idluna_def_monster3</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idluna_def_npc4">
+    <aggressive>idluna_def_monster,idluna_def_monster2,idluna_def_monster4</aggressive>
+    <friendly>pc,pc_dark,idluna_def_polymorph_l,idluna_def_polymorph_d</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idluna_def_monster4">
+    <aggressive>idluna_def_npc,idluna_def_npc2,idluna_def_npc4,idluna_def_npc5</aggressive>
+    <hostile>pc,pc_dark,idluna_def_polymorph_l,idluna_def_polymorph_d</hostile>
+    <support>idluna_def_monster4</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_02_boss">
+    <aggressive>pc,pc_dark</aggressive>
+    <neutral>nepilim_earth</neutral>
+    <friendly>ideternity_02_boss_sum</friendly>
+    <support>ideternity_02_boss_sub_01,ideternity_02_boss_sub_02</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_02_boss_sum">
+    <aggressive>pc,pc_dark,nepilim_event</aggressive>
+    <neutral>ideternity_02_boss,ideternity_02_boss_sub_01,ideternity_02_boss_sub_02</neutral>
+    <none>useall</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_02_bossf">
+    <support>ideternity_02_boss</support>
+    <base_tribe>none</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_02_boss_sub_01">
+    <aggressive>pc,pc_dark</aggressive>
+    <neutral>nepilim_earth</neutral>
+    <support>ideternity_02_boss</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="nepilim_event">
+    <aggressive>ideternity_02_boss</aggressive>
+    <neutral>ideternity_02_boss_sum</neutral>
+    <friendly>pc,pc_dark</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="shugobob_monster">
+    <aggressive>pc,pc_dark</aggressive>
+    <friendly>shugobob_btground_l,shugobob_btground_d</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="nepilim_sun_battle">
+    <aggressive>nepilim_earth</aggressive>
+    <neutral>pc,pc_dark</neutral>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_02_boss_subf">
+    <neutral>pc,pc_dark,ideternity_02_boss,ideternity_02_boss_sum,nepilim_event</neutral>
+    <support>ideternity_02_boss_sub_01,ideternity_02_boss_sub_02</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idluna_siege_reward">
+    <hostile>pc,pc_dark,idluna_siege_polymorph_l,idluna_siege_polymorph_d</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_02_boss_area">
+    <aggressive>pc,pc_dark</aggressive>
+    <neutral>ideternity_02_boss_sub_02</neutral>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_02_boss_sub_02">
+    <aggressive>pc,pc_dark</aggressive>
+    <hostile>ideternity_02_boss_area</hostile>
+    <neutral>nepilim_earth</neutral>
+    <support>ideternity_02_boss</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idsweep_polymorphld">
+    <hostile>idsweep_monster,idsweep_monster2,idsweep_npc,idsweep_monster3</hostile>
+    <friendly>idsweep_mine</friendly>
+    <base_tribe>none</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_02_polymorph_dispel">
+    <support>ideternity_02_polymorph</support>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idtransform_pc">
+    <aggressive>idtransform_monster,idtransform_shadow</aggressive>
+    <neutral>idtransform_dragon_cinema</neutral>
+    <friendly>general,general_dark,pc,pc_dark,idtransform_trans_npc</friendly>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="idtransform_monster">
+    <aggressive>idtransform_pc,general,general_dark,idtransform_deva,pc,pc_dark</aggressive>
+    <support>idtransform_monster</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idluna_def_npc5">
+    <aggressive>idluna_def_monster,idluna_def_monster2,idluna_def_monster3,idluna_def_monster4</aggressive>
+    <friendly>pc,pc_dark,idluna_def_polymorph_l,idluna_def_polymorph_d</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idluna_def_npc6">
+    <aggressive>idluna_def_monster,idluna_def_monster2,idluna_def_monster4</aggressive>
+    <friendly>pc,pc_dark,idluna_def_polymorph_l,idluna_def_polymorph_d</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idluna_def_npc7">
+    <friendly>pc,pc_dark,idluna_def_polymorph_l,idluna_def_polymorph_d</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idtransform_shadow">
+    <aggressive>idtransform_pc,pc,pc_dark</aggressive>
+    <friendly>idtransform_shadow</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idtransform_deva">
+    <aggressive>idtransform_monster,idtransform_dragon_cinema</aggressive>
+    <friendly>general,general_dark,pc,pc_dark</friendly>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="idluna_siege_electro">
+    <aggressive>idluna_siege_bomb</aggressive>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idluna_siege_bomb_02">
+    <aggressive>pc,pc_dark</aggressive>
+    <hostile>idluna_siege_npc</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idluna_def_monster5">
+    <support>idluna_def_monster5</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idluna_def_monster6">
+    <aggressive>idluna_def_npc2,idluna_def_npc4</aggressive>
+    <support>idluna_def_monster6</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idtransform_dragon_cinema">
+    <aggressive>idtransform_trans_npc,idtransform_deva</aggressive>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="idluna_siege_gate">
+    <hostile>idluna_siege_npc,pc,pc_dark,idluna_siege_polymorph_l,idluna_siege_polymorph_d</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idtransform_trans_npc">
+    <aggressive>idtransform_dragon_cinema</aggressive>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="eresukigal_enemy">
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="dreadgion_tank">
+    <aggressive>eresukigal_enemy_weapon</aggressive>
+    <neutral>pc,pc_dark</neutral>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="eresukigal_enemy_weapon">
+    <hostile>dreadgion_module,dreadgion_module_weapon</hostile>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="dreadgion_module">
+    <neutral>eresukigal_enemy_weapon,pc,pc_dark</neutral>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ab1_u_drakan">
+    <aggressive>ab1_u_shugo,general,general_dark,pc,pc_dark</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ab1_u_shugo">
+    <aggressive>ab1_u_drakan</aggressive>
+    <friendly>pc,pc_dark</friendly>
+  </tribe>
+  <tribe Tribe="eresukigal_enemy_poition">
+    <hostile>eresukigal,eresukigal_killer,eresukigal_dread</hostile>
+    <friendly>pc,pc_dark</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="eresukigal_killer">
+    <aggressive>eresukigal_enemy_poition,pc,pc_dark,guard,guard_dark</aggressive>
+    <support>eresukigal,eresukigal_dread</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="weapon_friend">
+    <support>eresukigal_enemy_weapon</support>
+    <base_tribe>none</base_tribe>
+  </tribe>
+  <tribe Tribe="eresukigal_enemy_weapon_02">
+    <hostile>eresukigal,dreadgion_module,eresukigal_dread</hostile>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="dreadgion_module_weapon">
+    <base_tribe>none</base_tribe>
+  </tribe>
+  <tribe Tribe="dreadgion_sub_npc">
+    <base_tribe>none</base_tribe>
+  </tribe>
+  <tribe Tribe="eresukigal_bomb">
+    <none>eresukigal_enemy_weapon_02</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="event_solo_monster">
+    <aggressive>pc,pc_dark,event_solo_tog,event_solo_porguss</aggressive>
+    <friendly>event_solo_polymorph,general</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="event_solo_tog">
+    <aggressive>event_solo_monster</aggressive>
+    <friendly>pc,pc_dark,general</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="eresukigal_dread">
+    <aggressive>pc,pc_dark,pet,pet_dark,general,general_dark,guard,guard_dark,eresukigal_enemy,eresukigal_enemy_weapon,eresukigal_enemy_poition,dreadgion_sub_npc</aggressive>
+    <friendly>monster,ab1_boss</friendly>
+    <none>ab1_aggressivesinglemonster,ab1_aggressivesupportmonster,eresukigal_enemy_weapon_02</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="event_solo_porguss">
+    <friendly>pc,pc_dark</friendly>
+    <base_tribe>none</base_tribe>
+  </tribe>
+  <tribe Tribe="event_solo_polymorph">
+    <friendly>event_solo_monster,pc,pc_dark</friendly>
+    <none>field_object_all</none>
+    <base_tribe>none</base_tribe>
+  </tribe>
+  <tribe Tribe="f6_raid_transfer">
+    <friendly>pc_dark,f6_raid_guard_dark</friendly>
+    <none>monster</none>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="f6_raid_guard">
+    <aggressive>f6_raid_transfer_dark,f6_raid_guard_dark</aggressive>
+    <friendly>f6_raid_transfer</friendly>
+    <none>monster</none>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="f6_raid_guard_dark">
+    <aggressive>f6_raid_transfer,f6_raid_guard</aggressive>
+    <friendly>f6_raid_transfer_dark</friendly>
+    <none>monster</none>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="f6_raid_transfer_dark">
+    <friendly>pc,f6_raid_guard</friendly>
+    <none>monster</none>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_03_fallingrock">
+    <hostile>aggressivesupportmonster,pc,pc_dark</hostile>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="run_guard">
+    <none>pc_dark,pc</none>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="run_guard_dark">
+    <none>pc_dark,pc</none>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_03_npc">
+    <hostile>ideternity_03_dimension</hostile>
+    <friendly>pc_dark,pc</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idab1_ere_hero">
+    <aggressive>idab1_ere_prison_door,xdrakan,idab1_ere_finalboss_ice</aggressive>
+    <hostile>idab1_ere_ddrakan</hostile>
+    <friendly>pc,pc_dark,idab1_ere_poly_bomb,idab1_ere_poly_ice,idab1_ere_smigol</friendly>
+    <none>idab1_ere_finalboss</none>
+  </tribe>
+  <tribe Tribe="idab1_ere_prison_door">
+    <none>pc,pc_dark</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_03_shield_01">
+    <none>ideternity_03_shield_02,ideternity_03_shield_03,ideternity_03_shield_04</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_03_shield_02">
+    <none>ideternity_03_shield_01,ideternity_03_shield_03,ideternity_03_shield_04</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_03_shield_03">
+    <none>ideternity_03_shield_01,ideternity_03_shield_02,ideternity_03_shield_04</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_03_shield_04">
+    <none>ideternity_03_shield_01,ideternity_03_shield_02,ideternity_03_shield_03</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idab1_ere_smigol">
+    <aggressive>xdrakan,aggressivesinglemonster,idab1_ere_finalboss,monster,idab1_ere_ddrakan</aggressive>
+    <friendly>pc,pc_dark,idab1_ere_deva,idab1_ere_hero</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_war_alb_li">
+    <aggressive>ideternity_war_piece,ideternity_war_flag_li,ideternity_war_flag_da</aggressive>
+    <base_tribe>f6_invasion_da</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_war_alb_da">
+    <aggressive>ideternity_war_piece,ideternity_war_flag_li,ideternity_war_flag_da</aggressive>
+    <base_tribe>f6_invasion_li</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_war_piece">
+    <friendly>pc,pc_dark,general,general_dark</friendly>
+    <none>ideternity_war_alb_li,ideternity_war_alb_da</none>
+  </tribe>
+  <tribe Tribe="idab1_ere_deva">
+    <aggressive>idab1_ere_prison_door</aggressive>
+    <friendly>pc,pc_dark,idab1_ere_hero,idab1_ere_escort_deva</friendly>
+    <none>xdrakan,idab1_ere_ddrakan</none>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idab1_ere_poly_soul">
+    <aggressive>idab1_ere_darksoul</aggressive>
+    <friendly>idab1_ere_poly_dispel,idab1_ere_poly_soul</friendly>
+    <none>pc,pc_dark,idab1_ere_finalboss</none>
+  </tribe>
+  <tribe Tribe="idab1_ere_darksoul">
+    <aggressive>idab1_ere_poly_soul</aggressive>
+    <none>idab1_ere_finalboss</none>
+  </tribe>
+  <tribe Tribe="idab1_ere_finalboss">
+    <aggressive>pc,pc_dark,idab1_ere_poly_soul</aggressive>
+    <friendly>idab1_ere_prison_door</friendly>
+    <support>idab1_ere_finalboss</support>
+    <none>idab1_ere_darksoul,idab1_ere_poly_bomb,idab1_ere_poly_ice,idab1_ere_hero</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idab1_ere_poly_bomb">
+    <aggressive>pc,pc_dark,idab1_ere_finalboss</aggressive>
+    <friendly>idab1_ere_hero</friendly>
+    <none>idab1_ere_darksoul</none>
+  </tribe>
+  <tribe Tribe="idab1_ere_poly_ice">
+    <aggressive>idab1_ere_finalboss,pc,pc_dark</aggressive>
+    <friendly>idab1_ere_hero</friendly>
+    <none>idab1_ere_darksoul</none>
+  </tribe>
+  <tribe Tribe="ideternity_monster">
+    <aggressive>pc,pc_dark,idldf4_re_01_guard,idldf4_re_01_guard_dark</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_war_flag_li">
+    <friendly>pc_dark</friendly>
+    <none>pc</none>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_war_flag_da">
+    <friendly>pc</friendly>
+    <none>pc_dark</none>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idab1_ere_finalboss_ice">
+    <friendly>idab1_ere_finalboss,idab1_ere_prison_door</friendly>
+    <none>idab1_ere_darksoul,idab1_ere_poly_soul,idab1_ere_poly_bomb,idab1_ere_poly_ice</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_03_dimension">
+    <aggressive>pc,pc_dark</aggressive>
+    <hostile>ideternity_03_npc</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idab1_ere_escort_deva">
+    <hostile>xdrakan</hostile>
+    <friendly>idab1_ere_deva</friendly>
+    <support>pc,pc_dark</support>
+  </tribe>
+  <tribe Tribe="ideternity_03_event_li">
+    <none>general_dark,ideternity_03_event_mon</none>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_03_event_da">
+    <none>general,ideternity_03_event_mon</none>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_03_event_mon">
+    <hostile>ideternity_03_event_guard,ideternity_03_event_guard_da</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_03_event_guard">
+    <aggressive>ideternity_03_event_mon</aggressive>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_03_event_guard_da">
+    <aggressive>ideternity_03_event_mon</aggressive>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_03_monster">
+    <aggressive>pc,pc_dark</aggressive>
+    <none>ideternity_03_guard,ideternity_03_guard_da</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_03_guard">
+    <none>ideternity_03_monster</none>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="ideternity_03_guard_da">
+    <none>ideternity_03_monster</none>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="idab1_ere_poly_dispel">
+    <friendly>idab1_ere_poly_soul,idab1_ere_poly_dispel</friendly>
+    <none>idab1_ere_darksoul,idab1_ere_poly_bomb,idab1_ere_poly_ice,idab1_ere_hero,idab1_ere_finalboss,idab1_ere_finalboss_ice</none>
+  </tribe>
+  <tribe Tribe="idab1_ere_heal_01">
+    <aggressive>xdrakan,aggressivesinglemonster,idab1_ere_finalboss,monster</aggressive>
+    <friendly>pc,pc_dark,idab1_ere_hero,guard,guard_dark,idab1_ere_prison_door</friendly>
+    <base_tribe>npc</base_tribe>
+  </tribe>
+  <tribe Tribe="idab1_ere_heal_02">
+    <aggressive>xdrakan,aggressivesinglemonster,idab1_ere_finalboss,monster</aggressive>
+    <friendly>pc,pc_dark,idab1_ere_hero,guard,guard_dark,idab1_ere_prison_door</friendly>
+    <base_tribe>npc</base_tribe>
+  </tribe>
+  <tribe Tribe="idab1_ere_heal_03">
+    <aggressive>xdrakan,aggressivesinglemonster,idab1_ere_finalboss,monster</aggressive>
+    <friendly>pc,pc_dark,idab1_ere_hero,guard,guard_dark,idab1_ere_prison_door</friendly>
+    <base_tribe>npc</base_tribe>
+  </tribe>
+  <tribe Tribe="idab1_ere_ddrakan">
+    <aggressive>idab1_ere_hero,idab1_ere_deva</aggressive>
+    <hostile>pc,pc_dark,idab1_ere_smigol</hostile>
+  </tribe>
+  <tribe Tribe="idinfinity_target">
+    <aggressive>pc,pc_dark</aggressive>
+    <none>idinfinity,idinfinity_named</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idinfinity">
+    <aggressive>pc,pc_dark,idinfinity_meat</aggressive>
+    <support>idinfinity</support>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idinfinity_meat">
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idinfinity_named">
+    <aggressive>pc,pc_dark</aggressive>
+    <hostile>idinfinity_target</hostile>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idinfinity_tog">
+    <aggressive>pc,pc_dark,idinfinity_meat</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="f6_event_high_po_li">
+    <aggressive>f6_event_high_wi_da</aggressive>
+    <hostile>pc_dark,guard_dark</hostile>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="f6_event_high_po_da">
+    <aggressive>f6_event_high_wi_li</aggressive>
+    <hostile>pc,guard</hostile>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="f6_event_high_wi_li">
+    <aggressive>f6_event_high_po_da</aggressive>
+    <hostile>pc_dark,guard_dark</hostile>
+    <base_tribe>guard</base_tribe>
+  </tribe>
+  <tribe Tribe="f6_event_high_wi_da">
+    <aggressive>f6_event_high_po_li</aggressive>
+    <hostile>pc,guard</hostile>
+    <base_tribe>guard_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="ab1_weapon_li">
+    <aggressive>general_dragon</aggressive>
+    <none>pc,pc_dark,eresukigal</none>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="ab1_weapon_da">
+    <aggressive>general_dragon</aggressive>
+    <none>pc,pc_dark,eresukigal</none>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="ab1_drcastle_shield">
+    <support>general_dragon</support>
+    <none>pc,pc_dark</none>
+  </tribe>
+  <tribe Tribe="idevent_pc">
+    <aggressive>idevent_mob_all,idevent_mob_pcbabymeat,idevent_mob_pctank,idevent_mob_wpbonus,idevent_mob_pcguard,idevent_mob_boss</aggressive>
+    <friendly>idevent_pc,idevent_pcbaby,idevent_pcmeat,idevent_pctank,idevent_pcguard,useall,pc,pc_dark</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idevent_pcbaby">
+    <aggressive>idevent_mob_all</aggressive>
+    <base_tribe>none</base_tribe>
+  </tribe>
+  <tribe Tribe="idevent_pcguard">
+    <friendly>idevent_pcguard,pc,pc_dark</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+  <tribe Tribe="idevent_pcmeat">
+    <aggressive>idevent_mob_all,idevent_mob_pcbabymeat,idevent_mob_pctank</aggressive>
+    <base_tribe>none</base_tribe>
+  </tribe>
+  <tribe Tribe="idevent_pctank">
+    <aggressive>idevent_mob_all,idevent_mob_pcbabymeat,idevent_mob_pctank,idevent_mob_boss</aggressive>
+    <base_tribe>none</base_tribe>
+  </tribe>
+  <tribe Tribe="idevent_mob_all">
+    <aggressive>idevent_pcbaby,idevent_pcmeat</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idevent_mob_pcbabymeat">
+    <aggressive>idevent_pcbaby,idevent_pcmeat</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idevent_mob_pctank">
+    <aggressive>idevent_pctank,idevent_pcmeat</aggressive>
+    <neutral>idevent_pc,idevent_mob_pcguard</neutral>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idevent_mob_pcguard">
+    <aggressive>idevent_pc,idevent_pcbaby,idevent_pcmeat,pc,pc_dark</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idevent_mob_wpbonus">
+    <aggressive>idevent_pc</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idevent_mob_boss">
+    <aggressive>idevent_pc,idevent_pcbaby,idevent_pcmeat,pc,pc_dark,idevent_pctank</aggressive>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idab1_heroes_boss">
+    <aggressive>pc,pc_dark,idab1_heroes_polymorph</aggressive>
+    <friendly>xdrakan</friendly>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="idab1_heroes_polymorph">
+    <aggressive>pc,pc_dark,xdrakan</aggressive>
+    <none>idab1_heroes_boss</none>
+    <base_tribe>monster</base_tribe>
+  </tribe>
+  <tribe Tribe="ab1_weapon_li_noatk">
+    <aggressive>general_dragon</aggressive>
+    <none>pc,pc_dark,eresukigal</none>
+    <base_tribe>general</base_tribe>
+  </tribe>
+  <tribe Tribe="ab1_weapon_da_noatk">
+    <aggressive>general_dragon</aggressive>
+    <none>pc,pc_dark,eresukigal</none>
+    <base_tribe>general_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="idrun_polymorph_l">
+    <hostile>pc_dark</hostile>
+    <base_tribe>pc</base_tribe>
+  </tribe>
+  <tribe Tribe="idrun_polymorph_d">
+    <hostile>pc</hostile>
+    <base_tribe>pc_dark</base_tribe>
+  </tribe>
+  <tribe Tribe="idrun_npc">
+    <friendly>pc,pc_dark</friendly>
+    <base_tribe>useall</base_tribe>
+  </tribe>
+</npc_tribe_relations>

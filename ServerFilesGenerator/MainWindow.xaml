@@ -1,0 +1,29 @@
+﻿<Window x:Class="ServerFilesGenerator.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ServerFilesGenerator"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="120"/>
+            <ColumnDefinition Width="217*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="30"/>
+            <RowDefinition Height="393*"/>
+        </Grid.RowDefinitions>
+        <Button Content="Open Folder" HorizontalAlignment="Center" VerticalAlignment="Center" Width="80" Grid.Column="0" Grid.Row="0" Click="btnOpenFolder_ClickAsync"/>
+        <TextBlock Grid.Column="1" Grid.Row="1" TextWrapping="Wrap" Padding="10"/>
+        <StackPanel Grid.Column="0" HorizontalAlignment="Stretch" Grid.Row="1" VerticalAlignment="Stretch" Width="100">
+            <Button x:Name="btItemsGen" Content="Items" Width="75" Margin="0 5 0 0" Visibility="Collapsed" Click="btItemsGen_Click"/>
+            <Button x:Name="btTribeGen" Content="Tribes" Width="75" Margin="0 5 0 0" Visibility="Collapsed" Click="btTribeGen_Click"/>
+            <Button x:Name="btSkillsGen" Content="Skills" Width="75" Margin="0 5 0 0" Visibility="Collapsed"/>
+            <Button x:Name="btWorldsGen" Content="Worlds" Width="75" Margin="0 5 0 0" Visibility="Collapsed"/>
+        </StackPanel>
+        <ProgressBar x:Name="pbLoading" Grid.Column="1" HorizontalAlignment="Stretch" Margin="6" VerticalAlignment="Stretch"/>
+
+    </Grid>
+</Window>

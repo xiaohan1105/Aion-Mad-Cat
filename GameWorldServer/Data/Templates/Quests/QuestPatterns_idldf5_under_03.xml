@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<quest_ai_patterns xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <quest_ai_t_pattern>
+    <id>16990</id>
+    <name>q16990</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>LDF4_Advance_Florrick_E</acquired_npc>
+        <reward_npc>IDLDF5_Under_03_Tonda_E</reward_npc>
+        <talk_npc section_val="1">IDLDF5_Under_03_Tonda_E</talk_npc>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>16992</id>
+    <name>q16992</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>IDLDF5_Under_03_Tonda_E</acquired_npc>
+        <reward_npc>LDF4_Advance_Florrick_E</reward_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>26990</id>
+    <name>q26990</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>LDF4_Advance_Gatener_E</acquired_npc>
+        <reward_npc>IDLDF5_Under_03_Kamenz_E</reward_npc>
+        <talk_npc section_val="1">IDLDF5_Under_03_Kamenz_E</talk_npc>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>26992</id>
+    <name>q26992</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>IDLDF5_Under_03_Kamenz_E</acquired_npc>
+        <reward_npc>LDF4_Advance_Gatener_E</reward_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+</quest_ai_patterns>

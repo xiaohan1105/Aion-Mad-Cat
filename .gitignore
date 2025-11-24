@@ -1,0 +1,72 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# NuGet
+packages/
+*.nupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# IDE
+.idea/
+*.swp
+*~
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+
+# User-specific
+launchSettings.json
+
+# Large files (exceeds GitHub 100MB limit)
+# Game data files
+GameWorldServer/Data/Templates/Items/items_armors.xml
+GameWorldServer/Data/Templates/Items/items_weapons.xml
+GameWorldServer/Data/Templates/Items/items_etc.xml
+GameWorldServer/Data/Templates/Npcs/npcs.xml
+GameWorldServer/Data/Templates/Npcs/npcs_old.xml
+GameWorldServer/Data/Templates/Npcs/npcs_new_58.xml
+GameWorldServer/Data/Templates/Npcs/client_npcs_monster.xml
+GameWorldServer/Data/Templates/Npcs/client_npcs_npc.xml
+GameWorldServer/Data/Geo/meshs.geo
+
+# PacketSamurai large files
+PacketSamurai_4.9/PacketSamurai_4.9.zip
+PacketSamurai_4.9/Import 5.8.zip
+PacketSamurai_4.9/Import 5.8/*.cap
+
+# IDA database files
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+
+# Capture files
+*.cap

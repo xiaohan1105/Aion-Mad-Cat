@@ -1,0 +1,42 @@
+﻿namespace AiCore.Enums
+{
+    public enum CreatureAiGeneralEvent
+    {
+        EnterAttackState,
+        Spelled,
+        FriendSpelled,
+        FriendSpelling,
+        SeeSpell,
+        SeeMasterSpelled,
+        PartyMbrSpelled,
+        WakeUp,
+        MoveValidate,
+        ArrivedAtWaypoint,
+        Die,
+        Message,
+        LeaveAttackState,
+        EnterAbnormalState,
+        StopToFlee,
+        BattleTimer,
+        IdleTimer,
+        EnterIdleState,
+        Spawn,
+        Despawn,
+        StopToRandomMove,
+        MostHatingUpdated,
+        LeaveAbnormalState,
+        Damaged,
+        Casted,
+        ArrivedAtPoint,
+        EnterReturnSp,
+        LeaveReturnSp,
+        GotoSp,
+        EndFeared,
+        QuestFinished,
+        LeaveWakeupState,
+        EnterWakeupState,
+        GaugeBegin,
+        GaugeStop,
+        GaugeEnd
+    }
+}

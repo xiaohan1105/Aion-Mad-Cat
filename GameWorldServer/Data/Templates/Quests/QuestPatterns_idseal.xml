@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<quest_ai_patterns xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <quest_ai_ui_pattern>
+    <id>18954</id>
+    <name>q18954</name>
+    <ui_event_handlers>
+      <on_hyperlink_clicked_ui>
+        <reward_npc>LF5_Aithria_E</reward_npc>
+      </on_hyperlink_clicked_ui>
+      <on_use_item_ui>
+        <use_item>QUEST_18954A</use_item>
+      </on_use_item_ui>
+    </ui_event_handlers>
+  </quest_ai_ui_pattern>
+  <quest_ai_ui_pattern>
+    <id>28954</id>
+    <name>q28954</name>
+    <ui_event_handlers>
+      <on_hyperlink_clicked_ui>
+        <reward_npc>DF5_Vard_E</reward_npc>
+      </on_hyperlink_clicked_ui>
+      <on_use_item_ui>
+        <use_item>QUEST_28954A</use_item>
+      </on_use_item_ui>
+    </ui_event_handlers>
+  </quest_ai_ui_pattern>
+</quest_ai_patterns>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<quest_ai_patterns xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <quest_ai_t_pattern>
+    <id>18940</id>
+    <name>q18940</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>LDF5_Fortress_Alphion_E</acquired_npc>
+        <reward_npc>IDLDF5_Fortress_Re_Thales_E</reward_npc>
+        <talk_npc section_val="1">IDLDF5_Fortress_Re_Thales_E</talk_npc>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_h_pattern>
+    <id>18941</id>
+    <name>q18941</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>IDLDF5_Fortress_Re_Thales_E</acquired_npc>
+        <reward_npc>LDF5_Fortress_Alphion_E</reward_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>idldf5_fortress_re_boss_65_ah</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_t_pattern>
+    <id>28940</id>
+    <name>q28940</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>LDF5_Fortress_Pintz_E</acquired_npc>
+        <reward_npc>IDLDF5_Fortress_Re_Seide_E</reward_npc>
+        <talk_npc section_val="1">IDLDF5_Fortress_Re_Seide_E</talk_npc>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_h_pattern>
+    <id>28941</id>
+    <name>q28941</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>IDLDF5_Fortress_Re_Seide_E</acquired_npc>
+        <reward_npc>LDF5_Fortress_Pintz_E</reward_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>idldf5_fortress_re_boss_65_ah</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+</quest_ai_patterns>

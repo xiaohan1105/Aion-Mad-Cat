@@ -1,0 +1,52 @@
+﻿using System;
+using System.IO;
+
+namespace Crytek.Core.Chunks.Types.Versions
+{
+    public class ChunkSourceInfo_0 : ChunkSourceInfo
+    {
+        public override void Read(BinaryReader reader)
+        {
+            this.ChunkType = this._header.ChunkType;
+            this.Version = this._header.Version;
+            this.Offset = this._header.Offset;
+            this.ID = this._header.ID;
+            this.Size = this._header.Size;
+
+            reader.BaseStream.Seek(this._header.Offset, 0);
+
+            uint peek = reader.ReadUInt32();
+
+            // Try and detect SourceInfo type - if it's there, we need to skip ahead a few bytes
+            if ((peek == (uint)ChunkTypeEnum.SourceInfo) || (peek + 0xCCCBF000 == (uint)ChunkTypeEnum.SourceInfo))
+            {
+                this.SkipBytes(reader, 12);
+            }
+            else
+            {
+                reader.BaseStream.Seek(this._header.Offset, 0);
+            }
+
+            if (this.Offset != this._header.Offset || this.Size != this._header.Size)
+            {
+                Console.WriteLine("Conflict in chunk definition:  SourceInfo chunk");
+                Console.WriteLine("{0:X}+{1:X}", this._header.Offset, this._header.Size);
+                Console.WriteLine("{0:X}+{1:X}", this.Offset, this.Size);
+            }
+
+            this.ChunkType = ChunkTypeEnum.SourceInfo; // this chunk doesn't actually have the chunktype header.
+            this.SourceFile = reader.ReadCString();
+            this.Date = reader.ReadCString().TrimEnd(); // Strip off last 2 Characters, because it contains a return
+            // It is possible that Date has a newline in it instead of a null.  If so, split it based on newline.  Otherwise read Author.
+            if (this.Date.Contains('\n'))
+            {
+                this.Author = this.Date.Split('\n')[1];
+                this.Date = this.Date.Split('\n')[0];
+            }
+            else
+            {
+                this.Author = reader.ReadCString();
+            }
+        }
+    }
+}

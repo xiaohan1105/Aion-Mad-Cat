@@ -1,0 +1,519 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{A805024E-6174-4F5C-8072-0C9C8A5A9652}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>QuestPatternEditor</RootNamespace>
+    <AssemblyName>QuestPatternEditor</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Aion\Actions\AAction.cs" />
+    <Compile Include="Aion\Actions\CloseDialog.cs" />
+    <Compile Include="Aion\Actions\CompleteQuest.cs" />
+    <Compile Include="Aion\Actions\SetQuestState.cs" />
+    <Compile Include="Aion\Actions\SetSection.cs" />
+    <Compile Include="Aion\Actions\ShowHtmlPage.cs" />
+    <Compile Include="Aion\Actions\StartQuest.cs" />
+    <Compile Include="Aion\AionPlugin.cs" />
+    <Compile Include="Aion\AionXmlFileManager.cs" />
+    <Compile Include="Aion\Conditions\ACondition.cs" />
+    <Compile Include="Aion\Conditions\CollectedItems.cs" />
+    <Compile Include="Aion\Conditions\IsHyperlink.cs" />
+    <Compile Include="Aion\Conditions\IsKilled.cs" />
+    <Compile Include="Aion\Conditions\IsQuestState.cs" />
+    <Compile Include="Aion\Conditions\IsTarget.cs" />
+    <Compile Include="Aion\Enums\PatternNonActionType.cs" />
+    <Compile Include="Aion\Enums\QuestState.cs" />
+    <Compile Include="Aion\EventHandlers.cs" />
+    <Compile Include="Aion\EventPattern.cs" />
+    <Compile Include="Aion\Events\AOnEvent.cs" />
+    <Compile Include="Aion\Events\OnHyperlinkClicked.cs" />
+    <Compile Include="Aion\Events\OnKilledNpc.cs" />
+    <Compile Include="Aion\Events\OnLevelUp.cs" />
+    <Compile Include="Aion\Events\OnUseItem.cs" />
+    <Compile Include="Aion\Nodes\ConditionConnectors.cs" />
+    <Compile Include="Aion\Nodes\Node.ConnectorDoThenInteract.cs" />
+    <Compile Include="Aion\Nodes\EventBehavior.cs" />
+    <Compile Include="Aion\Nodes\Node.ConnectorEvent.cs" />
+    <Compile Include="Aion\Nodes\Node.ConnectorPattern.cs" />
+    <Compile Include="Aion\Nodes\Node.ConnectorPatternInteract.cs" />
+    <Compile Include="Aion\Nodes\PatternSelector.cs" />
+    <Compile Include="Aion\QuestAiPattern.cs" />
+    <Compile Include="BrainiacBase\AIDefinition.cs" />
+    <Compile Include="BrainiacBase\Attributes\DesignerBoolean.cs" />
+    <Compile Include="BrainiacBase\Attributes\DesignerBooleanEditor.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="BrainiacBase\Attributes\DesignerBooleanEditor.Designer.cs">
+      <DependentUpon>DesignerBooleanEditor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BrainiacBase\Attributes\DesignerByte.cs" />
+    <Compile Include="BrainiacBase\Attributes\DesignerEnum.cs" />
+    <Compile Include="BrainiacBase\Attributes\DesignerEnumEditor.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="BrainiacBase\Attributes\DesignerEnumEditor.Designer.cs">
+      <DependentUpon>DesignerEnumEditor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BrainiacBase\Attributes\DesignerFloat.cs" />
+    <Compile Include="BrainiacBase\Attributes\DesignerInteger.cs" />
+    <Compile Include="BrainiacBase\Attributes\DesignerNullableInteger.cs" />
+    <Compile Include="BrainiacBase\Attributes\DesignerNullableNumberEditor.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="BrainiacBase\Attributes\DesignerNullableNumberEditor.Designer.cs">
+      <DependentUpon>DesignerNullableNumberEditor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BrainiacBase\Attributes\DesignerNulleableByte.cs" />
+    <Compile Include="BrainiacBase\Attributes\DesignerNulleableShort.cs" />
+    <Compile Include="BrainiacBase\Attributes\DesignerNumberEditor.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="BrainiacBase\Attributes\DesignerNumberEditor.Designer.cs">
+      <DependentUpon>DesignerNumberEditor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BrainiacBase\Attributes\DesignerProperty.cs" />
+    <Compile Include="BrainiacBase\Attributes\DesignerPropertyEditor.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="BrainiacBase\Attributes\DesignerPropertyEditor.Designer.cs">
+      <DependentUpon>DesignerPropertyEditor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BrainiacBase\Attributes\DesignerShort.cs" />
+    <Compile Include="BrainiacBase\Attributes\DesignerString.cs" />
+    <Compile Include="BrainiacBase\Attributes\DesignerStringEditor.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="BrainiacBase\Attributes\DesignerStringEditor.Designer.cs">
+      <DependentUpon>DesignerStringEditor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BrainiacBase\Attributes\DesignerUShort.cs" />
+    <Compile Include="BrainiacBase\BehaviorManager.cs" />
+    <Compile Include="BrainiacBase\Debug.cs" />
+    <Compile Include="BrainiacBase\Events\Event.cs" />
+    <Compile Include="BrainiacBase\Exporters\Exporter.cs" />
+    <Compile Include="BrainiacBase\Exporters\ExporterCs.cs" />
+    <Compile Include="BrainiacBase\Exporters\ExporterCsUseParameters.cs" />
+    <Compile Include="BrainiacBase\ExtendedGraphics.cs" />
+    <Compile Include="BrainiacBase\FileManagers\FileManager.cs" />
+    <Compile Include="BrainiacBase\FileManagers\FileManagerXML.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\DesignerAIDefinitionEditor.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="BrainiacBase\FlexibleProperties\DesignerAIDefinitionEditor.Designer.cs">
+      <DependentUpon>DesignerAIDefinitionEditor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BrainiacBase\FlexibleProperties\DesignerAIDefinitionNumberEditor.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="BrainiacBase\FlexibleProperties\DesignerAIDefinitionNumberEditor.Designer.cs">
+      <DependentUpon>DesignerAIDefinitionNumberEditor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BrainiacBase\FlexibleProperties\DesignerFlexible.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\DesignerFlexibleBoolean.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\DesignerFlexibleEnum.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\DesignerFlexibleFloat.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\DesignerFlexibleInteger.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\DesignerRandomNumberEditor.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="BrainiacBase\FlexibleProperties\DesignerRandomNumberEditor.Designer.cs">
+      <DependentUpon>DesignerRandomNumberEditor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BrainiacBase\FlexibleProperties\FlexibleProperty.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\FlexiblePropertyBoolean.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\FlexiblePropertyEnum.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\FlexiblePropertyFloat.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\FlexiblePropertyInteger.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\Nodes\Action.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\Nodes\Behavior.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\Nodes\Condition.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\Nodes\ConditionConnectors.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\Nodes\Decorator.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\Nodes\Impulse.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\Nodes\Node.Comment.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\Nodes\Node.ConnectedChildren.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\Nodes\Node.Connector.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\Nodes\Node.ConnectorMultiple.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\Nodes\Node.ConnectorSingle.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\Nodes\Node.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\Nodes\Node.ErrorCheck.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\Nodes\Node.Style.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\Nodes\Node.SubItem.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\Nodes\Node.SubItemConnector.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\Nodes\Node.SubItemEvent.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\Nodes\Node.SubItemProperty.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\Nodes\Node.SubItemText.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\Nodes\Parallel.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\Nodes\ReferencedBehavior.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\Nodes\Selector.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\Nodes\Sequence.cs" />
+    <Compile Include="BrainiacBase\FlexibleProperties\Nodes\StyledNode.cs" />
+    <Compile Include="BrainiacBase\NodeViewData.cs" />
+    <Compile Include="BrainiacBase\NodeViewDataReferencedBehavior.cs" />
+    <Compile Include="BrainiacBase\Plugin.cs" />
+    <Compile Include="BrainiacDesigner\AboutBox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BrainiacDesigner\AboutBox.designer.cs">
+      <DependentUpon>AboutBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BrainiacDesigner\BehaviorTreeList.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="BrainiacDesigner\BehaviorTreeList.designer.cs">
+      <DependentUpon>BehaviorTreeList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BrainiacDesigner\BehaviorTreeListDock.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BrainiacDesigner\BehaviorTreeListDock.designer.cs">
+      <DependentUpon>BehaviorTreeListDock.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BrainiacDesigner\BehaviorTreeView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="BrainiacDesigner\BehaviorTreeView.designer.cs">
+      <DependentUpon>BehaviorTreeView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BrainiacDesigner\BehaviorTreeViewDock.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BrainiacDesigner\BehaviorTreeViewDock.designer.cs">
+      <DependentUpon>BehaviorTreeViewDock.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BrainiacDesigner\DynamicPropertyGrid.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="BrainiacDesigner\DynamicPropertyGrid.designer.cs">
+      <DependentUpon>DynamicPropertyGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BrainiacDesigner\EditWorkspaceDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BrainiacDesigner\EditWorkspaceDialog.designer.cs">
+      <DependentUpon>EditWorkspaceDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BrainiacDesigner\ErrorCheckDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BrainiacDesigner\ErrorCheckDialog.designer.cs">
+      <DependentUpon>ErrorCheckDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BrainiacDesigner\ExportDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BrainiacDesigner\ExportDialog.designer.cs">
+      <DependentUpon>ExportDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BrainiacDesigner\MainWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BrainiacDesigner\MainWindow.designer.cs">
+      <DependentUpon>MainWindow.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BrainiacDesigner\MainWindowCloseDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BrainiacDesigner\MainWindowCloseDialog.Designer.cs">
+      <DependentUpon>MainWindowCloseDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BrainiacDesigner\NodeLayoutManager.cs" />
+    <Compile Include="BrainiacDesigner\PropertiesDock.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BrainiacDesigner\PropertiesDock.designer.cs">
+      <DependentUpon>PropertiesDock.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BrainiacDesigner\SettingsDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BrainiacDesigner\SettingsDialog.designer.cs">
+      <DependentUpon>SettingsDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BrainiacDesigner\Workspace.cs" />
+    <Compile Include="BrainiacDesigner\WorkspaceDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BrainiacDesigner\WorkspaceDialog.designer.cs">
+      <DependentUpon>WorkspaceDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Docking\AutoHideStripBase.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Docking\DockAreasEditor.cs" />
+    <Compile Include="Docking\DockContent.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Docking\DockContentCollection.cs" />
+    <Compile Include="Docking\DockContentEventArgs.cs" />
+    <Compile Include="Docking\DockContentHandler.cs" />
+    <Compile Include="Docking\DockOutlineBase.cs" />
+    <Compile Include="Docking\DockPane.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Docking\DockPane.SplitterControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Docking\DockPaneCaptionBase.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Docking\DockPaneCollection.cs" />
+    <Compile Include="Docking\DockPanel.AutoHideWindow.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Docking\DockPanel.cs" />
+    <Compile Include="Docking\DockPanel.DockDragHandler.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Docking\DockPanel.DragHandler.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Docking\DockPanel.FocusManager.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Docking\DockPanel.MdiClientController.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Docking\DockPanel.Persistor.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Docking\DockPanel.SplitterDragHandler.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Docking\DockPanelExtender.cs" />
+    <Compile Include="Docking\DockPanelSkin.cs" />
+    <Compile Include="Docking\DockPaneStripBase.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Docking\DockWindow.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Docking\DockWindow.SplitterControl.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Docking\DockWindowCollection.cs" />
+    <Compile Include="Docking\DragForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Docking\DummyControl.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Docking\Enums.cs" />
+    <Compile Include="Docking\FloatWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Docking\FloatWindowCollection.cs" />
+    <Compile Include="Docking\Helpers\DockHelper.cs" />
+    <Compile Include="Docking\Helpers\DrawHelper.cs" />
+    <Compile Include="Docking\Helpers\ResourceHelper.cs" />
+    <Compile Include="Docking\Helpers\Win32Helper.cs" />
+    <Compile Include="Docking\InertButtonBase.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Docking\Interfaces.cs" />
+    <Compile Include="Docking\Localization.cs" />
+    <Compile Include="Docking\Measures.cs" />
+    <Compile Include="Docking\NestedDockingStatus.cs" />
+    <Compile Include="Docking\NestedPaneCollection.cs" />
+    <Compile Include="Docking\SplitterBase.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Docking\VisibleNestedPaneCollection.cs" />
+    <Compile Include="Docking\VS2005AutoHideStrip.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Docking\VS2005DockPaneCaption.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Docking\VS2005DockPaneStrip.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Docking\Win32\Enums.cs" />
+    <Compile Include="Docking\Win32\NativeMethods.cs" />
+    <Compile Include="FileUtil.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Strings.Designer.cs">
+      <DependentUpon>Strings.resx</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="BrainiacBase\Attributes\DesignerBooleanEditor.resx">
+      <DependentUpon>DesignerBooleanEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BrainiacBase\Attributes\DesignerEnumEditor.resx">
+      <DependentUpon>DesignerEnumEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BrainiacBase\Attributes\DesignerNullableNumberEditor.resx">
+      <DependentUpon>DesignerNullableNumberEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BrainiacBase\Attributes\DesignerNumberEditor.resx">
+      <DependentUpon>DesignerNumberEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BrainiacBase\Attributes\DesignerPropertyEditor.resx">
+      <DependentUpon>DesignerPropertyEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BrainiacBase\Attributes\DesignerStringEditor.resx">
+      <DependentUpon>DesignerStringEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BrainiacBase\FlexibleProperties\DesignerAIDefinitionEditor.resx">
+      <DependentUpon>DesignerAIDefinitionEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BrainiacBase\FlexibleProperties\DesignerAIDefinitionNumberEditor.resx">
+      <DependentUpon>DesignerAIDefinitionNumberEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BrainiacBase\FlexibleProperties\DesignerRandomNumberEditor.resx">
+      <DependentUpon>DesignerRandomNumberEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BrainiacDesigner\AboutBox.resx">
+      <DependentUpon>AboutBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BrainiacDesigner\BehaviorTreeList.resx">
+      <DependentUpon>BehaviorTreeList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BrainiacDesigner\BehaviorTreeListDock.resx">
+      <DependentUpon>BehaviorTreeListDock.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BrainiacDesigner\BehaviorTreeView.resx">
+      <DependentUpon>BehaviorTreeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BrainiacDesigner\BehaviorTreeViewDock.resx">
+      <DependentUpon>BehaviorTreeViewDock.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BrainiacDesigner\DynamicPropertyGrid.resx">
+      <DependentUpon>DynamicPropertyGrid.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BrainiacDesigner\EditWorkspaceDialog.resx">
+      <DependentUpon>EditWorkspaceDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BrainiacDesigner\ErrorCheckDialog.resx">
+      <DependentUpon>ErrorCheckDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BrainiacDesigner\ExportDialog.resx">
+      <DependentUpon>ExportDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BrainiacDesigner\MainWindow.resx">
+      <DependentUpon>MainWindow.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BrainiacDesigner\MainWindowCloseDialog.resx">
+      <DependentUpon>MainWindowCloseDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BrainiacDesigner\PropertiesDock.resx">
+      <DependentUpon>PropertiesDock.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BrainiacDesigner\SettingsDialog.resx">
+      <DependentUpon>SettingsDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BrainiacDesigner\WorkspaceDialog.resx">
+      <DependentUpon>WorkspaceDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Properties\Strings.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Strings.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="BrainiacDesigner\icon.ico" />
+    <Content Include="debug_workspaces.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Docking\DockPanel.bmp" />
+    <Content Include="Resources\DockIndicator_PaneDiamond.bmp" />
+    <Content Include="Resources\DockIndicator_PaneDiamond_Bottom.bmp" />
+    <Content Include="Resources\Dockindicator_PaneDiamond_Fill.bmp" />
+    <Content Include="Resources\DockIndicator_PaneDiamond_Hotspot.bmp" />
+    <Content Include="Resources\DockIndicator_PaneDiamond_HotspotIndex.bmp" />
+    <Content Include="Resources\DockIndicator_PaneDiamond_Left.bmp" />
+    <Content Include="Resources\DockIndicator_PaneDiamond_Right.bmp" />
+    <Content Include="Resources\DockIndicator_PaneDiamond_Top.bmp" />
+    <Content Include="Resources\DockIndicator_PanelBottom.bmp" />
+    <Content Include="Resources\DockIndicator_PanelBottom_Active.bmp" />
+    <Content Include="Resources\DockIndicator_PanelFill.bmp" />
+    <Content Include="Resources\DockIndicator_PanelFill_Active.bmp" />
+    <Content Include="Resources\DockIndicator_PanelLeft.bmp" />
+    <Content Include="Resources\DockIndicator_PanelLeft_Active.bmp" />
+    <Content Include="Resources\DockIndicator_PanelRight.bmp" />
+    <Content Include="Resources\DockIndicator_PanelRight_Active.bmp" />
+    <Content Include="Resources\DockIndicator_PanelTop.bmp" />
+    <Content Include="Resources\DockIndicator_PanelTop_Active.bmp" />
+    <Content Include="Resources\DockPane_AutoHide.bmp" />
+    <Content Include="Resources\DockPane_Close.bmp" />
+    <Content Include="Resources\DockPane_Dock.bmp" />
+    <Content Include="Resources\DockPane_Option.bmp" />
+    <Content Include="Resources\DockPane_OptionOverflow.bmp" />
+    <None Include="Resources\vswin2019\SaveAs\SaveAs_16x.png" />
+    <None Include="Resources\vswin2019\SaveAll\SaveAll_16x.png" />
+    <None Include="Resources\vswin2019\Save\Save_16x.png" />
+    <None Include="Resources\vswin2019\Refresh\Refresh_16x.png" />
+    <None Include="Resources\vswin2019\OpenfileDialog\OpenfileDialog_16x.png" />
+    <None Include="Resources\vswin2019\NewFile\NewFile_16x.png" />
+    <None Include="Resources\vswin2019\Group\Group_16x.png" />
+    <None Include="Resources\vswin2019\Export\Export_16x.png" />
+    <None Include="Resources\vswin2019\DeleteProperty\DeleteProperty_16x.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

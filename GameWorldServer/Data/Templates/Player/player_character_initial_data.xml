@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<player_character_initial_data>
+  <start_point race="pc_light" world_id="210010000" x="1212.9423" y="1044.8516" z="140.75568" h="32" />
+  <start_point race="pc_dark" world_id="220010000" x="571.0388" y="2787.3420" z="299.8750" h="32" />
+  <items class="warrior">
+    <item id="182400001" count="1000"/>
+    <!-- Kinah -->
+    <item id="100000094" count="1"/>
+    <!-- Training Sword -->
+    <item id="110500003" count="1"/>
+    <!-- Training Hauberk -->
+    <item id="113500001" count="1"/>
+    <!-- Training Chausses -->
+    <item id="111502125" count="1"/>
+    <!-- Training kezes -->
+    <item id="114502143" count="1"/>
+    <!-- Training cipo -->
+    <item id="188057085" count="1"/>
+    <!-- Gift Box (Level 1) -->
+    <item id="160000001" count="12"/>
+    <!-- Mercenary's Fruit Juice -->
+    <item id="169300002" count="20"/>
+    <!-- Bandage -->
+    <item id="162000170" count="100"/>
+    <!-- Novice Minor Life Potion -->
+    <item id="162000171" count="100"/>
+    <!-- Novice Minor Mana Potion -->
+  </items>
+  <items class="scout">
+    <item id="182400001" count="1000"/>
+    <!-- Kinah -->
+    <item id="100200112" count="1"/>
+    <!-- Training Dagger -->
+    <item id="110300015" count="1"/>
+    <!-- Training Jerkin -->
+    <item id="113300005" count="1"/>
+    <!-- Training Breeches -->
+    <item id="114302187" count="1"/>
+    <!-- Training cipo -->
+    <item id="111302125" count="1"/>
+    <!-- Training kezes -->
+    <item id="188057085" count="1"/>
+    <!-- Gift Box (Level 1) -->
+    <item id="160000001" count="12"/>
+    <!-- Mercenary's Fruit Juice -->
+    <item id="169300002" count="20"/>
+    <!-- Bandage -->
+    <item id="162000170" count="100"/>
+    <!-- Novice Minor Life Potion -->
+    <item id="162000171" count="100"/>
+    <!-- Novice Minor Mana Potion -->
+  </items>
+  <items class="mage">
+    <item id="182400001" count="1000"/>
+    <!-- Kinah -->
+    <item id="100600034" count="1"/>
+    <!-- Training Spellbook -->
+    <item id="110100009" count="1"/>
+    <!-- Training Tunic -->
+    <item id="111101990" count="1"/>
+    <!-- Training kezes -->
+    <item id="113100005" count="1"/>
+    <!-- Training Leggings -->
+    <item id="114102031" count="1"/>
+    <!-- Training cipo -->
+    <item id="188057085" count="1"/>
+    <!-- Gift Box (Level 1) -->
+    <item id="160000001" count="12"/>
+    <!-- Mercenary's Fruit Juice -->
+    <item id="169300002" count="20"/>
+    <!-- Bandage -->
+    <item id="162000170" count="100"/>
+    <!-- Novice Minor Life Potion -->
+    <item id="162000171" count="100"/>
+    <!-- Novice Minor Mana Potion -->
+  </items>
+  <items class="cleric">
+    <item id="182400001" count="1000"/>
+    <!-- Kinah -->
+    <item id="100100011" count="1"/>
+    <!-- Training Mace -->
+    <item id="110100009" count="1"/>
+    <!-- Training Tunic -->
+    <item id="111101990" count="1"/>
+    <!-- Training kezes -->
+    <item id="113100005" count="1"/>
+    <!-- Training Leggings -->
+    <item id="114102031" count="1"/>
+    <!-- Training cipo -->
+    <item id="188057085" count="1"/>
+    <!-- Gift Box (Level 1) -->
+    <item id="160000001" count="12"/>
+    <!-- Mercenary's Fruit Juice -->
+    <item id="169300002" count="20"/>
+    <!-- Bandage -->
+    <item id="162000170" count="100"/>
+    <!-- Novice Minor Life Potion -->
+    <item id="162000171" count="100"/>
+    <!-- Novice Minor Mana Potion -->
+  </items>
+  <items class="engineer">
+    <item id="182400001" count="1000"/>
+    <!-- Kinah -->
+    <item id="101800181" count="1"/>
+    <!-- Pistol for Training -->
+    <item id="110300015" count="1"/>
+    <!-- Training Jerkin -->
+    <item id="113300005" count="1"/>
+    <!-- Training Breeches -->
+    <item id="114302187" count="1"/>
+    <!-- Training cipo -->
+    <item id="111302125" count="1"/>
+    <!-- Training kezes -->
+    <item id="188057085" count="1"/>
+    <!-- Gift Box (Level 1) -->
+    <item id="160000001" count="12"/>
+    <!-- Mercenary's Fruit Juice -->
+    <item id="169300002" count="20"/>
+    <!-- Bandage -->
+    <item id="162000170" count="100"/>
+    <!-- Novice Minor Life Potion -->
+    <item id="162000171" count="100"/>
+    <!-- Novice Minor Mana Potion -->
+  </items>
+  <items class="artist">
+    <item id="182400001" count="1000"/>
+    <!-- Kinah -->
+    <item id="102000194" count="1"/>
+    <!-- Harp for Training -->
+    <item id="110100009" count="1"/>
+    <!-- Training Tunic -->
+    <item id="111101990" count="1"/>
+    <!-- Training kezes -->
+    <item id="113100005" count="1"/>
+    <!-- Training Leggings -->
+    <item id="114102031" count="1"/>
+    <!-- Training cipo -->
+    <item id="188057085" count="1"/>
+    <!-- Gift Box (Level 1) -->
+    <item id="160000001" count="12"/>
+    <!-- Mercenary's Fruit Juice -->
+    <item id="169300002" count="20"/>
+    <!-- Bandage -->
+    <item id="162000170" count="100"/>
+    <!-- Novice Minor Life Potion -->
+    <item id="162000171" count="100"/>
+    <!-- Novice Minor Mana Potion -->
+  </items>
+</player_character_initial_data>

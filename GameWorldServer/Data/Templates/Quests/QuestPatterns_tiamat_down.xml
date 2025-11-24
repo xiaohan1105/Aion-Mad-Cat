@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<quest_ai_patterns xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <quest_ai_t_pattern>
+    <id>12030</id>
+    <name>q12030</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Hiroten</acquired_npc>
+        <reward_npc>Ruonas</reward_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_h_pattern>
+    <id>12032</id>
+    <name>q12032</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Marmara</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="10">
+          <kill_npc>tdown_fobj_drakantotem</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>12033</id>
+    <name>q12033</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Marmara</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="3">
+          <kill_npc>tdown_drakanweapon_60_an</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_t_pattern>
+    <id>12034</id>
+    <name>q12034</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Ruonas</acquired_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_h_pattern>
+    <id>12035</id>
+    <name>q12035</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Marmara</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>tdown_npc_q12035a</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="1">
+          <kill_npc>tdown_npc_q12035b</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="2" num="1">
+          <kill_npc>tdown_npc_q12035c</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>12036</id>
+    <name>q12036</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Ruonas</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="10">
+          <kill_npc>tdown_drakanfi_noble_60_an</kill_npc>
+          <kill_npc>tdown_drakansc_noble_60_an</kill_npc>
+          <kill_npc>tdown_drakanwi_noble_60_an</kill_npc>
+          <kill_npc>tdown_drakancl_noble_60_an</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>12037</id>
+    <name>q12037</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Erephe</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>tdown_drakanwi_noble_named_60_ae</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="1">
+          <kill_npc>tdown_drakan_pagati_named_60_ae</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="2" num="1">
+          <kill_npc>tdown_drakancl_noble_named_60_ae</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_t_pattern>
+    <id>22030</id>
+    <name>q22030</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Grandia</acquired_npc>
+        <reward_npc>Trois</reward_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_h_pattern>
+    <id>22032</id>
+    <name>q22032</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Grimron</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="10">
+          <kill_npc>tdown_fobj_drakantotem</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>22033</id>
+    <name>q22033</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Grimron</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="3">
+          <kill_npc>tdown_drakanweapon_60_an</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_t_pattern>
+    <id>22034</id>
+    <name>q22034</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Trois</acquired_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_h_pattern>
+    <id>22035</id>
+    <name>q22035</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Grimron</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>tdown_npc_q22035a</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="1">
+          <kill_npc>tdown_npc_q22035b</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="2" num="1">
+          <kill_npc>tdown_npc_q22035c</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>22036</id>
+    <name>q22036</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Trois</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="10">
+          <kill_npc>tdown_drakanfi_noble_60_an</kill_npc>
+          <kill_npc>tdown_drakansc_noble_60_an</kill_npc>
+          <kill_npc>tdown_drakanwi_noble_60_an</kill_npc>
+          <kill_npc>tdown_drakancl_noble_60_an</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>22037</id>
+    <name>q22037</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Kusir</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>tdown_drakanwi_noble_named_60_ae</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="1">
+          <kill_npc>tdown_drakan_pagati_named_60_ae</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="2" num="1">
+          <kill_npc>tdown_drakan_sikara_named_60_ae</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+</quest_ai_patterns>

@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8"?>
+<quest_ai_patterns xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <quest_ai_t_pattern>
+    <id>13305</id>
+    <name>q13305</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>LF5_Brontte_E</acquired_npc>
+        <reward_npc>LDF5b_Demades_E</reward_npc>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_h_pattern>
+    <id>18030</id>
+    <name>q18030</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>LDF5b_Demades_E</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="3">
+          <kill_npc>idf5_td_wave1_boss1_n_65_ah</kill_npc>
+          <kill_npc>idf5_td_wave1_boss2_n_65_ah</kill_npc>
+          <kill_npc>idf5_td_wave1_boss3_n_65_ah</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="3">
+          <kill_npc>idf5_td_wave2_boss1_n_65_ah</kill_npc>
+          <kill_npc>idf5_td_wave2_boss2_n_65_ah</kill_npc>
+          <kill_npc>idf5_td_wave2_boss3_n_65_ah</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="2" num="3">
+          <kill_npc>idf5_td_wave3_boss1_n_65_ah</kill_npc>
+          <kill_npc>idf5_td_wave3_boss2_n_65_ah</kill_npc>
+          <kill_npc>idf5_td_wave3_boss3_n_65_ah</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="3" num="5">
+          <kill_npc>idf5_td_vritower_65_ae</kill_npc>
+          <kill_npc>idf5_td_vritower2_65_ae</kill_npc>
+          <kill_npc>idf5_td_vritower3_65_ae</kill_npc>
+          <kill_npc>idf5_td_vritower4_65_ae</kill_npc>
+          <kill_npc>idf5_td_vritower5_65_ae</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="4" num="1">
+          <kill_npc>idf5_td_dragonrider_chief_n_65_al</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>18031</id>
+    <name>q18031</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>LDF5b_Demades_E</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>idf5_td_headquater1_n_65_ah</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="1">
+          <kill_npc>idf5_td_headquater2_n_65_ah</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>18032</id>
+    <name>q18032</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>LDF5b_Demades_E</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="40">
+          <kill_npc>idf5_td_nor_fi_65_ae</kill_npc>
+          <kill_npc>idf5_td_nor_kn_65_ae</kill_npc>
+          <kill_npc>idf5_td_nor_as_65_ae</kill_npc>
+          <kill_npc>idf5_td_nor_as_hide_65_ae</kill_npc>
+          <kill_npc>idf5_td_nor_ra_65_ae</kill_npc>
+          <kill_npc>idf5_td_nor_wi_65_ae</kill_npc>
+          <kill_npc>idf5_td_nor_el_65_ae</kill_npc>
+          <kill_npc>idf5_td_nor_ri_65_ae</kill_npc>
+          <kill_npc>idf5_td_nor_gu_65_ae</kill_npc>
+          <kill_npc>idf5_td_nor_pr_65_ae</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>18033</id>
+    <name>q18033</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>_area_</acquired_npc>
+        <reward_npc>LDF5b_Demades_E</reward_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>idf5_td_nor_fi_n_65_ae</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="1">
+          <kill_npc>idf5_td_nor_kn_n_65_ae</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="2" num="1">
+          <kill_npc>idf5_td_nor_ra_n_65_ae</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_ci_pattern>
+    <id>18034</id>
+    <name>q18034</name>
+    <ci_event_handlers>
+      <on_hyperlink_clicked_ci>
+        <acquired_npc>LDF5b_Demades_E</acquired_npc>
+      </on_hyperlink_clicked_ci>
+    </ci_event_handlers>
+  </quest_ai_ci_pattern>
+  <quest_ai_t_pattern>
+    <id>18035</id>
+    <name>q18035</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>IDLDF5b_TD_Letter</acquired_npc>
+        <reward_npc>LF5_Brontte_E</reward_npc>
+        <give_item>DOC_QUEST_18035A 1</give_item>
+        <talk_npc section_val="1">LDF5b_Demades_E</talk_npc>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_h_pattern>
+    <id>18037</id>
+    <name>q18037</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>LDF5b_Demades_E</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>idf5_td_dragonrider_chief_n_65_al</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_t_pattern>
+    <id>23305</id>
+    <name>q23305</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>DF5_Bastan_E</acquired_npc>
+        <reward_npc>LDF5b_Latkel_E</reward_npc>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_h_pattern>
+    <id>28030</id>
+    <name>q28030</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>LDF5b_Latkel_E</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="3">
+          <kill_npc>idf5_td_wave1_boss1_n_65_ah</kill_npc>
+          <kill_npc>idf5_td_wave1_boss2_n_65_ah</kill_npc>
+          <kill_npc>idf5_td_wave1_boss3_n_65_ah</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="3">
+          <kill_npc>idf5_td_wave2_boss1_n_65_ah</kill_npc>
+          <kill_npc>idf5_td_wave2_boss2_n_65_ah</kill_npc>
+          <kill_npc>idf5_td_wave2_boss3_n_65_ah</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="2" num="3">
+          <kill_npc>idf5_td_wave3_boss1_n_65_ah</kill_npc>
+          <kill_npc>idf5_td_wave3_boss2_n_65_ah</kill_npc>
+          <kill_npc>idf5_td_wave3_boss3_n_65_ah</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="3" num="5">
+          <kill_npc>idf5_td_vritower_65_ae</kill_npc>
+          <kill_npc>idf5_td_vritower2_65_ae</kill_npc>
+          <kill_npc>idf5_td_vritower3_65_ae</kill_npc>
+          <kill_npc>idf5_td_vritower4_65_ae</kill_npc>
+          <kill_npc>idf5_td_vritower5_65_ae</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="4" num="1">
+          <kill_npc>idf5_td_dragonrider_chief_n_65_al</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>28031</id>
+    <name>q28031</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>LDF5b_Latkel_E</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>idf5_td_headquater1_n_65_ah</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="1">
+          <kill_npc>idf5_td_headquater2_n_65_ah</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>28032</id>
+    <name>q28032</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>LDF5b_Latkel_E</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="40">
+          <kill_npc>idf5_td_nor_fi_65_ae</kill_npc>
+          <kill_npc>idf5_td_nor_kn_65_ae</kill_npc>
+          <kill_npc>idf5_td_nor_as_65_ae</kill_npc>
+          <kill_npc>idf5_td_nor_as_hide_65_ae</kill_npc>
+          <kill_npc>idf5_td_nor_ra_65_ae</kill_npc>
+          <kill_npc>idf5_td_nor_wi_65_ae</kill_npc>
+          <kill_npc>idf5_td_nor_el_65_ae</kill_npc>
+          <kill_npc>idf5_td_nor_ri_65_ae</kill_npc>
+          <kill_npc>idf5_td_nor_gu_65_ae</kill_npc>
+          <kill_npc>idf5_td_nor_pr_65_ae</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>28033</id>
+    <name>q28033</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>_area_</acquired_npc>
+        <reward_npc>LDF5b_Latkel_E</reward_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>idf5_td_nor_fi_n_65_ae</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="1">
+          <kill_npc>idf5_td_nor_kn_n_65_ae</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="2" num="1">
+          <kill_npc>idf5_td_nor_ra_n_65_ae</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_ci_pattern>
+    <id>28034</id>
+    <name>q28034</name>
+    <ci_event_handlers>
+      <on_hyperlink_clicked_ci>
+        <acquired_npc>LDF5b_Latkel_E</acquired_npc>
+      </on_hyperlink_clicked_ci>
+    </ci_event_handlers>
+  </quest_ai_ci_pattern>
+  <quest_ai_t_pattern>
+    <id>28035</id>
+    <name>q28035</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>IDLDF5b_TD_Letter</acquired_npc>
+        <reward_npc>DF5_Bastan_E</reward_npc>
+        <give_item>DOC_QUEST_28035A 1</give_item>
+        <talk_npc section_val="1">LDF5b_Latkel_E</talk_npc>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_h_pattern>
+    <id>28037</id>
+    <name>q28037</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>LDF5b_Latkel_E</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>idf5_td_dragonrider_chief_n_65_al</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+</quest_ai_patterns>

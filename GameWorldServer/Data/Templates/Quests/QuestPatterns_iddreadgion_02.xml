@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<quest_ai_patterns xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <quest_ai_ci_pattern>
+    <id>3723</id>
+    <name>q3723</name>
+    <ci_event_handlers>
+      <on_hyperlink_clicked_ci>
+        <acquired_npc>Yannis</acquired_npc>
+      </on_hyperlink_clicked_ci>
+    </ci_event_handlers>
+  </quest_ai_ci_pattern>
+  <quest_ai_t_pattern>
+    <id>3724</id>
+    <name>q3724</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Yannis</acquired_npc>
+        <reward_npc>Yulia</reward_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_ci_pattern>
+    <id>4723</id>
+    <name>q4723</name>
+    <ci_event_handlers>
+      <on_hyperlink_clicked_ci>
+        <acquired_npc>Yorgen</acquired_npc>
+      </on_hyperlink_clicked_ci>
+    </ci_event_handlers>
+  </quest_ai_ci_pattern>
+  <quest_ai_t_pattern>
+    <id>4724</id>
+    <name>q4724</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Yorgen</acquired_npc>
+        <reward_npc>Barretta</reward_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+</quest_ai_patterns>

@@ -1,0 +1,10 @@
+target_slot:
+buff = 0,
+debuff = 1,
+chant = 2,
+special = 3,
+special2 = 4,
+boost = 5,
+noshow = 6
+
+

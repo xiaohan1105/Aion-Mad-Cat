@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<quest_ai_patterns xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <quest_ai_t_pattern>
+    <id>16930</id>
+    <name>q16930</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>LDF4_Advance_Renitis_E</acquired_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>26930</id>
+    <name>q26930</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>LDF4_Advance_Ekthe_E</acquired_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+</quest_ai_patterns>

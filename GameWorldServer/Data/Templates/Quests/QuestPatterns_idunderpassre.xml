@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<quest_ai_patterns xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <quest_ai_t_pattern>
+    <id>30061</id>
+    <name>q30061</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>LDF4a_L_boss</acquired_npc>
+        <reward_npc>Asinelli</reward_npc>
+        <talk_npc section_val="1">Versetti</talk_npc>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_h_pattern>
+    <id>30062</id>
+    <name>q30062</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Elatos</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="10">
+          <kill_npc>idunderpassre_drakan_fi_57_ae</kill_npc>
+          <kill_npc>idunderpassre_drakan_wi_57_ae</kill_npc>
+          <kill_npc>idunderpassre_drakan_as_57_ae</kill_npc>
+          <kill_npc>idunderpassre_drakan_ra_57_ae</kill_npc>
+          <kill_npc>idunderpassre_drakan_pr_57_ae</kill_npc>
+          <kill_npc>idunderpassre_drakan_fi_1_57_ae</kill_npc>
+          <kill_npc>idunderpassre_drakan_wi_1_57_ae</kill_npc>
+          <kill_npc>idunderpassre_drakan_as_1_57_ae</kill_npc>
+          <kill_npc>idunderpassre_drakan_ra_1_57_ae</kill_npc>
+          <kill_npc>idunderpassre_drakan_pr_1_57_ae</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="10">
+          <kill_npc>idunderpassre_lizard_fi_57_an</kill_npc>
+          <kill_npc>idunderpassre_lizard_as_57_an</kill_npc>
+          <kill_npc>idunderpassre_lizard_ra_57_an</kill_npc>
+          <kill_npc>idunderpassre_lizard_pr_57_an</kill_npc>
+          <kill_npc>idunderpassre_lizard_as_hide_57_an</kill_npc>
+          <kill_npc>idunderpassre_lizard_fi_q_57_an_a</kill_npc>
+          <kill_npc>idunderpassre_lizard_fi_q_57_an_b</kill_npc>
+          <kill_npc>idunderpassre_lizard_fi_q_57_an_c</kill_npc>
+          <kill_npc>idunderpassre_lizard_fi_q_57_an_e</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="2" num="1">
+          <kill_npc>idunderpassre_drakan_wi_n_57_ae</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_t_pattern>
+    <id>30161</id>
+    <name>q30161</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>LDF4a_D_boss</acquired_npc>
+        <reward_npc>Vergelan</reward_npc>
+        <talk_npc section_val="1">Hler</talk_npc>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_h_pattern>
+    <id>30162</id>
+    <name>q30162</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Arne</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="10">
+          <kill_npc>idunderpassre_drakan_fi_57_ae</kill_npc>
+          <kill_npc>idunderpassre_drakan_wi_57_ae</kill_npc>
+          <kill_npc>idunderpassre_drakan_as_57_ae</kill_npc>
+          <kill_npc>idunderpassre_drakan_ra_57_ae</kill_npc>
+          <kill_npc>idunderpassre_drakan_pr_57_ae</kill_npc>
+          <kill_npc>idunderpassre_drakan_fi_1_57_ae</kill_npc>
+          <kill_npc>idunderpassre_drakan_wi_1_57_ae</kill_npc>
+          <kill_npc>idunderpassre_drakan_as_1_57_ae</kill_npc>
+          <kill_npc>idunderpassre_drakan_ra_1_57_ae</kill_npc>
+          <kill_npc>idunderpassre_drakan_pr_1_57_ae</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="10">
+          <kill_npc>idunderpassre_lizard_fi_57_an</kill_npc>
+          <kill_npc>idunderpassre_lizard_as_57_an</kill_npc>
+          <kill_npc>idunderpassre_lizard_ra_57_an</kill_npc>
+          <kill_npc>idunderpassre_lizard_pr_57_an</kill_npc>
+          <kill_npc>idunderpassre_lizard_as_hide_57_an</kill_npc>
+          <kill_npc>idunderpassre_lizard_fi_q_57_an_a</kill_npc>
+          <kill_npc>idunderpassre_lizard_fi_q_57_an_b</kill_npc>
+          <kill_npc>idunderpassre_lizard_fi_q_57_an_c</kill_npc>
+          <kill_npc>idunderpassre_lizard_fi_q_57_an_e</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="2" num="1">
+          <kill_npc>idunderpassre_drakan_wi_n_57_ae</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+</quest_ai_patterns>

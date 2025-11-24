@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<quest_ai_patterns xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <quest_ai_ci_pattern>
+    <id>30052</id>
+    <name>q30052</name>
+    <ci_event_handlers>
+      <on_hyperlink_clicked_ci>
+        <acquired_npc>Enus</acquired_npc>
+        <reward_npc>Gellius</reward_npc>
+      </on_hyperlink_clicked_ci>
+    </ci_event_handlers>
+  </quest_ai_ci_pattern>
+  <quest_ai_h_pattern>
+    <id>30053</id>
+    <name>q30053</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Steurios</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="5">
+          <kill_npc>underpass_sheluk_55_ae</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="5">
+          <kill_npc>underpass_octacide_55_ae</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="2" num="5">
+          <kill_npc>underpass_scorpion_55_ae</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_t_pattern>
+    <id>30054</id>
+    <name>q30054</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Gellius</acquired_npc>
+        <talk_npc section_val="1">Telemachus</talk_npc>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>30055</id>
+    <name>q30055</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Gellius</acquired_npc>
+        <give_item section_val="1">QUEST_30055A 1</give_item>
+        <talk_npc section_val="1">Telemachus</talk_npc>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_ci_pattern>
+    <id>30152</id>
+    <name>q30152</name>
+    <ci_event_handlers>
+      <on_hyperlink_clicked_ci>
+        <acquired_npc>Rueur</acquired_npc>
+        <reward_npc>Gelastra</reward_npc>
+      </on_hyperlink_clicked_ci>
+    </ci_event_handlers>
+  </quest_ai_ci_pattern>
+  <quest_ai_h_pattern>
+    <id>30153</id>
+    <name>q30153</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Sulbanyer</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="5">
+          <kill_npc>underpass_sheluk_55_ae</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="5">
+          <kill_npc>underpass_octacide_55_ae</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="2" num="5">
+          <kill_npc>underpass_scorpion_55_ae</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_t_pattern>
+    <id>30154</id>
+    <name>q30154</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Nep</acquired_npc>
+        <talk_npc section_val="1">Kistig</talk_npc>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>38504</id>
+    <name>q38504</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Shugo_Exchange_05</acquired_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>38507</id>
+    <name>q38507</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Shugo_Exchange_05</acquired_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>48504</id>
+    <name>q48504</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Shugo_Exchange_09</acquired_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_t_pattern>
+    <id>48507</id>
+    <name>q48507</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>Shugo_Exchange_09</acquired_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+</quest_ai_patterns>

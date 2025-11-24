@@ -1,0 +1,2 @@
+﻿Ha az npc felébred és van útvonala induljon el rajta ellenkező esetben álva marad
+	utvonal közben ha lát ellenséget azt támadja meg majd ha meghíúsúl folytassa az útvonalát

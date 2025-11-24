@@ -1,0 +1,330 @@
+push    offset aQuestSetFighte ; "Quest::Set, fighter_selectable_reward"
+.text:1008C485                 push    edi
+.text:1008C486                 mov     edx, 1
+.text:1008C48B                 mov     ecx, ebx
+.text:1008C48D                 call    sub_1008B340
+.text:1008C492                 add     esp, 8
+.text:1008C495                 add     edi, 0AE8h
+.text:1008C49B                 dec     esi
+.text:1008C49C                 jnz     short loc_1008C480
+.text:1008C49E                 pop     edi
+.text:1008C49F                 pop     esi
+.text:1008C4A0                 pop     ebx
+.text:1008C4A1                 mov     esp, ebp
+.text:1008C4A3                 pop     ebp
+.text:1008C4A4                 retn    4
+.text:1008C4A7 ; ---------------------------------------------------------------------------
+.text:1008C4A7
+.text:1008C4A7 loc_1008C4A7:                           ; CODE XREF: sub_1008B3F0+1010↑j
+.text:1008C4A7                                         ; DATA XREF: .text:off_1008CFF0↓o
+.text:1008C4A7                 add     edi, 0DCh       ; jumptable 1008C400 case 3442
+.text:1008C4AD                 mov     esi, 6
+.text:1008C4B2
+.text:1008C4B2 loc_1008C4B2:                           ; CODE XREF: sub_1008B3F0+10DE↓j
+.text:1008C4B2                 push    offset aQuestSetKnight ; "Quest::Set, knight_selectable_reward"
+.text:1008C4B7                 push    edi
+.text:1008C4B8                 mov     edx, 2
+.text:1008C4BD                 mov     ecx, ebx
+.text:1008C4BF                 call    sub_1008B340
+.text:1008C4C4                 add     esp, 8
+.text:1008C4C7                 add     edi, 0AE8h
+.text:1008C4CD                 dec     esi
+.text:1008C4CE                 jnz     short loc_1008C4B2
+.text:1008C4D0                 pop     edi
+.text:1008C4D1                 pop     esi
+.text:1008C4D2                 pop     ebx
+.text:1008C4D3                 mov     esp, ebp
+.text:1008C4D5                 pop     ebp
+.text:1008C4D6                 retn    4
+.text:1008C4D9 ; ---------------------------------------------------------------------------
+.text:1008C4D9
+.text:1008C4D9 loc_1008C4D9:                           ; CODE XREF: sub_1008B3F0+1010↑j
+.text:1008C4D9                                         ; DATA XREF: .text:off_1008CFF0↓o
+.text:1008C4D9                 add     edi, 0DCh       ; jumptable 1008C400 case 3446
+.text:1008C4DF                 mov     esi, 6
+.text:1008C4E4
+.text:1008C4E4 loc_1008C4E4:                           ; CODE XREF: sub_1008B3F0+1110↓j
+.text:1008C4E4                 push    offset aQuestSetAssass ; "Quest::Set, assassin_selectable_reward"
+.text:1008C4E9                 push    edi
+.text:1008C4EA                 mov     edx, 4
+.text:1008C4EF                 mov     ecx, ebx
+.text:1008C4F1                 call    sub_1008B340
+.text:1008C4F6                 add     esp, 8
+.text:1008C4F9                 add     edi, 0AE8h
+.text:1008C4FF                 dec     esi
+.text:1008C500                 jnz     short loc_1008C4E4
+.text:1008C502                 pop     edi
+.text:1008C503                 pop     esi
+.text:1008C504                 pop     ebx
+.text:1008C505                 mov     esp, ebp
+.text:1008C507                 pop     ebp
+.text:1008C508                 retn    4
+.text:1008C50B ; ---------------------------------------------------------------------------
+.text:1008C50B
+.text:1008C50B loc_1008C50B:                           ; CODE XREF: sub_1008B3F0+1010↑j
+.text:1008C50B                                         ; DATA XREF: .text:off_1008CFF0↓o
+.text:1008C50B                 add     edi, 0DCh       ; jumptable 1008C400 case 3444
+.text:1008C511                 mov     esi, 6
+.text:1008C516                 jmp     short loc_1008C520
+.text:1008C516 ; ---------------------------------------------------------------------------
+.text:1008C518                 align 10h
+.text:1008C520
+.text:1008C520 loc_1008C520:                           ; CODE XREF: sub_1008B3F0+1126↑j
+.text:1008C520                                         ; sub_1008B3F0+114C↓j
+.text:1008C520                 push    offset aQuestSetRanger ; "Quest::Set, ranger_selectable_reward"
+.text:1008C525                 push    edi
+.text:1008C526                 mov     edx, 5
+.text:1008C52B                 mov     ecx, ebx
+.text:1008C52D                 call    sub_1008B340
+.text:1008C532                 add     esp, 8
+.text:1008C535                 add     edi, 0AE8h
+.text:1008C53B                 dec     esi
+.text:1008C53C                 jnz     short loc_1008C520
+.text:1008C53E                 pop     edi
+.text:1008C53F                 pop     esi
+.text:1008C540                 pop     ebx
+.text:1008C541                 mov     esp, ebp
+.text:1008C543                 pop     ebp
+.text:1008C544                 retn    4
+.text:1008C547 ; ---------------------------------------------------------------------------
+.text:1008C547
+.text:1008C547 loc_1008C547:                           ; CODE XREF: sub_1008B3F0+1010↑j
+.text:1008C547                                         ; DATA XREF: .text:off_1008CFF0↓o
+.text:1008C547                 add     edi, 0DCh       ; jumptable 1008C400 case 3448
+.text:1008C54D                 mov     esi, 6
+.text:1008C552
+.text:1008C552 loc_1008C552:                           ; CODE XREF: sub_1008B3F0+117E↓j
+.text:1008C552                 push    offset aQuestSetWizard ; "Quest::Set, wizard_selectable_reward"
+.text:1008C557                 push    edi
+.text:1008C558                 mov     edx, 7
+.text:1008C55D                 mov     ecx, ebx
+.text:1008C55F                 call    sub_1008B340
+.text:1008C564                 add     esp, 8
+.text:1008C567                 add     edi, 0AE8h
+.text:1008C56D                 dec     esi
+.text:1008C56E                 jnz     short loc_1008C552
+.text:1008C570                 pop     edi
+.text:1008C571                 pop     esi
+.text:1008C572                 pop     ebx
+.text:1008C573                 mov     esp, ebp
+.text:1008C575                 pop     ebp
+.text:1008C576                 retn    4
+.text:1008C579 ; ---------------------------------------------------------------------------
+.text:1008C579
+.text:1008C579 loc_1008C579:                           ; CODE XREF: sub_1008B3F0+1010↑j
+.text:1008C579                                         ; DATA XREF: .text:off_1008CFF0↓o
+.text:1008C579                 add     edi, 0DCh       ; jumptable 1008C400 case 3450
+.text:1008C57F                 mov     esi, 6
+.text:1008C584
+.text:1008C584 loc_1008C584:                           ; CODE XREF: sub_1008B3F0+11B0↓j
+.text:1008C584                 push    offset aQuestSetElemen ; "Quest::Set, elementalist_selectable_rew"...
+.text:1008C589                 push    edi
+.text:1008C58A                 mov     edx, 8
+.text:1008C58F                 mov     ecx, ebx
+.text:1008C591                 call    sub_1008B340
+.text:1008C596                 add     esp, 8
+.text:1008C599                 add     edi, 0AE8h
+.text:1008C59F                 dec     esi
+.text:1008C5A0                 jnz     short loc_1008C584
+.text:1008C5A2                 pop     edi
+.text:1008C5A3                 pop     esi
+.text:1008C5A4                 pop     ebx
+.text:1008C5A5                 mov     esp, ebp
+.text:1008C5A7                 pop     ebp
+.text:1008C5A8                 retn    4
+.text:1008C5AB ; ---------------------------------------------------------------------------
+.text:1008C5AB
+.text:1008C5AB loc_1008C5AB:                           ; CODE XREF: sub_1008B3F0+1010↑j
+.text:1008C5AB                                         ; DATA XREF: .text:off_1008CFF0↓o
+.text:1008C5AB                 add     edi, 0DCh       ; jumptable 1008C400 case 3452
+.text:1008C5B1                 mov     esi, 6
+.text:1008C5B6                 jmp     short loc_1008C5C0
+.text:1008C5B6 ; ---------------------------------------------------------------------------
+.text:1008C5B8                 align 10h
+.text:1008C5C0
+.text:1008C5C0 loc_1008C5C0:                           ; CODE XREF: sub_1008B3F0+11C6↑j
+.text:1008C5C0                                         ; sub_1008B3F0+11EC↓j
+.text:1008C5C0                 push    offset aQuestSetPriest ; "Quest::Set, priest_selectable_reward"
+.text:1008C5C5                 push    edi
+.text:1008C5C6                 mov     edx, 0Ah
+.text:1008C5CB                 mov     ecx, ebx
+.text:1008C5CD                 call    sub_1008B340
+.text:1008C5D2                 add     esp, 8
+.text:1008C5D5                 add     edi, 0AE8h
+.text:1008C5DB                 dec     esi
+.text:1008C5DC                 jnz     short loc_1008C5C0
+.text:1008C5DE                 pop     edi
+.text:1008C5DF                 pop     esi
+.text:1008C5E0                 pop     ebx
+.text:1008C5E1                 mov     esp, ebp
+.text:1008C5E3                 pop     ebp
+.text:1008C5E4                 retn    4
+.text:1008C5E7 ; ---------------------------------------------------------------------------
+.text:1008C5E7
+.text:1008C5E7 loc_1008C5E7:                           ; CODE XREF: sub_1008B3F0+1010↑j
+.text:1008C5E7                                         ; DATA XREF: .text:off_1008CFF0↓o
+.text:1008C5E7                 add     edi, 0DCh       ; jumptable 1008C400 case 3454
+.text:1008C5ED                 mov     esi, 6
+.text:1008C5F2
+.text:1008C5F2 loc_1008C5F2:                           ; CODE XREF: sub_1008B3F0+121E↓j
+.text:1008C5F2                 push    offset aQuestSetChante ; "Quest::Set, chanter_selectable_reward"
+.text:1008C5F7                 push    edi
+.text:1008C5F8                 mov     edx, 0Bh
+.text:1008C5FD                 mov     ecx, ebx
+.text:1008C5FF                 call    sub_1008B340
+.text:1008C604                 add     esp, 8
+.text:1008C607                 add     edi, 0AE8h
+.text:1008C60D                 dec     esi
+.text:1008C60E                 jnz     short loc_1008C5F2
+.text:1008C610                 pop     edi
+.text:1008C611                 pop     esi
+.text:1008C612                 pop     ebx
+.text:1008C613                 mov     esp, ebp
+.text:1008C615                 pop     ebp
+.text:1008C616                 retn    4
+.text:1008C619 ; ---------------------------------------------------------------------------
+.text:1008C619
+.text:1008C619 loc_1008C619:                           ; CODE XREF: sub_1008B3F0+1010↑j
+.text:1008C619                                         ; DATA XREF: .text:off_1008CFF0↓o
+.text:1008C619                 add     edi, 0DCh       ; jumptable 1008C400 case 3456
+.text:1008C61F                 mov     esi, 6
+.text:1008C624
+.text:1008C624 loc_1008C624:                           ; CODE XREF: sub_1008B3F0+1250↓j
+.text:1008C624                 push    offset aQuestSetEngine ; "Quest::Set, engineer_selectable_reward"
+.text:1008C629                 push    edi
+.text:1008C62A                 mov     edx, 0Ch
+.text:1008C62F                 mov     ecx, ebx
+.text:1008C631                 call    sub_1008B340
+.text:1008C636                 add     esp, 8
+.text:1008C639                 add     edi, 0AE8h
+.text:1008C63F                 dec     esi
+.text:1008C640                 jnz     short loc_1008C624
+.text:1008C642                 pop     edi
+.text:1008C643                 pop     esi
+.text:1008C644                 pop     ebx
+.text:1008C645                 mov     esp, ebp
+.text:1008C647                 pop     ebp
+.text:1008C648                 retn    4
+.text:1008C64B ; ---------------------------------------------------------------------------
+.text:1008C64B
+.text:1008C64B loc_1008C64B:                           ; CODE XREF: sub_1008B3F0+1010↑j
+.text:1008C64B                                         ; DATA XREF: .text:off_1008CFF0↓o
+.text:1008C64B                 add     edi, 0DCh       ; jumptable 1008C400 case 3458
+.text:1008C651                 mov     esi, 6
+.text:1008C656                 jmp     short loc_1008C660
+.text:1008C656 ; ---------------------------------------------------------------------------
+.text:1008C658                 align 10h
+.text:1008C660
+.text:1008C660 loc_1008C660:                           ; CODE XREF: sub_1008B3F0+1266↑j
+.text:1008C660                                         ; sub_1008B3F0+128C↓j
+.text:1008C660                 push    offset aQuestSetRiderS ; "Quest::Set, rider_selectable_reward"
+.text:1008C665                 push    edi
+.text:1008C666                 mov     edx, 0Dh
+.text:1008C66B                 mov     ecx, ebx
+.text:1008C66D                 call    sub_1008B340
+.text:1008C672                 add     esp, 8
+.text:1008C675                 add     edi, 0AE8h
+.text:1008C67B                 dec     esi
+.text:1008C67C                 jnz     short loc_1008C660
+.text:1008C67E                 pop     edi
+.text:1008C67F                 pop     esi
+.text:1008C680                 pop     ebx
+.text:1008C681                 mov     esp, ebp
+.text:1008C683                 pop     ebp
+.text:1008C684                 retn    4
+.text:1008C687 ; ---------------------------------------------------------------------------
+.text:1008C687
+.text:1008C687 loc_1008C687:                           ; CODE XREF: sub_1008B3F0+1010↑j
+.text:1008C687                                         ; DATA XREF: .text:off_1008CFF0↓o
+.text:1008C687                 add     edi, 0DCh       ; jumptable 1008C400 case 3460
+.text:1008C68D                 mov     esi, 6
+.text:1008C692
+.text:1008C692 loc_1008C692:                           ; CODE XREF: sub_1008B3F0+12BE↓j
+.text:1008C692                 push    offset aQuestSetGunner ; "Quest::Set, gunner_selectable_reward"
+.text:1008C697                 push    edi
+.text:1008C698                 mov     edx, 0Eh
+.text:1008C69D                 mov     ecx, ebx
+.text:1008C69F                 call    sub_1008B340
+.text:1008C6A4                 add     esp, 8
+.text:1008C6A7                 add     edi, 0AE8h
+.text:1008C6AD                 dec     esi
+.text:1008C6AE                 jnz     short loc_1008C692
+.text:1008C6B0                 pop     edi
+.text:1008C6B1                 pop     esi
+.text:1008C6B2                 pop     ebx
+.text:1008C6B3                 mov     esp, ebp
+.text:1008C6B5                 pop     ebp
+.text:1008C6B6                 retn    4
+.text:1008C6B9 ; ---------------------------------------------------------------------------
+.text:1008C6B9
+.text:1008C6B9 loc_1008C6B9:                           ; CODE XREF: sub_1008B3F0+1010↑j
+.text:1008C6B9                                         ; DATA XREF: .text:off_1008CFF0↓o
+.text:1008C6B9                 add     edi, 0DCh       ; jumptable 1008C400 case 3462
+.text:1008C6BF                 mov     esi, 6
+.text:1008C6C4
+.text:1008C6C4 loc_1008C6C4:                           ; CODE XREF: sub_1008B3F0+12F0↓j
+.text:1008C6C4                 push    offset aQuestSetArtist ; "Quest::Set, artist_selectable_reward"
+.text:1008C6C9                 push    edi
+.text:1008C6CA                 mov     edx, 0Fh
+.text:1008C6CF                 mov     ecx, ebx
+.text:1008C6D1                 call    sub_1008B340
+.text:1008C6D6                 add     esp, 8
+.text:1008C6D9                 add     edi, 0AE8h
+.text:1008C6DF                 dec     esi
+.text:1008C6E0                 jnz     short loc_1008C6C4
+.text:1008C6E2                 pop     edi
+.text:1008C6E3                 pop     esi
+.text:1008C6E4                 pop     ebx
+.text:1008C6E5                 mov     esp, ebp
+.text:1008C6E7                 pop     ebp
+.text:1008C6E8                 retn    4
+.text:1008C6EB ; ---------------------------------------------------------------------------
+.text:1008C6EB
+.text:1008C6EB loc_1008C6EB:                           ; CODE XREF: sub_1008B3F0+1010↑j
+.text:1008C6EB                                         ; DATA XREF: .text:off_1008CFF0↓o
+.text:1008C6EB                 add     edi, 0DCh       ; jumptable 1008C400 case 3464
+.text:1008C6F1                 mov     esi, 6
+.text:1008C6F6                 jmp     short loc_1008C700
+.text:1008C6F6 ; ---------------------------------------------------------------------------
+.text:1008C6F8                 align 10h
+.text:1008C700
+.text:1008C700 loc_1008C700:                           ; CODE XREF: sub_1008B3F0+1306↑j
+.text:1008C700                                         ; sub_1008B3F0+132C↓j
+.text:1008C700                 push    offset aQuestSetBardSe ; "Quest::Set, bard_selectable_reward"
+.text:1008C705                 push    edi
+.text:1008C706                 mov     edx, 10h
+.text:1008C70B                 mov     ecx, ebx
+.text:1008C70D                 call    sub_1008B340
+.text:1008C712                 add     esp, 8
+.text:1008C715                 add     edi, 0AE8h
+.text:1008C71B                 dec     esi
+.text:1008C71C                 jnz     short loc_1008C700
+.text:1008C71E                 pop     edi
+.text:1008C71F                 pop     esi
+.text:1008C720                 pop     ebx
+.text:1008C721                 mov     esp, ebp
+.text:1008C723                 pop     ebp
+.text:1008C724                 retn    4
+.text:1008C727 ; ---------------------------------------------------------------------------
+.text:1008C727
+.text:1008C727 loc_1008C727:                           ; CODE XREF: sub_1008B3F0+1010↑j
+.text:1008C727                                         ; DATA XREF: .text:off_1008CFF0↓o
+.text:1008C727                 add     edi, 0DCh       ; jumptable 1008C400 case 3466
+.text:1008C72D                 mov     esi, 6
+.text:1008C732
+.text:1008C732 loc_1008C732:                           ; CODE XREF: sub_1008B3F0+135E↓j
+.text:1008C732                 push    offset aQuestSetPainte ; "Quest::Set, painter_selectable_reward"
+.text:1008C737                 push    edi
+.text:1008C738                 mov     edx, 11h
+.text:1008C73D                 mov     ecx, ebx
+.text:1008C73F                 call    sub_1008B340
+.text:1008C744                 add     esp, 8
+.text:1008C747                 add     edi, 0AE8h
+.text:1008C74D                 dec     esi
+.text:1008C74E                 jnz     short loc_1008C732
+.text:1008C750                 pop     edi
+.text:1008C751                 pop     esi
+.text:1008C752                 pop     ebx
+.text:1008C753                 mov     esp, ebp
+.text:1008C755                 pop     ebp
+.text:1008C756                 retn    4

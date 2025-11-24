@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<quest_ai_patterns xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <quest_ai_t_pattern>
+    <id>30276</id>
+    <name>q30276</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>LDF4a_L_boss</acquired_npc>
+        <reward_npc>Ab1_1011_TreasureGate_Li</reward_npc>
+        <talk_npc section_val="1">Barono</talk_npc>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_h_pattern>
+    <id>30277</id>
+    <name>q30277</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Ab1_1011_TreasureGate_Li</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>idabre_core_02_boss_octaside_kn_60_al</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>30278</id>
+    <name>q30278</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Ab1_1011_TreasureGate_Li</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>idabre_core_02_boss_guardian_light_fi_60_al</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="1">
+          <kill_npc>idabre_core_02_boss_guardian_dark_fi_60_al</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>30279</id>
+    <name>q30279</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Ab1_1011_TreasureGate_Li</acquired_npc>
+        <reward_npc>Taranis</reward_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>idabre_core_02_boss_elementalkinge_wi_60_al</kill_npc>
+          <kill_npc>idabre_core_02_boss_elementalkingh_wi_60_al</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>30280</id>
+    <name>q30280</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Ab1_1011_TreasureGate_Li</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="2">
+          <kill_npc>idabre_core_02_artifactcore</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>30281</id>
+    <name>q30281</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Ab1_1011_TreasureGate_Li</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="10">
+          <kill_npc>idabre_core_02_seed</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>30282</id>
+    <name>q30282</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Ab1_1011_TreasureGate_Li</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="3">
+          <kill_npc>idabre_core_02_agrint_kn_60_ah</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>30283</id>
+    <name>q30283</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Laum</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="3">
+          <kill_npc>idabre_core_02_silikacannon_ra_60_ah</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="10">
+          <kill_npc>idabre_core_02_millipede_sc_58_an</kill_npc>
+          <kill_npc>idabre_core_02_millipede_sc_59_an</kill_npc>
+          <kill_npc>idabre_core_02_millipede_sc_60_an</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_t_pattern>
+    <id>30376</id>
+    <name>q30376</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>LDF4a_D_boss</acquired_npc>
+        <reward_npc>Ab1_1011_TreasureGate_Da</reward_npc>
+        <talk_npc section_val="1">Vare</talk_npc>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_h_pattern>
+    <id>30377</id>
+    <name>q30377</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Ab1_1011_TreasureGate_Da</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>idabre_core_02_boss_octaside_kn_60_al</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>30378</id>
+    <name>q30378</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Ab1_1011_TreasureGate_Da</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>idabre_core_02_boss_guardian_light_fi_60_al</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="1">
+          <kill_npc>idabre_core_02_boss_guardian_dark_fi_60_al</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>30379</id>
+    <name>q30379</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Ab1_1011_TreasureGate_Da</acquired_npc>
+        <reward_npc>Votan</reward_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>idabre_core_02_boss_elementalkinge_wi_60_al</kill_npc>
+          <kill_npc>idabre_core_02_boss_elementalkingh_wi_60_al</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>30380</id>
+    <name>q30380</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Ab1_1011_TreasureGate_Da</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="2">
+          <kill_npc>idabre_core_02_artifactcore</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>30381</id>
+    <name>q30381</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Ab1_1011_TreasureGate_Da</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="10">
+          <kill_npc>idabre_core_02_seed</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>30382</id>
+    <name>q30382</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Ab1_1011_TreasureGate_Da</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="3">
+          <kill_npc>idabre_core_02_agrint_kn_60_ah</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>30383</id>
+    <name>q30383</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Darkhum</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="3">
+          <kill_npc>idabre_core_02_silikacannon_ra_60_ah</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="10">
+          <kill_npc>idabre_core_02_millipede_sc_58_an</kill_npc>
+          <kill_npc>idabre_core_02_millipede_sc_59_an</kill_npc>
+          <kill_npc>idabre_core_02_millipede_sc_60_an</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+</quest_ai_patterns>

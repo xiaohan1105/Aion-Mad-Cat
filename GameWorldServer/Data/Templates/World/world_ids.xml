@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<world_ids xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <world id="110010000" name="lc1" item_prohibit_set_id="30" hidden_twin_count="1" size="3072" />
+  <world id="110020000" name="lc2" item_prohibit_set_id="30" size="3072" />
+  <world id="120010000" name="dc1" item_prohibit_set_id="30" hidden_twin_count="1" size="3072" />
+  <world id="120020000" name="dc2" item_prohibit_set_id="30" size="3072" />
+  <world id="110070000" name="arena_l_lobby" item_prohibit_set_id="30" no_return_battlefield="true" size="1024" />
+  <world id="120080000" name="arena_d_lobby" item_prohibit_set_id="30" no_return_battlefield="true" size="1024" />
+  <world id="130090000" name="arena_l_clobby" item_prohibit_set_id="30" no_return_battlefield="true" size="4096" />
+  <world id="140010000" name="arena_d_clobby" item_prohibit_set_id="30" no_return_battlefield="true" size="4096" />
+  <world id="210010000" name="lf1" max_user="200" item_prohibit_set_id="30" hidden_twin_count="2" beginner_hidden_twin_count="2" beginner_twin_count="6" twin_count="5" cool_time="60" size="3072" />
+  <world id="210020000" name="lf2" max_user="200" item_prohibit_set_id="10" hidden_twin_count="1" beginner_hidden_twin_count="1" beginner_twin_count="5" cool_time="180" size="3072" />
+  <world id="210030000" name="lf1a" max_user="200" item_prohibit_set_id="9" hidden_twin_count="1" beginner_hidden_twin_count="1" beginner_twin_count="4" twin_count="3" cool_time="180" size="3072" />
+  <world id="210040000" name="lf3" max_user="200" item_prohibit_set_id="11" hidden_twin_count="1" beginner_hidden_twin_count="1" beginner_twin_count="3" cool_time="180" size="3072" />
+  <world id="210050000" name="lf4" size="3072" />
+  <world id="210060000" name="lf2a" max_user="200" item_prohibit_set_id="12" hidden_twin_count="1" beginner_hidden_twin_count="1" beginner_twin_count="2" twin_count="1" cool_time="300" size="3072" />
+  <world id="210070000" name="lf5" max_user="200" item_prohibit_set_id="30" hidden_twin_count="1" beginner_hidden_twin_count="1" cool_time="180" size="3072" />
+  <world id="210080000" name="lf5_ship" max_user="100" item_prohibit_set_id="30" no_return_battlefield="true" hidden_twin_count="1" beginner_hidden_twin_count="1" twin_count="10" cool_time="60" size="512" />
+  <world id="210090000" name="ldf5_under_l" item_prohibit_set_id="30" no_return_battlefield="true" twin_count="2" cool_time="15" size="1536" />
+  <world id="210100000" name="lf6" item_prohibit_set_id="28" size="3072" />
+  <world id="210110000" name="lf_tower" item_prohibit_set_id="30" no_return_battlefield="true" size="1024" />
+  <world id="210120000" name="arena_event_l" item_prohibit_set_id="17" size="4096" />
+  <world id="210130000" name="lf4_m" pvp_option="1" size="3072" />
+  <world id="220010000" name="df1" max_user="200" item_prohibit_set_id="30" hidden_twin_count="2" beginner_hidden_twin_count="2" beginner_twin_count="6" twin_count="5" cool_time="60" size="3072" />
+  <world id="220020000" name="df2" max_user="200" item_prohibit_set_id="14" hidden_twin_count="1" beginner_hidden_twin_count="1" beginner_twin_count="5" cool_time="180" size="3072" />
+  <world id="220030000" name="df1a" max_user="200" item_prohibit_set_id="13" hidden_twin_count="1" beginner_hidden_twin_count="1" beginner_twin_count="4" twin_count="3" cool_time="180" size="3072" />
+  <world id="220040000" name="df3" max_user="200" item_prohibit_set_id="15" hidden_twin_count="1" beginner_hidden_twin_count="1" beginner_twin_count="3" cool_time="180" size="3072" />
+  <world id="220050000" name="df2a" max_user="200" item_prohibit_set_id="16" hidden_twin_count="1" beginner_hidden_twin_count="1" beginner_twin_count="2" twin_count="1" cool_time="300" size="3072" />
+  <world id="220070000" name="df4" size="3072" />
+  <world id="220080000" name="df5" max_user="200" item_prohibit_set_id="30" hidden_twin_count="1" beginner_hidden_twin_count="1" cool_time="180" size="3072" />
+  <world id="220090000" name="df5_ship" max_user="100" item_prohibit_set_id="30" no_return_battlefield="true" hidden_twin_count="1" beginner_hidden_twin_count="1" twin_count="10" cool_time="60" size="512" />
+  <world id="220100000" name="ldf5_under_d" item_prohibit_set_id="30" no_return_battlefield="true" twin_count="2" cool_time="15" size="1536" />
+  <world id="220110000" name="df6" item_prohibit_set_id="29" size="3072" />
+  <world id="220120000" name="df_tower" item_prohibit_set_id="30" no_return_battlefield="true" size="1024" />
+  <world id="220130000" name="arena_event_d" item_prohibit_set_id="17" size="4096" />
+  <world id="220140000" name="df4_m" pvp_option="1" size="3072" />
+  <world id="300010000" name="idabpro" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="4096" />
+  <world id="300020000" name="idtest_dungeon" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="4096" />
+  <world id="300030000" name="idab1_minicastle" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="300040000" name="idlf1" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1536" />
+  <world id="300050000" name="idabre_up_asteria" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="300060000" name="idabre_low_divine" instance="true" item_prohibit_set_id="17" looting_level="18" no_return_battlefield="true" size="1024" />
+  <world id="300070000" name="idabre_up_rhoo" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="300080000" name="idabre_low_wciel" instance="true" item_prohibit_set_id="17" looting_level="18" no_return_battlefield="true" size="1024" />
+  <world id="300090000" name="idabre_low_eciel" instance="true" item_prohibit_set_id="17" looting_level="18" no_return_battlefield="true" size="512" />
+  <world id="300100000" name="idshulackship" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="300110000" name="idab1_dreadgion" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="300120000" name="idabre_up3_dkisas" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="300130000" name="idabre_up3_lamiren" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="300140000" name="idabre_up3_crotan" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="300150000" name="idtemple_up" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="300160000" name="idtemple_low" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="2048" />
+  <world id="300170000" name="idcatacombs" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="2048" />
+  <world id="300190000" name="idelim" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="2048" />
+  <world id="300200000" name="idnovice" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="512" />
+  <world id="300210000" name="iddreadgion_02" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="300220000" name="idabre_core" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="300230000" name="idcromede" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="300240000" name="idstation" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="300241000" name="idstation_event" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="300250000" name="idf4re_drana" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1536" />
+  <world id="300280000" name="idyun" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="300290000" name="test_mrt_idzone" item_prohibit_set_id="17" no_return_battlefield="true" size="4096" />
+  <world id="300300000" name="idarena" instance="true" duel_option="1" item_prohibit_set_id="17" looting_level="60" no_return_battlefield="true" size="4096" />
+  <world id="300320000" name="idarena_solo" instance="true" item_prohibit_set_id="17" looting_level="60" no_return_battlefield="true" size="4096" />
+  <world id="300350000" name="idarena_pvp01" instance="true" duel_option="1" item_prohibit_set_id="17" no_return_battlefield="true" size="4096" />
+  <world id="300360000" name="idarena_pvp02" instance="true" duel_option="1" item_prohibit_set_id="17" no_return_battlefield="true" size="4096" />
+  <world id="300420000" name="idarena_pvp01_t" instance="true" duel_option="1" item_prohibit_set_id="17" no_return_battlefield="true" size="4096" />
+  <world id="300430000" name="idarena_pvp02_t" instance="true" duel_option="1" item_prohibit_set_id="17" no_return_battlefield="true" size="4096" />
+  <world id="300440000" name="iddreadgion_03" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="300450000" name="idarena_team01" instance="true" duel_option="1" item_prohibit_set_id="17" no_return_battlefield="true" size="4096" />
+  <world id="300460000" name="idshulackship_solo" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="300480000" name="idldf5re_solo" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="768" />
+  <world id="300510000" name="idtiamat_1" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="2048" />
+  <world id="300520000" name="idtiamat_2" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="300540000" name="idldf5b_td" instance="true" item_prohibit_set_id="17" looting_auth="Free" reward_range="1400" no_return_battlefield="true" size="1024" />
+  <world id="300550000" name="idarena_glory" instance="true" duel_option="1" item_prohibit_set_id="17" no_return_battlefield="true" size="4096" />
+  <world id="300560000" name="iddf2flying_event01" instance="true" duel_option="1" item_prohibit_set_id="17" no_return_battlefield="true" unsummon_at_enter="true" size="4096" />
+  <world id="300570000" name="idarena_team01_t" instance="true" duel_option="1" item_prohibit_set_id="17" no_return_battlefield="true" size="4096" />
+  <world id="300590000" name="idldf5_under_01" instance="true" item_prohibit_set_id="17" looting_auth="Free" reward_range="420" no_return_battlefield="true" size="1024" />
+  <world id="300600000" name="idabre_core_02" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="300610000" name="idraksha_solo" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="3072" />
+  <world id="300620000" name="idyun_hard" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="300630000" name="idtiamat_2_hard" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="300700000" name="idunderpassre" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="300800000" name="idruneweapon" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="256" />
+  <world id="301100000" name="idarena_team01_t2" instance="true" duel_option="1" item_prohibit_set_id="17" no_return_battlefield="true" size="4096" />
+  <world id="301110000" name="idldf5_under_rune" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="512" />
+  <world id="301120000" name="idkamar" instance="true" duel_option="1" item_prohibit_set_id="17" looting_auth="Free_Leader" reward_range="2828" no_return_battlefield="true" size="3072" />
+  <world id="301130000" name="idvritra_base" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="301140000" name="idldf5_under_02" instance="true" item_prohibit_set_id="17" looting_auth="Free" reward_range="2121" no_return_battlefield="true" size="1536" />
+  <world id="301150000" name="idasteria_iu_solo" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="4096" />
+  <world id="301160000" name="idasteria_iu_party" instance="true" duel_option="1" item_prohibit_set_id="17" no_return_battlefield="true" size="4096" />
+  <world id="301200000" name="idasteria_iu_world" instance="true" duel_option="1" item_prohibit_set_id="17" no_return_battlefield="true" size="4096" />
+  <world id="301210000" name="idldf5_under_01_war" instance="true" duel_option="1" item_prohibit_set_id="17" looting_auth="Free_Leader" reward_range="2828" no_return_battlefield="true" size="1024" />
+  <world id="301220000" name="idf5_td_war" instance="true" duel_option="1" item_prohibit_set_id="17" looting_auth="Free" reward_range="2828" no_return_battlefield="true" size="1024" />
+  <world id="301230000" name="idldf5_under_03" instance="true" item_prohibit_set_id="17" reward_range="50" no_return_battlefield="true" size="512" />
+  <world id="301240000" name="idabre_up3_dkisas_02" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="301250000" name="idabre_up3_lamiren_02" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="301260000" name="idabre_up3_crotan_02" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="301270000" name="idldf4re_01" instance="true" item_prohibit_set_id="17" looting_auth="Free" reward_range="280" no_return_battlefield="true" size="512" />
+  <world id="301280000" name="idabre_up3_dkisas_02_n" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="301290000" name="idabre_up3_lamiren_02_n" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="301300000" name="idabre_up3_crotan_02_n" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="301310000" name="idldf5_fortress_re" instance="true" duel_option="1" item_prohibit_set_id="17" looting_auth="Free_Leader" reward_range="2828" no_return_battlefield="true" size="512" />
+  <world id="301320000" name="idldf5_under_01_pc" instance="true" item_prohibit_set_id="17" looting_auth="Free" reward_range="420" no_return_battlefield="true" size="1024" />
+  <world id="301330000" name="idldf5_under_rune_pc" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="512" />
+  <world id="301340000" name="idldf4re_01_q" instance="true" item_prohibit_set_id="17" looting_auth="Free" reward_range="280" no_return_battlefield="true" size="4096" />
+  <world id="301360000" name="idldf5_under_rune_h" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="512" />
+  <world id="301370000" name="idldf5_under_03_h" instance="true" item_prohibit_set_id="17" reward_range="50" no_return_battlefield="true" size="512" />
+  <world id="301380000" name="idldf5_under_02_e" instance="true" item_prohibit_set_id="17" looting_auth="Free" reward_range="2121" no_return_battlefield="true" size="1536" />
+  <world id="301390000" name="idseal" instance="true" item_prohibit_set_id="17" reward_range="100" no_return_battlefield="true" size="1024" />
+  <world id="301400000" name="idsweep" instance="true" duel_option="1" item_prohibit_set_id="17" looting_auth="Free" no_return_battlefield="true" unsummon_at_enter="true" size="4096" />
+  <world id="301500000" name="idlegion" instance="true" duel_option="1" item_prohibit_set_id="17" looting_level="60" no_return_battlefield="true" size="512" />
+  <world id="301510000" name="idelemental_2_e" instance="true" item_prohibit_set_id="17" reward_range="100" no_return_battlefield="true" size="2048" />
+  <world id="301520000" name="idseal_q" instance="true" item_prohibit_set_id="17" reward_range="100" no_return_battlefield="true" size="1024" />
+  <world id="301540000" name="ideternity_01" instance="true" item_prohibit_set_id="18" no_return_battlefield="true" size="1024" />
+  <world id="301550000" name="ideternity_02" instance="true" item_prohibit_set_id="18" no_return_battlefield="true" size="1536" />
+  <world id="301560000" name="ideternity_03" instance="true" item_prohibit_set_id="18" no_return_battlefield="true" size="2048" />
+  <world id="301570000" name="ideternity_q" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="301580000" name="idf6_op" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="4096" />
+  <world id="301590000" name="idsweep_02" instance="true" item_prohibit_set_id="17" looting_auth="Free" no_return_battlefield="true" unsummon_at_enter="true" size="4096" />
+  <world id="301600000" name="idf6_adma" instance="true" item_prohibit_set_id="18" no_return_battlefield="true" size="1024" />
+  <world id="301610000" name="idf6_lap" instance="true" item_prohibit_set_id="18" no_return_battlefield="true" size="512" />
+  <world id="301620000" name="idf6_dragon" instance="true" item_prohibit_set_id="18" no_return_battlefield="true" size="512" />
+  <world id="301630000" name="idluna_def" instance="true" duel_option="1" item_prohibit_set_id="17" looting_auth="Free" no_return_battlefield="true" unsummon_at_enter="true" size="512" />
+  <world id="301631000" name="idevent_def" instance="true" duel_option="1" item_prohibit_set_id="17" looting_level="75" looting_auth="Free" no_return_battlefield="true" unsummon_at_enter="true" size="512" />
+  <world id="301640000" name="idluna_siege" instance="true" duel_option="1" item_prohibit_set_id="17" looting_auth="Free" no_return_battlefield="true" unsummon_at_enter="true" size="512" />
+  <world id="301650000" name="iddreadgion_04" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="301660000" name="idf6_lf1" instance="true" item_prohibit_set_id="17" reward_range="2828" no_return_battlefield="true" size="1536" />
+  <world id="301670000" name="idldf5_under_02_war" instance="true" duel_option="1" item_prohibit_set_id="17" looting_auth="Free_Leader" reward_range="2828" no_return_battlefield="true" size="1024" />
+  <world id="301680000" name="idldf5_fortress_war" instance="true" duel_option="1" item_prohibit_set_id="17" looting_auth="Free_Leader" reward_range="2828" no_return_battlefield="true" size="512" />
+  <world id="301690000" name="idf6_q" instance="true" item_prohibit_set_id="17" looting_auth="Free" reward_range="280" no_return_battlefield="true" size="4096" />
+  <world id="301700000" name="idrun" instance="true" duel_option="1" item_prohibit_set_id="32" looting_auth="Free" no_return_battlefield="true" unsummon_at_enter="true" size="1536" />
+  <world id="301720000" name="idabre_core_03" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="302000000" name="iddf2_dflame_event" instance="true" item_prohibit_set_id="17" looting_auth="Free" no_return_battlefield="true" unsummon_at_enter="true" size="4096" />
+  <world id="302100000" name="idtransform" instance="true" item_prohibit_set_id="17" looting_auth="Free" reward_range="280" no_return_battlefield="true" size="1024" />
+  <world id="302110000" name="idtransform_event" instance="true" item_prohibit_set_id="17" looting_auth="Free" reward_range="280" no_return_battlefield="true" size="1024" />
+  <world id="302200000" name="idlc1_dreadgion" instance="true" item_prohibit_set_id="17" looting_auth="Free" reward_range="280" no_return_battlefield="true" size="3072" />
+  <world id="302300000" name="iddc1_dreadgion" instance="true" item_prohibit_set_id="17" looting_auth="Free" reward_range="280" no_return_battlefield="true" size="3072" />
+  <world id="302310000" name="idtm_arena_01" instance="true" item_prohibit_set_id="18" size="512" />
+  <world id="302320000" name="idtm_lobby_01" instance="true" duel_option="1" item_prohibit_set_id="18" size="512" />
+  <world id="302330000" name="idevent_solo" instance="true" item_prohibit_set_id="17" looting_level="75" no_return_battlefield="true" size="512" />
+  <world id="302340000" name="idab1_ere" instance="true" item_prohibit_set_id="26" reward_range="2828" no_return_battlefield="true" size="1536" />
+  <world id="302350000" name="ideternity_war" instance="true" duel_option="1" item_prohibit_set_id="20" looting_auth="Free" reward_range="40" no_return_battlefield="true" size="1536" />
+  <world id="302400000" name="idinfinity" instance="true" item_prohibit_set_id="27" looting_auth="Free" no_return_battlefield="true" size="4096" />
+  <world id="302360000" name="idtm_arenae_01" instance="true" item_prohibit_set_id="18" size="512" />
+  <world id="302370000" name="idtm_lobbye_01" instance="true" duel_option="1" item_prohibit_set_id="18" size="512" />
+  <world id="302380000" name="idtm_arenap_01" instance="true" item_prohibit_set_id="18" size="512" />
+  <world id="302390000" name="idtm_lobbyp_01" instance="true" duel_option="1" item_prohibit_set_id="18" size="512" />
+  <world id="302410000" name="idtm_arenap_02" instance="true" item_prohibit_set_id="18" size="512" />
+  <world id="302420000" name="idtm_lobbyp_02" instance="true" duel_option="1" item_prohibit_set_id="18" size="512" />
+  <world id="310010000" name="idabprol1" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" beginner_twin_count="2" twin_count="2" size="4096" />
+  <world id="310020000" name="idabprol2" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="4096" />
+  <world id="310030000" name="idabgatel1" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="4096" />
+  <world id="310040000" name="idabgatel2" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="4096" />
+  <world id="310050000" name="idlf3lp" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="310060000" name="idlf1b" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="4096" />
+  <world id="310070000" name="idlf1b_stigma" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="4096" />
+  <world id="310080000" name="idlc1_arena" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="4096" />
+  <world id="310090000" name="idlf3_castle_indratoo" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="310100000" name="idlf3_castle_lehpar" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="310110000" name="idlf2a_lab" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="310120000" name="idabprol3" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="4096" />
+  <world id="310160000" name="idab1_heroes_l" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="512" />
+  <world id="320010000" name="idabprod1" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" beginner_twin_count="2" twin_count="2" size="4096" />
+  <world id="320020000" name="idabprod2" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="4096" />
+  <world id="320030000" name="idabgated1" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="4096" />
+  <world id="320040000" name="idabgated2" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="4096" />
+  <world id="320050000" name="iddf2flying" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="512" />
+  <world id="320060000" name="iddf1b" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="4096" />
+  <world id="320070000" name="idspace" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="4096" />
+  <world id="320080000" name="iddf3_dragon" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="320090000" name="iddc1_arena" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="4096" />
+  <world id="320100000" name="iddf2_dflame" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="512" />
+  <world id="320110000" name="iddf3_lp" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="320120000" name="iddc1_arena_3f" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="4096" />
+  <world id="320130000" name="iddf2a_adma" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="1024" />
+  <world id="320140000" name="idabprod3" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="4096" />
+  <world id="320150000" name="iddramata_01" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="4096" />
+  <world id="320160000" name="idab1_heroes_d" instance="true" item_prohibit_set_id="17" no_return_battlefield="true" size="512" />
+  <world id="400010000" name="ab1" no_return_battlefield="true" size="4096" />
+  <world id="400020000" name="gab1_01" size="2048" />
+  <world id="400030000" name="gab1_sub" size="1024" />
+  <world id="400040000" name="gab1_02" size="2048" />
+  <world id="400050000" name="gab1_03" size="2048" />
+  <world id="400060000" name="gab1_04" size="2048" />
+  <world id="510010000" name="lf_prison" prison="true" item_prohibit_set_id="30" no_return_battlefield="true" size="4096" />
+  <world id="520010000" name="df_prison" prison="true" item_prohibit_set_id="30" no_return_battlefield="true" size="4096" />
+  <world id="600010000" name="underpass" no_return_battlefield="true" size="1536" />
+  <world id="600020000" name="ldf4a" max_user="200" duel_option="3" beginner_twin_count="2" twin_count="2" cool_time="300" size="3072" />
+  <world id="600021000" name="ldf4am" max_user="200" duel_option="3" beginner_twin_count="2" twin_count="2" cool_time="300" size="3072" />
+  <world id="600030000" name="ldf4b" duel_option="3" size="3072" />
+  <world id="600031000" name="ldf4bm" duel_option="3" size="3072" />
+  <world id="600050000" name="ldf5a" size="3072" />
+  <world id="600051000" name="ldf5am" size="3072" />
+  <world id="600060000" name="ldf5b" size="3072" />
+  <world id="600061000" name="ldf5bm" size="3072" />
+  <world id="600070000" name="ldf5_under" no_return_battlefield="true" size="1536" />
+  <world id="600071000" name="ldf5_under_m" no_return_battlefield="true" size="1536" />
+  <world id="600040000" name="tiamat_down" no_return_battlefield="true" size="1536" />
+  <world id="600041000" name="tiamat_down_m" no_return_battlefield="true" size="1536" />
+  <world id="600080000" name="idiu" instance="true" duel_option="1" no_return_battlefield="true" size="4096" />
+  <world id="600090000" name="ldf5_fortress" no_return_battlefield="true" size="1536" />
+  <world id="600100000" name="ldf4_advance" max_user="200" cool_time="180" size="2048" />
+  <world id="600110000" name="underpass_m" pvp_option="1" no_return_battlefield="true" size="1536" />
+  <world id="700010000" name="housing_lf_personal" item_prohibit_set_id="30" size="3072" />
+  <world id="700020000" name="housing_lc_legion" item_prohibit_set_id="30" no_return_battlefield="true" size="4096" />
+  <world id="710010000" name="housing_df_personal" item_prohibit_set_id="30" size="3072" />
+  <world id="710020000" name="housing_dc_legion" item_prohibit_set_id="30" no_return_battlefield="true" size="4096" />
+  <world id="720010000" name="housing_idlf_personal" item_prohibit_set_id="30" size="4096" />
+  <world id="730010000" name="housing_iddf_personal" item_prohibit_set_id="30" size="4096" />
+  <world id="900020000" name="test_basic" hidden_twin_count="2" beginner_hidden_twin_count="1" beginner_twin_count="10" twin_count="10" unsummon_at_enter="true" size="4096" />
+  <world id="900030000" name="test_server" beginner_twin_count="5" twin_count="5" size="4096" />
+  <world id="900100000" name="test_giantmonster" duel_option="3" size="4096" />
+  <world id="900110000" name="housing_barrack" size="4096" />
+  <world id="900120000" name="test_idarena" size="4096" />
+  <world id="900130000" name="idldf5re_test" instance="true" size="4096" />
+  <world id="900140000" name="test_kgw" size="4096" />
+  <world id="900150000" name="test_basic_mj" size="4096" />
+  <world id="900170000" name="test_intro" size="4096" />
+  <world id="900180000" name="test_server_art" size="4096" />
+  <world id="900190000" name="test_tagmatch" no_return_battlefield="true" unsummon_at_enter="true" size="4096" />
+  <world id="900200000" name="test_timeattack" no_return_battlefield="true" size="4096" />
+  <world id="900210000" name="idtournament_stage_test" instance="true" size="4096" />
+  <world id="900220000" name="system_basic" size="4096" />
+  <world id="900230000" name="idtournament_lobby_test" instance="true" size="4096" />
+  <world id="900240000" name="idtournament_test_01" instance="true" item_prohibit_set_id="17" size="4096" />
+</world_ids>

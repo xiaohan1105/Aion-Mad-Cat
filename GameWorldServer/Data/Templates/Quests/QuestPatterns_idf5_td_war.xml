@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<quest_ai_patterns xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <quest_ai_h_pattern>
+    <id>16960</id>
+    <name>q16960</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>LDF5b_Demades_E</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>idf5_td_war_vri_boss_65_al</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>16961</id>
+    <name>q16961</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>IDF5_TD_War_Demades_E</acquired_npc>
+        <reward_npc>LDF5b_Demades_E</reward_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>idf5_td_war_vri_boss_65_al</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>16962</id>
+    <name>q16962</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>IDF5_TD_War_Demades_E</acquired_npc>
+        <reward_npc>LDF5b_Demades_E</reward_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>idf5_td_war_door_02</kill_npc>
+          <kill_npc>idf5_td_war_door_03</kill_npc>
+          <kill_npc>idf5_td_war_door_04</kill_npc>
+          <kill_npc>idf5_td_war_door_05</kill_npc>
+          <kill_npc>idf5_td_war_door_06</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>26960</id>
+    <name>q26960</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>LDF5b_Latkel_E</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>idf5_td_war_vri_boss_65_al</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>26961</id>
+    <name>q26961</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>IDF5_TD_War_Latkel_E</acquired_npc>
+        <reward_npc>LDF5b_Latkel_E</reward_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>idf5_td_war_vri_boss_65_al</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>26962</id>
+    <name>q26962</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>IDF5_TD_War_Latkel_E</acquired_npc>
+        <reward_npc>LDF5b_Latkel_E</reward_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>idf5_td_war_door_02</kill_npc>
+          <kill_npc>idf5_td_war_door_03</kill_npc>
+          <kill_npc>idf5_td_war_door_04</kill_npc>
+          <kill_npc>idf5_td_war_door_05</kill_npc>
+          <kill_npc>idf5_td_war_door_06</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+</quest_ai_patterns>

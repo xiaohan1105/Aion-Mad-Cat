@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+    <ServerGarbageCollection>true</ServerGarbageCollection>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="calibri10.xnb" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="calibri10.xnb" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MonoGame.Framework.WindowsDX" Version="3.8.0.1641" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GeoEngine\GeoEngineCore.csproj" />
+    <ProjectReference Include="..\NavEngineCore\NavEngineCore.csproj" />
+  </ItemGroup>
+
+</Project>

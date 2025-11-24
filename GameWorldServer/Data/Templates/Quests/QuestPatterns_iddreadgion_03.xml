@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8"?>
+<quest_ai_patterns xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <quest_ai_h_pattern>
+    <id>30601</id>
+    <name>q30601</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Linocus</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="5">
+          <kill_npc>iddreadgion_03_drakanfi_vil_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanra_vil_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanwi_vil_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanpr_vil_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanas_vil_60_ae</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_ci_pattern>
+    <id>30602</id>
+    <name>q30602</name>
+    <ci_event_handlers>
+      <on_hyperlink_clicked_ci>
+        <acquired_npc>Linocus</acquired_npc>
+      </on_hyperlink_clicked_ci>
+    </ci_event_handlers>
+  </quest_ai_ci_pattern>
+  <quest_ai_h_pattern>
+    <id>30603</id>
+    <name>q30603</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Hejitor</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="9">
+          <kill_npc>iddreadgion_03_drakanfinamedaa_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanranamedbb_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanfinamedfa_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanprnamedcb_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakangi_namedc_60_ae</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="9">
+          <kill_npc>iddreadgion_03_drakanfinamedab_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanranamedba_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanfinamedfb_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanprnamedca_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanprnamedd_60_ae</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="2" num="1">
+          <kill_npc>iddreadgion_03_drakanra_questnamed_60_ae</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="3" num="1">
+          <kill_npc>iddreadgion_03_drakangi_questnamed_60_ae</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>30611</id>
+    <name>q30611</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Aluna</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="5">
+          <kill_npc>iddreadgion_03_drakanfi_vil_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanra_vil_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanwi_vil_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanpr_vil_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanas_vil_60_ae</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_ci_pattern>
+    <id>30612</id>
+    <name>q30612</name>
+    <ci_event_handlers>
+      <on_hyperlink_clicked_ci>
+        <acquired_npc>Aluna</acquired_npc>
+      </on_hyperlink_clicked_ci>
+    </ci_event_handlers>
+  </quest_ai_ci_pattern>
+  <quest_ai_h_pattern>
+    <id>30613</id>
+    <name>q30613</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>Astella</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="9">
+          <kill_npc>iddreadgion_03_drakanfinamedaa_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanranamedbb_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanfinamedfa_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanprnamedcb_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakangi_namedc_60_ae</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="9">
+          <kill_npc>iddreadgion_03_drakanfinamedab_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanranamedba_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanfinamedfb_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanprnamedca_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanprnamedd_60_ae</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="2" num="1">
+          <kill_npc>iddreadgion_03_drakanra_questnamed_60_ae</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="3" num="1">
+          <kill_npc>iddreadgion_03_drakangi_questnamed_60_ae</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>80601</id>
+    <name>q80601</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>event_Isda</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>iddreadgion_03_drakanwi_boss_ah</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>80602</id>
+    <name>q80602</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>event_Isda</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="5">
+          <kill_npc>iddreadgion_03_drakanfi_vil_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanra_vil_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanwi_vil_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanpr_vil_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanas_vil_60_ae</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>80603</id>
+    <name>q80603</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>event_Isda</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="3">
+          <kill_npc>iddreadgion_03_drakanfi_noble_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakansc_noble_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanwi_noble_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakancl_noble_60_ae</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>80604</id>
+    <name>q80604</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>event_Isda</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="9">
+          <kill_npc>iddreadgion_03_drakanfinamedaa_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanranamedbb_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanfinamedfa_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanprnamedcb_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakangi_namedc_60_ae</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="9">
+          <kill_npc>iddreadgion_03_drakanfinamedab_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanranamedba_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanfinamedfb_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanprnamedca_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanprnamedd_60_ae</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="2" num="1">
+          <kill_npc>iddreadgion_03_drakanra_questnamed_60_ae</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="3" num="1">
+          <kill_npc>iddreadgion_03_drakangi_questnamed_60_ae</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>80605</id>
+    <name>q80605</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>event_Isda</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="4">
+          <kill_npc>iddreadgion_03_drakanfi_vil_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanra_vil_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanwi_vil_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanpr_vil_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanas_vil_60_ae</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="15">
+          <kill_npc>iddreadgion_03_drakanfi_noble_60_ae</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>80606</id>
+    <name>q80606</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>event_Charmeine</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>iddreadgion_03_drakanwi_boss_ah</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>80607</id>
+    <name>q80607</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>event_Charmeine</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="5">
+          <kill_npc>iddreadgion_03_drakanfi_vil_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanra_vil_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanwi_vil_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanpr_vil_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanas_vil_60_ae</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>80608</id>
+    <name>q80608</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>event_Charmeine</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="3">
+          <kill_npc>iddreadgion_03_drakanfi_noble_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakansc_noble_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanwi_noble_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakancl_noble_60_ae</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>80609</id>
+    <name>q80609</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>event_Charmeine</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="9">
+          <kill_npc>iddreadgion_03_drakanfinamedaa_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanranamedbb_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanfinamedfa_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanprnamedcb_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakangi_namedc_60_ae</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="9">
+          <kill_npc>iddreadgion_03_drakanfinamedab_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanranamedba_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanfinamedfb_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanprnamedca_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanprnamedd_60_ae</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="2" num="1">
+          <kill_npc>iddreadgion_03_drakanra_questnamed_60_ae</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="3" num="1">
+          <kill_npc>iddreadgion_03_drakangi_questnamed_60_ae</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_h_pattern>
+    <id>80610</id>
+    <name>q80610</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>event_Charmeine</acquired_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="4">
+          <kill_npc>iddreadgion_03_drakanfi_vil_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanra_vil_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanwi_vil_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanpr_vil_60_ae</kill_npc>
+          <kill_npc>iddreadgion_03_drakanas_vil_60_ae</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="15">
+          <kill_npc>iddreadgion_03_drakanfi_noble_60_ae</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+</quest_ai_patterns>

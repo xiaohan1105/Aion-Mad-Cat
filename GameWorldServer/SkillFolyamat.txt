@@ -1,0 +1,63 @@
+Skill folyamat:
+
+1:
+    1.1: 
+        Skill használati feltételeinek (vagy megszorításainak) teljesülései
+        1.1.1:
+            A skill cd-n van-e?
+            A "delay_id" alapján meg kell vizsgálni, hogy szerepel-e a cd-n lévő skillek listájában
+        1.1.2:
+            A szükséges fegyver van-e nálla, ha létezik ez a feltétel
+        1.1.3:
+            Rendelkezik megfelelő mennyiségű cost mennyiségekkel
+            1.1.3.1:
+                "cost_parameter" milyen értéket kell nézni (MP, HP stb.)
+                "cost_end_lv" delta ami a skill szintéjétől függ
+                "cost_end" levonandó érték
+    1.2:
+        Skill target vagy targetek kiszámítása a feltételek alapján
+            1.2.1:
+                First target beállítása.
+                Ehez a "first_target" ben tárolt enum felhasználásával tudjuk megálapítani ki az.
+                Validálni kell a "first_target_valid_distance"-t vagyis, hogy az elsődleges target a megadott távolságon belül van, de csak ha létezik ez az érték.
+            1.2.2:
+                Amennyiben van a "target_" prefixel rendelkező elem azokat is alkalmazzuk.
+                "target_range" kik tartoznak (hányan) tartoznak bele.
+                "target_species_restriction" milyen cél faj.
+                "target_relation_restriction" milyen a tribe kapcsolat a targettel (targetekkel).
+                Abban az esetben, ha "target_range" területi ("Area") figyelembe kell venni a "target_maxcount" értéket is a limitáláshoz.
+                "target_range_area_type" a terület formály pl. fireball = tűzgömb
+                "target_range_opt1" a kör sugara
+                "target_range_opt2" a körcikk szöge
+                "target_range_opt3" a terület magassága
+                "target_range_opt4" irány enum
+
+                LightningBolt:
+                    target_range_opt1 = range
+                    target_range_opt2 = angle
+                    target_range_opt3 = altitude
+                    target_range_opt4 = Dir front or back 
+                Fireball:
+                    target_range_opt1 = range
+                    target_range_opt3 = altitude
+                Firestorm:
+                    target_range_opt1 = range
+                    target_range_opt2 = angle
+                    target_range_opt3 = altitude
+    1.3:
+        Effectek alkalmazása a targeteken.
+            1.3.1:
+                Szűrés "target_type" alapján
+
+                "preeffect" ellenőrzése a felső és alsó esély alapján
+                "cond_preeffect_prob1" alsó százalék
+                "cond_preeffect_prob2" felső százalék
+
+                "cond_race" a target race-e
+                alsó és felső határokkal
+
+                "attack_dir" támadás iránya
+                alsó és felső határokkal
+
+                "status" status (Root, Bind...)
+                alsó és felső határokkal

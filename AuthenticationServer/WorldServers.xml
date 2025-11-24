@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<WorldServers Port="9001" >
+  <WorldServer ID="1" Name="TestServer1" IP="127.0.0.1" ConnectingPort="7777" MaxPlayers="1000" Password="aion1" AgeLimit="18" ServerType="PvP"/>
+  <WorldServer ID="2" Name="TestServer2" IP="127.0.0.1" ConnectingPort="7778" MaxPlayers="100" Password="aion2" AgeLimit="18" ServerType="PvP"/>
+  <WorldServer ID="3" Name="TestServer3" IP="127.0.0.1" ConnectingPort="7779" MaxPlayers="10" Password="aion3" AgeLimit="18" ServerType="PvP"/>
+  <WorldServer ID="4" Name="TestServer4" IP="127.0.0.1" ConnectingPort="7780" MaxPlayers="1" Password="aion4" AgeLimit="18" ServerType="PvP"/>
+</WorldServers>

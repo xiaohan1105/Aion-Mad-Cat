@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<quest_ai_patterns xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <quest_ai_t_pattern>
+    <id>16980</id>
+    <name>q16980</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>LDF5_Under_Liponia_E</acquired_npc>
+        <reward_npc>IDLDF5_Under_02_Alkatron_E</reward_npc>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_h_pattern>
+    <id>16981</id>
+    <name>q16981</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>IDLDF5_Under_02_Alkatron_E</acquired_npc>
+        <reward_npc>LDF5_Under_Liponia_E</reward_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>idf5_u2_p_vriiu_wi_n_65_ah</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="1">
+          <kill_npc>idf5_u2_p_vrirp_ri_n_65_ae2</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="2" num="1">
+          <kill_npc>idf5_u2_p_vrirp_as_n_65_ae2</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_ui_pattern>
+    <id>16982</id>
+    <name>q16982</name>
+    <ui_event_handlers>
+      <on_hyperlink_clicked_ui>
+        <reward_npc>LDF5_Under_Liponia_E</reward_npc>
+      </on_hyperlink_clicked_ui>
+      <on_use_item_ui>
+        <use_item>QUEST_16982A</use_item>
+      </on_use_item_ui>
+    </ui_event_handlers>
+  </quest_ai_ui_pattern>
+  <quest_ai_t_pattern>
+    <id>26980</id>
+    <name>q26980</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>LDF5_Under_Nibella_E</acquired_npc>
+        <reward_npc>IDLDF5_Under_02_Dintanum_E</reward_npc>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_h_pattern>
+    <id>26981</id>
+    <name>q26981</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>IDLDF5_Under_02_Dintanum_E</acquired_npc>
+        <reward_npc>LDF5_Under_Nibella_E</reward_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>idf5_u2_p_vriiu_wi_n_65_ah</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="1" num="1">
+          <kill_npc>idf5_u2_p_vrirp_ri_n_65_ae2</kill_npc>
+        </kill_npcs_group>
+        <kill_npcs_group section="2" num="1">
+          <kill_npc>idf5_u2_p_vrirp_as_n_65_ae2</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_ui_pattern>
+    <id>26982</id>
+    <name>q26982</name>
+    <ui_event_handlers>
+      <on_hyperlink_clicked_ui>
+        <reward_npc>LDF5_Under_Nibella_E</reward_npc>
+      </on_hyperlink_clicked_ui>
+      <on_use_item_ui>
+        <use_item>QUEST_26982A</use_item>
+      </on_use_item_ui>
+    </ui_event_handlers>
+  </quest_ai_ui_pattern>
+</quest_ai_patterns>

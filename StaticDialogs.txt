@@ -1,0 +1,153 @@
+.text:10B51820 off_10B51820    dd offset aWeaponsmith  ; DATA XREF: sub_101C43A0:loc_101C4460↑r
+.text:10B51820                                         ; sub_101C4DD0:loc_101C4EB0↑r
+.text:10B51820                                         ; "weaponsmith"
+.text:10B51824 dword_10B51824  dd 9C42h                ; DATA XREF: sub_101C4DD0+F4↑r
+.text:10B51828 off_10B51828    dd offset aV5NpcFuncMakin
+.text:10B51828                                         ; DATA XREF: sub_101C43A0+F1↑r
+.text:10B51828                                         ; "v5_npc_func_making_weapon"
+.text:10B5182C                 dd offset aArmorsmith   ; "armorsmith"
+.text:10B51830                 dd 9C43h, 10BD9320h, 10BD2EFCh, 9C41h, 10BD9354h, 10BD2F0Ch
+.text:10B51830                 dd 9C44h, 10BD92ACh, 10BD2ED8h, 9C47h, 10BD92E8h, 10BD2EE8h
+.text:10B51830                 dd 9C48h, 10BD940Ch, 10BD2F68h, 9C4Ah, 10BD9448h, 41200000h
+.text:10B51830                 dd 42652EE1h, 0
+.text:10B51880 off_10B51880    dd offset aTradeBuy     ; DATA XREF: sub_101C7D20+377↑r
+.text:10B51880                                         ; "trade_buy"
+.text:10B51884 dword_10B51884  dd 2                    ; DATA XREF: sub_101C43A0+21↑o
+.text:10B51884                                         ; sub_101C7D20+3CD↑r
+.text:10B51888 off_10B51888    dd offset aV5NpcFuncBuy ; DATA XREF: sub_101C43A0+47↑r
+.text:10B51888                                         ; "v5_npc_func_buy"
+.text:10B5188C dword_10B5188C  dd 0                    ; DATA XREF: sub_101C7D20+3DA↑r
+.text:10B51890                 dd offset aTradeSell    ; "trade_sell"
+.text:10B51894                 dd 3, 10BD82ECh, 0
+.text:10B518A0                 dd offset aOpenVendor   ; "open_vendor"
+.text:10B518A4                 dd 21h, 10BD82ACh, 0
+.text:10B518B0                 dd offset aDepositAccount ; "deposit_account_warehouse"
+.text:10B518B4                 dd 1Ch, 10BD83ACh, 0
+.text:10B518C0                 dd offset aRetrieveAccoun ; "retrieve_account_warehouse"
+.text:10B518C4                 dd 1Bh, 10BD83ACh, 0
+.text:10B518D0                 dd offset aDepositCharWar ; "deposit_char_warehouse"
+.text:10B518D4                 dd 1Ah, 10BD83ACh, 0
+.text:10B518E0                 dd offset aRetrieveCharWa ; "retrieve_char_warehouse"
+.text:10B518E4                 dd 19h, 10BD83ACh, 0
+.text:10B518F0                 dd offset aResurrectPet ; "resurrect_pet"
+.text:10B518F4                 dd 18h, 10BAA188h, 0   ---->>> 18h -> 18 => Id, h => hexa
+.text:10B51900                 dd offset aCreatePcguild ; "create_pcguild"
+.text:10B51904                 dd 5, 10BD83D8h, 0
+.text:10B51910                 dd offset aDeletePcguild ; "delete_pcguild"
+.text:10B51914                 dd 6, 10BD84CCh, 0
+.text:10B51920                 dd offset aRecreatePcguil ; "recreate_pcguild"
+.text:10B51924                 dd 7, 10BD847Ch, 0
+.text:10B51930                 dd offset aStigmaOpen   ; "stigma_open"
+.text:10B51934                 dd 4, 10BD856Ch, 0
+.text:10B51940                 dd offset aOutpostBind  ; "outpost_bind"
+.text:10B51944                 dd 22h, 10BAA188h, 0
+.text:10B51950                 dd offset aRestoreXp    ; "restore_xp"
+.text:10B51954                 dd 23h, 10BD8540h, 0
+.text:10B51960                 dd offset aEnterPvp     ; "enter_pvp"
+.text:10B51964                 dd 24h, 10BAA188h, 0
+.text:10B51970                 dd offset aLeavePvp     ; "leave_pvp"
+.text:10B51974                 dd 25h, 10BAA188h, 0
+.text:10B51980                 dd offset aAirlineService ; "airline_service"
+.text:10B51984                 dd 2Ch, 10BD85D0h, 0
+.text:10B51990                 dd offset aGatherSkillLev ; "gather_skill_levelup"
+.text:10B51994                 dd 2Dh, 10BAA188h, 0
+.text:10B519A0                 dd offset aCombineSkillLe ; "combine_skill_levelup"
+.text:10B519A4                 dd 2Eh, 10BAA188h, 0
+.text:10B519B0                 dd offset aExtendInventor ; "extend_inventory"
+.text:10B519B4                 dd 2Fh, 10BD8624h, 0
+.text:10B519C0                 dd offset aGuildLevelup ; "guild_levelup"
+.text:10B519C4                 dd 32h, 10BD871Ch, 0
+.text:10B519D0                 dd offset aGuildCreateEmb ; "guild_create_emblem"
+.text:10B519D4                 dd 33h, 10BD86C0h, 0
+.text:10B519E0                 dd offset aGuildChangeEmb ; "guild_change_emblem"
+.text:10B519E4                 dd 34h, 10BD86C0h, 0
+.text:10B519F0                 dd offset aOpenGuildWareh ; "open_guild_warehouse"
+.text:10B519F4                 dd 35h, 10BD83ACh, 0
+.text:10B51A00                 dd offset aCombineTask  ; "combine_task"
+.text:10B51A04                 dd 3Ah, 10BD83ACh, 0
+.text:10B51A10                 dd offset aExchangeCoin ; "exchange_coin"
+.text:10B51A14                 dd 3Bh, 10BAA188h, 0
+.text:10B51A20                 dd offset aEditCharAll  ; "edit_char_all"
+.text:10B51A24                 dd 3Dh, 10BD8874h, 0
+.text:10B51A30                 dd offset aEditCharGender ; "edit_char_gender"
+.text:10B51A34                 dd 3Eh, 10BD8800h, 0
+.text:10B51A40                 dd offset aMatchMaker   ; "match_maker"
+.text:10B51A44                 dd 3Fh, 10BD8844h, 0
+.text:10B51A50                 dd offset aMakeMercenary ; "make_mercenary"
+.text:10B51A54                 dd 40h, 10BD8844h, 0
+.text:10B51A60                 dd offset aInstanceEntry ; "instance_entry"
+.text:10B51A64                 dd 41h, 10BD8844h, 0
+.text:10B51A70                 dd offset aFactionJoin  ; "faction_join"
+.text:10B51A74                 dd 44h, 10BD88D8h, 0
+.text:10B51A80                 dd offset aFactionSeparat ; "faction_separate"
+.text:10B51A84                 dd 45h, 10BD89B0h, 0
+.text:10B51A90                 dd offset aPetAdopt     ; "pet_adopt"
+.text:10B51A94                 dd 47h, 10BD896Ch, 0
+.text:10B51AA0                 dd offset aPetAbandon   ; "pet_abandon"
+.text:10B51AA4                 dd 48h, 10BD8A4Ch, 0
+.text:10B51AB0                 dd offset aChargeItem   ; "charge_item"
+.text:10B51AB4                 dd 4Bh, 10BD89F8h, 0
+.text:10B51AC0                 dd offset aChargeItemAuto ; "charge_item_auto"
+.text:10B51AC4                 dd 4Ch, 10BD89F8h, 0
+.text:10B51AD0                 dd offset aInstancePartyM ; "instance_party_match"
+.text:10B51AD4                 dd 4Dh, 10BD8844h, 0
+.text:10B51AE0                 dd offset aTradeIn      ; "trade_in"
+.text:10B51AE4                 dd 4Eh, 10BD826Ch, 0
+.text:10B51AF0                 dd offset aGiveupCraftExp ; "giveup_craft_expert"
+.text:10B51AF4                 dd 4Fh, 10BD8ABCh, 0
+.text:10B51B00                 dd offset aGiveupCraftMas ; "giveup_craft_master"
+.text:10B51B04                 dd 50h, 10BD8ABCh, 0
+.text:10B51B10                 dd offset aTeleportInsHou ; "teleport_ins_housing"
+.text:10B51B14                 dd 53h, 10BAA188h, 0
+.text:10B51B20                 dd offset aHousingPersona ; "housing_personal_auction"
+.text:10B51B24                 dd 54h, 10BD8B70h, 0
+.text:10B51B30                 dd offset aHousingPayRent ; "housing_pay_rent"
+.text:10B51B34                 dd 55h, 10BD8C84h, 0
+.text:10B51B40                 dd offset aHousingKick  ; "housing_kick"
+.text:10B51B44                 dd 56h, 10BD8C2Ch, 0
+.text:10B51B50                 dd offset aHousingChangeB ; "housing_change_building"
+.text:10B51B54                 dd 57h, 10BD8D48h, 0
+.text:10B51B60                 dd offset aHousingConfig ; "housing_config"
+.text:10B51B64                 dd 58h, 10BD8CE0h, 0
+.text:10B51B70                 dd offset aPetHAdopt    ; "pet_h_adopt"
+.text:10B51B74                 dd 5Ch, 10BD896Ch, 0
+.text:10B51B80                 dd offset aPetHAbandon  ; "pet_h_abandon"
+.text:10B51B84                 dd 5Dh, 10BD8A4Ch, 0
+.text:10B51B90                 dd offset aChargeItemAp ; "charge_item_ap"
+.text:10B51B94                 dd 5Eh, 10BD8DB0h, 0
+.text:10B51BA0                 dd offset aChargeItemAuto_0 ; "charge_item_auto_ap"
+.text:10B51BA4                 dd 5Fh, 10BD8DB0h, 0
+.text:10B51BB0                 dd offset aHousingRecreat ; "housing_recreate_personal_ins"
+.text:10B51BB4                 dd 60h, 10BD8E18h, 0
+.text:10B51BC0                 dd offset aHousingLike  ; "housing_like"
+.text:10B51BC4                 dd 61h, 10BD8F38h, 0
+.text:10B51BD0                 dd offset aHousingScript ; "housing_script"
+.text:10B51BD4                 dd 62h, 10BD8EDCh, 0
+.text:10B51BE0                 dd offset aHousingGuestbo ; "housing_guestbook"
+.text:10B51BE4                 dd 63h, 10BD8FD0h, 0
+.text:10B51BF0                 dd offset aTownChallenge ; "town_challenge"
+.text:10B51BF4                 dd 64h, 10BAA188h, 0
+.text:10B51C00                 dd offset aTradeSellAp  ; "trade_sell_ap"
+.text:10B51C04                 dd 65h, 10BD8FA8h, 0
+.text:10B51C10                 dd offset aTradeSellList ; "trade_sell_list"
+.text:10B51C14                 dd 67h, 10BD909Ch, 0
+.text:10B51C20                 dd offset aOpenInstanceRe ; "open_instance_recruit"
+.text:10B51C24                 dd 69h, 10BD909Ch, 0
+.text:10B51C30                 dd offset aTradeInUpgrade ; "trade_in_upgrade"
+.text:10B51C34                 dd 6Bh, 10BD826Ch, 0
+.text:10B51C40                 dd offset aItemUpgrade  ; "item_upgrade"
+.text:10B51C44                 dd 6Dh, 10BD9114h, 0
+.text:10B51C50                 dd offset aStigmaEnchant ; "stigma_enchant"
+.text:10B51C54                 dd 7Dh, 10BD90C8h, 0
+.text:10B51C60                 dd offset aOpenWeb_1    ; "open_web"
+.text:10B51C64                 dd 186A0h, 10BD83D8h, 0
+.text:10B51C70                 dd offset aOpenWebShop  ; "open_web_shop"
+.text:10B51C74                 dd 186A1h, 10BD83D8h, 0
+.text:10B51C80                 dd offset aItemReplace  ; "item_replace"
+.text:10B51C84                 dd 7Eh, 10BD91C8h, 0
+.text:10B51C90                 dd offset aRestoreXp2   ; "restore_xp2"
+.text:10B51C94                 dd 80h, 10BD8540h, 0
+.text:10B51CA0                 dd offset aTradeBuyEventT ; "trade_buy_event_tool"
+.text:10B51CA4                 dd 7530h, 10BD826Ch, 0
+.text:10B51CB0                 dd offset aRestoreXp3   ; "restore_xp3"
+.text:10B51CB4                 dd 82h, 10BD8540h, 0

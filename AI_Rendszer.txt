@@ -1,0 +1,49 @@
+Ai rendszer:
+    a rendszer vezérli, a teremtmények controllereit a megadott patternek vagy scriptek alapján.
+    az ai servizek beállítják az ai státuszokat a megfelelő értékekre.
+    minden teremtmény rendelkezik ai-val amelyből a legalapabb a blank ai amely nem tesz semmit csak aktiválja az objektumot.
+
+Szükséges csomagok kiküldése kinek a feladata? => A controllerek feladata az összes csomag kiküldése amit az objektumhoz tartozik. (szükség esetén tárolni azokat!)
+Objektum nem ai státuszait ki állítja? Ai/Controller? => a controllerek állítják be a speciális methodusaikkal amiket az ai-k elérnek
+
+A controllerek vezérlő methodusait az npc-k esetén csak az ai-k használhatják valamint a játékosokkal történő interakciók (Attack, Dialog).
+
+TODO:
+    A lehetséges feladatok összegyüjtése npc és játékos szerint.
+    A feladatok csoportosítása, controller szeirint majd methodus szerint.
+    A lehetséges feladat elemekhez controller vezérlők készítése.
+
+Player akciók:
+    Message
+    Move
+    Attack
+    Effects
+    UseSkill
+    SetTarget
+    Dialog
+    Die
+    Emote
+    SeeVisualObject
+    NotSeeVisibleObject
+Npc akciók:
+    See--
+    De-Spawn self and other
+    Battletimers--
+    Idletimer--?
+    FleeFrom
+    ReturnToSp
+    Say
+    SayToAll stringId
+    SayToAll string message
+    SendMessage
+    SendSystemMessage
+    Move
+    Attack
+    Effects
+    UseSkill
+    SetTarget
+    Dialog
+    Die
+    Emote
+    SeeVisualObject
+    NotSeeVisibleObject

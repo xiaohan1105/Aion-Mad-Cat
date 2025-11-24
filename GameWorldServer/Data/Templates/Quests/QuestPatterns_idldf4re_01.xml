@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<quest_ai_patterns xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <quest_ai_t_pattern>
+    <id>16940</id>
+    <name>q16940</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>LDF4_Advance_Elger_E</acquired_npc>
+        <talk_npc section_val="1">IDLDF4_Re_01_Ctesibius_E</talk_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_h_pattern>
+    <id>16941</id>
+    <name>q16941</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>IDLDF4_Re_01_Ctesibius_E</acquired_npc>
+        <reward_npc>LDF4_Advance_Elger_E</reward_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>idldf4_re_01_easy_boss_fi_65_ae</kill_npc>
+          <kill_npc>idldf4_re_01_boss_fi_n_65_ae</kill_npc>
+          <kill_npc>idldf4_re_01_hard_boss_fi_65_ae</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+  <quest_ai_t_pattern>
+    <id>26940</id>
+    <name>q26940</name>
+    <t_event_handlers>
+      <on_hyperlink_clicked_t>
+        <acquired_npc>LDF4_Advance_Helgund_E</acquired_npc>
+        <talk_npc section_val="1">IDLDF4_Re_01_Aitu_E</talk_npc>
+        <item_check>true</item_check>
+      </on_hyperlink_clicked_t>
+    </t_event_handlers>
+  </quest_ai_t_pattern>
+  <quest_ai_h_pattern>
+    <id>26941</id>
+    <name>q26941</name>
+    <h_event_handlers>
+      <on_hyperlink_clicked_h>
+        <acquired_npc>IDLDF4_Re_01_Aitu_E</acquired_npc>
+        <reward_npc>LDF4_Advance_Helgund_E</reward_npc>
+      </on_hyperlink_clicked_h>
+      <on_killed_npc_h>
+        <kill_npcs_group section="0" num="1">
+          <kill_npc>idldf4_re_01_easy_boss_fi_65_ae</kill_npc>
+          <kill_npc>idldf4_re_01_boss_fi_n_65_ae</kill_npc>
+          <kill_npc>idldf4_re_01_hard_boss_fi_65_ae</kill_npc>
+        </kill_npcs_group>
+      </on_killed_npc_h>
+    </h_event_handlers>
+  </quest_ai_h_pattern>
+</quest_ai_patterns>

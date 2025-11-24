@@ -1,0 +1,200 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Docking\**" />
+    <EmbeddedResource Remove="Docking\**" />
+    <None Remove="Docking\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="BrainiacDesigner\icon.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Resources\DockIndicator_PaneDiamond.bmp" />
+    <Content Include="Resources\DockIndicator_PaneDiamond_Bottom.bmp" />
+    <Content Include="Resources\Dockindicator_PaneDiamond_Fill.bmp" />
+    <Content Include="Resources\DockIndicator_PaneDiamond_Hotspot.bmp" />
+    <Content Include="Resources\DockIndicator_PaneDiamond_HotspotIndex.bmp" />
+    <Content Include="Resources\DockIndicator_PaneDiamond_Left.bmp" />
+    <Content Include="Resources\DockIndicator_PaneDiamond_Right.bmp" />
+    <Content Include="Resources\DockIndicator_PaneDiamond_Top.bmp" />
+    <Content Include="Resources\DockIndicator_PanelBottom.bmp" />
+    <Content Include="Resources\DockIndicator_PanelBottom_Active.bmp" />
+    <Content Include="Resources\DockIndicator_PanelFill.bmp" />
+    <Content Include="Resources\DockIndicator_PanelFill_Active.bmp" />
+    <Content Include="Resources\DockIndicator_PanelLeft.bmp" />
+    <Content Include="Resources\DockIndicator_PanelLeft_Active.bmp" />
+    <Content Include="Resources\DockIndicator_PanelRight.bmp" />
+    <Content Include="Resources\DockIndicator_PanelRight_Active.bmp" />
+    <Content Include="Resources\DockIndicator_PanelTop.bmp" />
+    <Content Include="Resources\DockIndicator_PanelTop_Active.bmp" />
+    <Content Include="Resources\DockPane_AutoHide.bmp" />
+    <Content Include="Resources\DockPane_Close.bmp" />
+    <Content Include="Resources\DockPane_Dock.bmp" />
+    <Content Include="Resources\DockPane_Option.bmp" />
+    <Content Include="Resources\DockPane_OptionOverflow.bmp" />
+    <None Include="Resources\vswin2019\DeleteProperty\DeleteProperty_16x.png" />
+    <None Include="Resources\vswin2019\Group\Group_16x.png" />
+    <None Include="Resources\vswin2019\NewFile\NewFile_16x.png" />
+    <None Include="Resources\vswin2019\SaveAs\SaveAs_16x.png" />
+    <None Include="Resources\vswin2019\Save\Save_16x.png" />
+    <None Include="Resources\vswin2019\Export\Export_16x.png" />
+    <None Include="Resources\vswin2019\SaveAll\SaveAll_16x.png" />
+    <Content Include="Resources\vswin2019\Refresh\Refresh_16x.png" />
+    <None Include="Resources\vswin2019\OpenfileDialog\OpenfileDialog_16x.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="DockPanelSuite" Version="3.1.0" />
+    <PackageReference Include="DockPanelSuite.ThemeVS2015" Version="3.1.0" />
+    <PackageReference Include="MonoGame.Forms.GL" Version="2.4.0" />
+    <PackageReference Include="MonoGame.Framework.DesktopGL" Version="3.8.0.1641" />
+    <PackageReference Include="SharpGL.WinForms" Version="3.1.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AiCore\AiCore.csproj" />
+    <ProjectReference Include="..\Common\Common.csproj" />
+    <ProjectReference Include="..\GeoEngine\GeoEngineCore.csproj" />
+    <ProjectReference Include="..\NavEngineCore\NavEngineCore.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="BrainiacBase\Attributes\DesignerBooleanEditor.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="BrainiacBase\Attributes\DesignerBooleanEditor.Designer.cs">
+      <DependentUpon>DesignerBooleanEditor.cs</DependentUpon>
+    </Compile>
+    <Compile Update="BrainiacBase\Attributes\DesignerEnumEditor.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="BrainiacBase\Attributes\DesignerEnumEditor.Designer.cs">
+      <DependentUpon>DesignerEnumEditor.cs</DependentUpon>
+    </Compile>
+    <Compile Update="BrainiacBase\Attributes\DesignerNullableNumberEditor.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="BrainiacBase\Attributes\DesignerNullableNumberEditor.Designer.cs">
+      <DependentUpon>DesignerNullableNumberEditor.cs</DependentUpon>
+    </Compile>
+    <Compile Update="BrainiacBase\Attributes\DesignerNumberEditor.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="BrainiacBase\Attributes\DesignerNumberEditor.Designer.cs">
+      <DependentUpon>DesignerNumberEditor.cs</DependentUpon>
+    </Compile>
+    <Compile Update="BrainiacBase\Attributes\DesignerPropertyEditor.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="BrainiacBase\Attributes\DesignerPropertyEditor.Designer.cs">
+      <DependentUpon>DesignerPropertyEditor.cs</DependentUpon>
+    </Compile>
+    <Compile Update="BrainiacBase\Attributes\DesignerStringEditor.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="BrainiacBase\Attributes\DesignerStringEditor.Designer.cs">
+      <DependentUpon>DesignerStringEditor.cs</DependentUpon>
+    </Compile>
+    <Compile Update="BrainiacBase\FlexibleProperties\DesignerAIDefinitionEditor.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="BrainiacBase\FlexibleProperties\DesignerAIDefinitionNumberEditor.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="BrainiacBase\FlexibleProperties\DesignerRandomNumberEditor.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="BrainiacDesigner\AboutBox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="BrainiacDesigner\BehaviorTreeList.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="BrainiacDesigner\BehaviorTreeListDock.cs" />
+    <Compile Update="BrainiacDesigner\BehaviorTreeView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="BrainiacDesigner\BehaviorTreeViewDock.cs" />
+    <Compile Update="BrainiacDesigner\DynamicPropertyGrid.cs" />
+    <Compile Update="BrainiacDesigner\EditWorkspaceDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="BrainiacDesigner\ErrorCheckDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="BrainiacDesigner\ExportDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="BrainiacDesigner\MainWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="BrainiacDesigner\MainWindowCloseDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="BrainiacDesigner\PropertiesDock.cs" />
+    <Compile Update="BrainiacDesigner\SettingsDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="BrainiacDesigner\WorkspaceDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Resources.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Update="Settings.Designer.cs">
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="BrainiacBase\Attributes\DesignerBooleanEditor.resx">
+      <DependentUpon>DesignerBooleanEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="BrainiacBase\Attributes\DesignerEnumEditor.resx">
+      <DependentUpon>DesignerEnumEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="BrainiacBase\Attributes\DesignerNullableNumberEditor.resx">
+      <DependentUpon>DesignerNullableNumberEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="BrainiacBase\Attributes\DesignerNumberEditor.resx">
+      <DependentUpon>DesignerNumberEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="BrainiacBase\Attributes\DesignerPropertyEditor.resx">
+      <DependentUpon>DesignerPropertyEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="BrainiacBase\Attributes\DesignerStringEditor.resx">
+      <DependentUpon>DesignerStringEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="debug_workspaces.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Geo\" />
+  </ItemGroup>
+
+</Project>

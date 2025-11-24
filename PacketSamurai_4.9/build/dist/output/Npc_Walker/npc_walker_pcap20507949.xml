@@ -1,0 +1,319 @@
+	<walker_template route_id="-2109187302" pool="1">
+		<!-- NpcID: 241671 -->
+			<routestep step="1" x="1538.8243" y="1452.188" z="302.40872" rest_time="0"/>
+			<routestep step="2" x="1537.1569" y="1449.2998" z="302.36548" rest_time="0"/>
+			<routestep step="3" x="1539.855" y="1451.26" z="302.26477" rest_time="0"/>
+			<routestep step="4" x="1537.1569" y="1453.2202" z="302.62894" rest_time="0"/>
+			<routestep step="5" x="1534.7987" y="1450.862" z="302.58624" rest_time="0"/>
+			<routestep step="6" x="1537.4968" y="1448.9019" z="302.32056" rest_time="0"/>
+			<routestep step="7" x="1539.7284" y="1451.3802" z="302.2787" rest_time="0"/>
+			<routestep step="8" x="1536.5071" y="1452.2434" z="302.60855" rest_time="0"/>
+			<routestep step="9" x="1539.4786" y="1450.7294" z="302.2945" rest_time="0"/>
+			<routestep step="10" x="1537.0002" y="1448.4978" z="302.29666" rest_time="0"/>
+	</walker_template>
+	<walker_template route_id="-2109203057" pool="1">
+		<!-- NpcID: 243285 -->
+			<routestep step="1" x="1520.5222" y="1444.8439" z="300.6388" rest_time="0"/>
+			<routestep step="2" x="1520.5222" y="1444.8439" z="300.6388" rest_time="0"/>
+			<routestep step="3" x="1526.0444" y="1443.3873" z="300.84058" rest_time="0"/>
+			<routestep step="4" x="1526.0444" y="1443.3873" z="300.84058" rest_time="0"/>
+			<routestep step="5" x="1519.1508" y="1441.5515" z="300.6369" rest_time="0"/>
+			<routestep step="6" x="1519.1508" y="1441.5515" z="300.6369" rest_time="0"/>
+			<routestep step="7" x="1518.472" y="1441.3309" z="300.65695" rest_time="0"/>
+			<routestep step="8" x="1524.4691" y="1445.1859" z="300.92758" rest_time="0"/>
+			<routestep step="9" x="1524.4691" y="1445.1859" z="300.92758" rest_time="0"/>
+			<routestep step="10" x="1524.1205" y="1438.7749" z="300.70447" rest_time="0"/>
+			<routestep step="11" x="1524.1205" y="1438.7749" z="300.70447" rest_time="0"/>
+			<routestep step="12" x="1524.6752" y="1439.224" z="300.6993" rest_time="0"/>
+			<routestep step="13" x="1518.2573" y="1439.5758" z="300.73392" rest_time="0"/>
+			<routestep step="14" x="1518.2573" y="1439.5758" z="300.73392" rest_time="0"/>
+			<routestep step="15" x="1518.4779" y="1438.8971" z="300.72012" rest_time="0"/>
+			<routestep step="16" x="1519.1299" y="1438.6068" z="300.67938" rest_time="0"/>
+			<routestep step="17" x="1524.681" y="1443.0941" z="300.73593" rest_time="0"/>
+			<routestep step="18" x="1524.681" y="1443.0941" z="300.73593" rest_time="0"/>
+	</walker_template>
+	<walker_template route_id="-2109048607" pool="1">
+		<!-- NpcID: 243285 -->
+			<routestep step="1" x="1538.544" y="1399.6519" z="300.75" rest_time="0"/>
+			<routestep step="2" x="1531.8826" y="1397.0906" z="300.56818" rest_time="0"/>
+			<routestep step="3" x="1531.8826" y="1397.0906" z="300.56818" rest_time="0"/>
+			<routestep step="4" x="1537.5258" y="1397.9766" z="300.74966" rest_time="0"/>
+			<routestep step="5" x="1537.5258" y="1397.9766" z="300.74966" rest_time="0"/>
+			<routestep step="6" x="1530.739" y="1400.2024" z="300.75" rest_time="0"/>
+			<routestep step="7" x="1530.739" y="1400.2024" z="300.75" rest_time="0"/>
+			<routestep step="8" x="1530.3195" y="1399.625" z="300.72656" rest_time="0"/>
+			<routestep step="9" x="1536.4993" y="1396.0557" z="300.6588" rest_time="0"/>
+			<routestep step="10" x="1536.4993" y="1396.0557" z="300.6588" rest_time="0"/>
+			<routestep step="11" x="1537.1106" y="1401.737" z="300.75" rest_time="0"/>
+			<routestep step="12" x="1537.1106" y="1401.737" z="300.75" rest_time="0"/>
+			<routestep step="13" x="1537.641" y="1401.2595" z="300.75" rest_time="0"/>
+			<routestep step="14" x="1531.2214" y="1401.2734" z="300.75" rest_time="0"/>
+			<routestep step="15" x="1531.2214" y="1401.2734" z="300.75" rest_time="0"/>
+			<routestep step="16" x="1531.9313" y="1401.348" z="300.75" rest_time="0"/>
+			<routestep step="17" x="1536.7062" y="1396.0442" z="300.67093" rest_time="0"/>
+			<routestep step="18" x="1536.7062" y="1396.0442" z="300.67093" rest_time="0"/>
+			<routestep step="19" x="1537.063" y="1395.4261" z="300.6365" rest_time="0"/>
+	</walker_template>
+	<walker_template route_id="-2109185069" pool="1">
+		<!-- NpcID: 241668 -->
+			<routestep step="1" x="1549.5886" y="1455.8679" z="301.625" rest_time="0"/>
+			<routestep step="2" x="1548.7491" y="1456.9047" z="301.625" rest_time="0"/>
+			<routestep step="3" x="1548.2065" y="1458.1233" z="301.625" rest_time="0"/>
+	</walker_template>
+	<walker_template route_id="-2147462661" pool="1">
+		<!-- NpcID: 241328 -->
+			<routestep step="1" x="1490.2261" y="1390.6307" z="337.36615" rest_time="0"/>
+			<routestep step="2" x="1503.4904" y="1396.4213" z="337.36618" rest_time="0"/>
+			<routestep step="3" x="1513.7446" y="1401.5836" z="337.36615" rest_time="0"/>
+			<routestep step="4" x="1514.9862" y="1396.347" z="337.36615" rest_time="0"/>
+			<routestep step="5" x="1507.7584" y="1392.4894" z="337.36612" rest_time="0"/>
+			<routestep step="6" x="1499.0267" y="1388.3278" z="337.36615" rest_time="0"/>
+			<routestep step="7" x="1488.4143" y="1382.1715" z="337.36615" rest_time="0"/>
+			<routestep step="8" x="1481.8961" y="1378.8043" z="337.36615" rest_time="0"/>
+			<routestep step="9" x="1483.4039" y="1386.5883" z="337.36615" rest_time="0"/>
+			<routestep step="10" x="1490.2261" y="1390.6307" z="337.36615" rest_time="0"/>
+			<routestep step="11" x="1503.4904" y="1396.4213" z="337.36618" rest_time="0"/>
+			<routestep step="12" x="1513.7446" y="1401.5836" z="337.36615" rest_time="0"/>
+			<routestep step="13" x="1514.9862" y="1396.347" z="337.36615" rest_time="0"/>
+	</walker_template>
+	<walker_template route_id="-2109010800" pool="1">
+		<!-- NpcID: 243284 -->
+			<routestep step="1" x="1554.5608" y="1434.8882" z="300.71497" rest_time="0"/>
+			<routestep step="2" x="1548.4524" y="1436.8734" z="300.75" rest_time="0"/>
+			<routestep step="3" x="1548.4524" y="1436.8734" z="300.75" rest_time="0"/>
+			<routestep step="4" x="1548.3778" y="1437.5833" z="300.75" rest_time="0"/>
+			<routestep step="5" x="1552.9219" y="1442.1224" z="300.62146" rest_time="0"/>
+			<routestep step="6" x="1552.9219" y="1442.1224" z="300.62146" rest_time="0"/>
+			<routestep step="7" x="1552.1655" y="1435.0287" z="300.75" rest_time="0"/>
+			<routestep step="8" x="1552.1655" y="1435.0287" z="300.75" rest_time="0"/>
+			<routestep step="9" x="1552.6431" y="1434.4983" z="300.75" rest_time="0"/>
+			<routestep step="10" x="1552.7915" y="1433.8002" z="300.75" rest_time="0"/>
+			<routestep step="11" x="1552.6068" y="1433.1108" z="300.75" rest_time="0"/>
+			<routestep step="12" x="1552.0521" y="1433.5599" z="300.75" rest_time="0"/>
+			<routestep step="13" x="1552.4634" y="1441.3998" z="300.66254" rest_time="0"/>
+			<routestep step="14" x="1552.4634" y="1441.3998" z="300.66254" rest_time="0"/>
+			<routestep step="15" x="1551.7725" y="1442.5123" z="300.62137" rest_time="0"/>
+			<routestep step="16" x="1551.7725" y="1442.5123" z="300.62137" rest_time="0"/>
+			<routestep step="17" x="1552.4512" y="1442.2917" z="300.62088" rest_time="0"/>
+			<routestep step="18" x="1553.1906" y="1435.1938" z="300.75" rest_time="0"/>
+			<routestep step="19" x="1553.1906" y="1435.1938" z="300.75" rest_time="0"/>
+			<routestep step="20" x="1554.7328" y="1434.3413" z="300.7042" rest_time="0"/>
+			<routestep step="21" x="1554.7328" y="1434.3413" z="300.7042" rest_time="0"/>
+			<routestep step="22" x="1554.3441" y="1434.9398" z="300.7285" rest_time="0"/>
+	</walker_template>
+	<walker_template route_id="-2147415819" pool="1">
+		<!-- NpcID: 241327 -->
+			<routestep step="1" x="1573.52" y="1350.8718" z="315.7386" rest_time="0"/>
+			<routestep step="2" x="1567.1061" y="1352.1201" z="316.18085" rest_time="0"/>
+			<routestep step="3" x="1545.0602" y="1343.4363" z="322.9959" rest_time="0"/>
+			<routestep step="4" x="1506.0181" y="1326.5881" z="334.36966" rest_time="0"/>
+			<routestep step="5" x="1497.4084" y="1320.26" z="336.6499" rest_time="0"/>
+			<routestep step="6" x="1497.3981" y="1320.2837" z="336.65" rest_time="0"/>
+			<routestep step="7" x="1506.0964" y="1326.6537" z="334.32892" rest_time="0"/>
+	</walker_template>
+	<walker_template route_id="-2147415814" pool="1">
+		<!-- NpcID: 241327 -->
+			<routestep step="1" x="1572.411" y="1354.5627" z="315.6986" rest_time="0"/>
+			<routestep step="2" x="1565.9971" y="1355.811" z="316.36322" rest_time="0"/>
+			<routestep step="3" x="1543.9512" y="1347.1272" z="322.9959" rest_time="0"/>
+			<routestep step="4" x="1504.9089" y="1330.279" z="334.1673" rest_time="0"/>
+			<routestep step="5" x="1496.2993" y="1323.9509" z="336.80487" rest_time="0"/>
+			<routestep step="6" x="1496.2891" y="1323.9746" z="336.80487" rest_time="0"/>
+			<routestep step="7" x="1504.9873" y="1330.3446" z="334.1266" rest_time="0"/>
+	</walker_template>
+	<walker_template route_id="-2109193943" pool="1">
+		<!-- NpcID: 241669 -->
+			<routestep step="1" x="1505.405" y="1453.3564" z="300.70978" rest_time="0"/>
+			<routestep step="2" x="1504.738" y="1454.5117" z="300.75" rest_time="0"/>
+			<routestep step="3" x="1504.9468" y="1455.8293" z="300.75" rest_time="0"/>
+			<routestep step="4" x="1504.877" y="1457.1615" z="300.75" rest_time="0"/>
+			<routestep step="5" x="1506.2036" y="1457.0221" z="300.75" rest_time="0"/>
+			<routestep step="6" x="1507.5358" y="1456.9523" z="300.75" rest_time="0"/>
+			<routestep step="7" x="1508.2623" y="1458.071" z="300.74554" rest_time="0"/>
+	</walker_template>
+	<walker_template route_id="-2147415817" pool="1">
+		<!-- NpcID: 241328 -->
+			<routestep step="1" x="1572.7446" y="1352.7133" z="315.73734" rest_time="0"/>
+			<routestep step="2" x="1566.3307" y="1353.9615" z="316.22934" rest_time="0"/>
+			<routestep step="3" x="1544.2848" y="1345.2777" z="322.9959" rest_time="0"/>
+			<routestep step="4" x="1505.2427" y="1328.4296" z="334.3528" rest_time="0"/>
+			<routestep step="5" x="1496.633" y="1322.1014" z="336.67087" rest_time="0"/>
+			<routestep step="6" x="1496.6227" y="1322.1251" z="336.67093" rest_time="0"/>
+			<routestep step="7" x="1505.321" y="1328.4951" z="334.31207" rest_time="0"/>
+	</walker_template>
+	<walker_template route_id="-2109191994" pool="1">
+		<!-- NpcID: 243285 -->
+			<routestep step="1" x="1489.1337" y="1461.3562" z="300.73257" rest_time="0"/>
+			<routestep step="2" x="1489.1337" y="1461.3562" z="300.73257" rest_time="0"/>
+			<routestep step="3" x="1481.8087" y="1464.194" z="300.63696" rest_time="0"/>
+			<routestep step="4" x="1481.8087" y="1464.194" z="300.63696" rest_time="0"/>
+			<routestep step="5" x="1481.1907" y="1463.8372" z="300.6715" rest_time="0"/>
+			<routestep step="6" x="1481.006" y="1463.1478" z="300.66064" rest_time="0"/>
+			<routestep step="7" x="1487.6682" y="1465.7048" z="300.75" rest_time="0"/>
+			<routestep step="8" x="1487.6682" y="1465.7048" z="300.75" rest_time="0"/>
+			<routestep step="9" x="1488.1079" y="1466.2478" z="300.75" rest_time="0"/>
+			<routestep step="10" x="1488.1079" y="1466.2478" z="300.75" rest_time="0"/>
+			<routestep step="11" x="1487.5532" y="1465.7987" z="300.75" rest_time="0"/>
+			<routestep step="12" x="1486.1373" y="1460.3251" z="300.6264" rest_time="0"/>
+			<routestep step="13" x="1486.1373" y="1460.3251" z="300.6264" rest_time="0"/>
+			<routestep step="14" x="1482.366" y="1465.5225" z="300.64243" rest_time="0"/>
+			<routestep step="15" x="1482.366" y="1465.5225" z="300.64243" rest_time="0"/>
+			<routestep step="16" x="1482.7228" y="1466.1405" z="300.67578" rest_time="0"/>
+			<routestep step="17" x="1483.4277" y="1466.0288" z="300.71475" rest_time="0"/>
+			<routestep step="18" x="1488.8152" y="1462.5365" z="300.75" rest_time="0"/>
+			<routestep step="19" x="1488.8152" y="1462.5365" z="300.75" rest_time="0"/>
+			<routestep step="20" x="1481.01" y="1461.7357" z="300.625" rest_time="0"/>
+			<routestep step="21" x="1481.01" y="1461.7357" z="300.625" rest_time="0"/>
+			<routestep step="22" x="1481.6085" y="1461.347" z="300.625" rest_time="0"/>
+	</walker_template>
+	<walker_template route_id="-2109608435" pool="1">
+		<!-- NpcID: 243285 -->
+			<routestep step="1" x="1519.2941" y="1413.4581" z="300.75" rest_time="0"/>
+			<routestep step="2" x="1519.2941" y="1413.4581" z="300.75" rest_time="0"/>
+			<routestep step="3" x="1523.7784" y="1407.909" z="300.74936" rest_time="0"/>
+			<routestep step="4" x="1523.7784" y="1407.909" z="300.74936" rest_time="0"/>
+			<routestep step="5" x="1524.4572" y="1407.6885" z="300.75" rest_time="0"/>
+			<routestep step="6" x="1523.7522" y="1407.5768" z="300.7467" rest_time="0"/>
+			<routestep step="7" x="1518.2021" y="1413.1276" z="300.75" rest_time="0"/>
+			<routestep step="8" x="1518.2021" y="1413.1276" z="300.75" rest_time="0"/>
+			<routestep step="9" x="1523.7437" y="1407.5707" z="300.74655" rest_time="0"/>
+			<routestep step="10" x="1523.7437" y="1407.5707" z="300.74655" rest_time="0"/>
+			<routestep step="11" x="1523.0455" y="1407.4222" z="300.7328" rest_time="0"/>
+			<routestep step="12" x="1520.7548" y="1413.4213" z="300.75" rest_time="0"/>
+			<routestep step="13" x="1520.7548" y="1413.4213" z="300.75" rest_time="0"/>
+			<routestep step="14" x="1520.499" y="1414.0875" z="300.75" rest_time="0"/>
+			<routestep step="15" x="1523.0566" y="1407.425" z="300.73303" rest_time="0"/>
+			<routestep step="16" x="1523.0566" y="1407.425" z="300.73303" rest_time="0"/>
+			<routestep step="17" x="1523.7548" y="1407.2766" z="300.74445" rest_time="0"/>
+			<routestep step="18" x="1524.3322" y="1407.6962" z="300.75" rest_time="0"/>
+	</walker_template>
+	<walker_template route_id="-2109522966" pool="1">
+		<!-- NpcID: 243284 -->
+			<routestep step="1" x="1556.7225" y="1398.8942" z="300.5" rest_time="0"/>
+			<routestep step="2" x="1556.7225" y="1398.8942" z="300.5" rest_time="0"/>
+			<routestep step="3" x="1554.2891" y="1391.4329" z="300.5" rest_time="0"/>
+			<routestep step="4" x="1554.2891" y="1391.4329" z="300.5" rest_time="0"/>
+			<routestep step="5" x="1553.7461" y="1390.9932" z="300.5" rest_time="0"/>
+			<routestep step="6" x="1553.7461" y="1390.9932" z="300.5" rest_time="0"/>
+			<routestep step="7" x="1554.4442" y="1390.8447" z="300.5" rest_time="0"/>
+			<routestep step="8" x="1556.1064" y="1398.5205" z="300.5" rest_time="0"/>
+			<routestep step="9" x="1556.1064" y="1398.5205" z="300.5" rest_time="0"/>
+			<routestep step="10" x="1553.6066" y="1391.9023" z="300.5" rest_time="0"/>
+			<routestep step="11" x="1553.6066" y="1391.9023" z="300.5" rest_time="0"/>
+			<routestep step="12" x="1556.4834" y="1399.2097" z="300.5" rest_time="0"/>
+			<routestep step="13" x="1556.4834" y="1399.2097" z="300.5" rest_time="0"/>
+			<routestep step="14" x="1557.1815" y="1399.3582" z="300.5" rest_time="0"/>
+			<routestep step="15" x="1557.7996" y="1399.0013" z="300.5" rest_time="0"/>
+			<routestep step="16" x="1552.0995" y="1398.7059" z="300.7438" rest_time="0"/>
+			<routestep step="17" x="1552.0995" y="1398.7059" z="300.7438" rest_time="0"/>
+			<routestep step="18" x="1558.0876" y="1394.8353" z="300.5" rest_time="0"/>
+			<routestep step="19" x="1558.0876" y="1394.8353" z="300.5" rest_time="0"/>
+	</walker_template>
+	<walker_template route_id="-2109607335" pool="1">
+		<!-- NpcID: 241669 -->
+			<routestep step="1" x="1535.7909" y="1424.5829" z="300.75" rest_time="0"/>
+			<routestep step="2" x="1537.1176" y="1424.7223" z="300.75" rest_time="0"/>
+			<routestep step="3" x="1538.4497" y="1424.6525" z="300.75" rest_time="0"/>
+			<routestep step="4" x="1539.7383" y="1424.3073" z="300.75" rest_time="0"/>
+			<routestep step="5" x="1540.6309" y="1423.3159" z="300.75" rest_time="0"/>
+			<routestep step="6" x="1541.7861" y="1422.6489" z="300.75" rest_time="0"/>
+			<routestep step="7" x="1540.5675" y="1423.1915" z="300.75" rest_time="0"/>
+	</walker_template>
+	<walker_template route_id="-2109190793" pool="1">
+		<!-- NpcID: 241671 -->
+			<routestep step="1" x="1517.5977" y="1459.9774" z="301.6966" rest_time="0"/>
+			<routestep step="2" x="1514.8007" y="1461.7938" z="301.71585" rest_time="0"/>
+			<routestep step="3" x="1517.6888" y="1460.1263" z="301.73602" rest_time="0"/>
+			<routestep step="4" x="1518.3822" y="1463.3884" z="302.46283" rest_time="0"/>
+			<routestep step="5" x="1519.0756" y="1460.1263" z="301.84088" rest_time="0"/>
+			<routestep step="6" x="1521.0358" y="1462.8245" z="302.28833" rest_time="0"/>
+			<routestep step="7" x="1518.444" y="1460.7257" z="301.91382" rest_time="0"/>
+			<routestep step="8" x="1516.3452" y="1463.3175" z="302.35095" rest_time="0"/>
+			<routestep step="9" x="1518.7034" y="1460.9594" z="301.97382" rest_time="0"/>
+	</walker_template>
+	<walker_template route_id="-2147393502" pool="1">
+		<!-- NpcID: 241329 -->
+			<routestep step="1" x="1515.1154" y="1319.3379" z="332.1469" rest_time="0"/>
+			<routestep step="2" x="1528.2587" y="1325.1676" z="329.875" rest_time="0"/>
+			<routestep step="3" x="1567.9877" y="1343.2319" z="316.3576" rest_time="0"/>
+			<routestep step="4" x="1573.425" y="1350.9707" z="315.74274" rest_time="0"/>
+			<routestep step="5" x="1573.4182" y="1350.9847" z="315.74274" rest_time="0"/>
+			<routestep step="6" x="1567.9946" y="1343.2013" z="316.3601" rest_time="0"/>
+	</walker_template>
+	<walker_template route_id="-2147393583" pool="1">
+		<!-- NpcID: 241327 -->
+			<routestep step="1" x="1515.8162" y="1317.368" z="332.21365" rest_time="0"/>
+			<routestep step="2" x="1528.9595" y="1323.1978" z="329.875" rest_time="0"/>
+			<routestep step="3" x="1568.6885" y="1341.2621" z="316.42267" rest_time="0"/>
+			<routestep step="4" x="1574.1259" y="1349.0009" z="315.79675" rest_time="0"/>
+			<routestep step="5" x="1574.119" y="1349.0149" z="315.7967" rest_time="0"/>
+			<routestep step="6" x="1568.6954" y="1341.2314" z="316.42514" rest_time="0"/>
+	</walker_template>
+	<walker_template route_id="-2147393499" pool="1">
+		<!-- NpcID: 241327 -->
+			<routestep step="1" x="1514.4214" y="1321.2466" z="332.08792" rest_time="0"/>
+			<routestep step="2" x="1527.5647" y="1327.0763" z="329.875" rest_time="0"/>
+			<routestep step="3" x="1567.2937" y="1345.1406" z="316.3001" rest_time="0"/>
+			<routestep step="4" x="1572.7311" y="1352.8794" z="315.72864" rest_time="0"/>
+			<routestep step="5" x="1572.7242" y="1352.8934" z="315.72864" rest_time="0"/>
+			<routestep step="6" x="1567.3007" y="1345.11" z="316.3026" rest_time="0"/>
+	</walker_template>
+	<walker_template route_id="-2109215996" pool="1">
+		<!-- NpcID: 241666 -->
+			<routestep step="1" x="1574.3551" y="1416.1724" z="302.8623" rest_time="0"/>
+			<routestep step="2" x="1573.7495" y="1417.361" z="302.78494" rest_time="0"/>
+			<routestep step="3" x="1575.0182" y="1417.7732" z="302.70776" rest_time="0"/>
+			<routestep step="4" x="1573.7296" y="1418.1184" z="302.7426" rest_time="0"/>
+			<routestep step="5" x="1573.4523" y="1416.8136" z="302.80383" rest_time="0"/>
+			<routestep step="6" x="1573.3129" y="1415.4869" z="302.7679" rest_time="0"/>
+	</walker_template>
+	<walker_template route_id="-2109215903" pool="1">
+		<!-- NpcID: 241666 -->
+			<routestep step="1" x="1572.0493" y="1419.204" z="302.67474" rest_time="0"/>
+			<routestep step="2" x="1572.4615" y="1417.9353" z="302.75095" rest_time="0"/>
+			<routestep step="3" x="1573.0042" y="1416.7167" z="302.79028" rest_time="0"/>
+			<routestep step="4" x="1574.2927" y="1416.3715" z="302.8484" rest_time="0"/>
+			<routestep step="5" x="1574.7708" y="1417.6168" z="302.73502" rest_time="0"/>
+			<routestep step="6" x="1574.1652" y="1418.8054" z="302.68103" rest_time="0"/>
+	</walker_template>
+	<walker_template route_id="-2109215441" pool="1">
+		<!-- NpcID: 241667 -->
+			<routestep step="1" x="1573.4899" y="1415.7423" z="302.8109" rest_time="0"/>
+			<routestep step="2" x="1573.7672" y="1414.4375" z="302.66516" rest_time="0"/>
+			<routestep step="3" x="1573.9066" y="1413.1108" z="302.44986" rest_time="0"/>
+			<routestep step="4" x="1573.301" y="1411.9222" z="302.1546" rest_time="0"/>
+			<routestep step="5" x="1572.3578" y="1410.979" z="301.96948" rest_time="0"/>
+			<routestep step="6" x="1572.149" y="1412.2966" z="302.0914" rest_time="0"/>
+	</walker_template>
+	<walker_template route_id="-2147468247" pool="1">
+		<!-- NpcID: 243396 -->
+			<routestep step="1" x="1417.8036" y="1406.6827" z="333.83652" rest_time="0"/>
+			<routestep step="2" x="1423.2161" y="1408.5068" z="333.549" rest_time="0"/>
+			<routestep step="3" x="1423.9753" y="1407.7328" z="333.51822" rest_time="0"/>
+			<routestep step="4" x="1417.6842" y="1406.0487" z="333.87244" rest_time="0"/>
+	</walker_template>
+	<walker_template route_id="-2147357519" pool="1">
+		<!-- NpcID: 241327 -->
+			<routestep step="1" x="1432.25" y="1325.75" z="336.66" rest_time="0"/>
+			<routestep step="2" x="1423.8003" y="1324.9272" z="336.67746" rest_time="0"/>
+	</walker_template>
+	<walker_template route_id="-2147351793" pool="1">
+		<!-- NpcID: 241327 -->
+			<routestep step="1" x="1496.523" y="1284.4056" z="336.59204" rest_time="0"/>
+	</walker_template>
+	<walker_template route_id="-2147351790" pool="1">
+		<!-- NpcID: 241329 -->
+			<routestep step="1" x="1496.023" y="1286.9056" z="336.59903" rest_time="0"/>
+	</walker_template>
+	<walker_template route_id="-2147351788" pool="1">
+		<!-- NpcID: 241327 -->
+			<routestep step="1" x="1495.523" y="1289.4056" z="336.63016" rest_time="0"/>
+	</walker_template>
+	<walker_template route_id="-2147357499" pool="1">
+		<!-- NpcID: 241329 -->
+			<routestep step="1" x="1421.4795" y="1324.3195" z="336.67755" rest_time="0"/>
+	</walker_template>
+	<walker_template route_id="-2108982335" pool="1">
+		<!-- NpcID: 798100 -->
+			<routestep step="1" x="1508.2662" y="1379.7529" z="340.29855" rest_time="0"/>
+	</walker_template>

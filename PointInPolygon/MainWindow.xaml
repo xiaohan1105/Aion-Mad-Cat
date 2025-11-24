@@ -1,0 +1,16 @@
+﻿<Window x:Class="PointInPolygon.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PointInPolygon"
+        xmlns:HelixToolkit="http://helix-toolkit.org/wpf"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="1024" Width="1024">
+    <Grid>
+        <HelixToolkit:HelixViewport3D x:Name="hVp3D" ZoomExtentsWhenLoaded="True" FixedRotationPointEnabled="True" Grid.Column="0" Grid.Row="0" Margin="5" Grid.RowSpan="3" Grid.ColumnSpan="2">
+            <HelixToolkit:SunLight/>
+            <ModelVisual3D x:Name="MyMap"/>
+        </HelixToolkit:HelixViewport3D>
+    </Grid>
+</Window>
